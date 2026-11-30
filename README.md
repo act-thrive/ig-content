@@ -21,3 +21,8 @@ Instagram（@556bear_556）の自動投稿用の素材置き場です。
 - `cta`：まとめ・フォローのお願い（`text`, `lines`）
 
 くまのポーズは自動で選ばれます。変えたいときは場面やスライドに `"bear": "idea"` のように書きます（`"none"` で非表示）。
+
+## 投稿の反応の集計
+- サーバーの `igpost.py` が1日1回（朝5時以降の最初の実行）、最近45日の投稿の反応（リーチ・保存・シェア・いいね・コメント・再生）とフォロワー数を集計し、公開フォルダの `insights.json`（https://ai-work-note.com/ig-media/insights.json）に書き出す。
+- 週次タスクが Supabase の `private.ig_insights_request()` → `private.ig_insights_import(番号)` で取り込み、`public.ig_insights` と `public.ig_account_daily` に記録する。
+- 投稿JSONの `angle`（型）と `category`（話題／季節／定番／ブログ誘導）と突き合わせて、伸びた切り口を分析する（`skills/ig-trend-analyst/SKILL.md` の手順0）。

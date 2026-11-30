@@ -9,6 +9,10 @@ GitHub（act-thrive/ig-content）の manifest.json に書かれた予定のう�
   python3 igpost.py --list           これからの予定を表示（投稿しない）
   python3 igpost.py --dry-run ID     指定IDを投稿直前まで確認（投稿しない）
   python3 igpost.py --now ID         指定IDを今すぐ投稿
+  python3 igpost.py --insights       投稿の反応（リーチ・保存など）を今すぐ集計する
+
+投稿の反応は1日1回自動で集計し、公開フォルダの insights.json に書き出します
+（Claudeの週次タスクがこれを読み、どの投稿が伸びたかを分析に使います）。
 """
 import configparser, datetime, json, os, shutil, sys, time, urllib.parse, urllib.request
 
@@ -18,6 +22,8 @@ JST = datetime.timezone(datetime.timedelta(hours=9))
 MAX_LATE_HOURS = 12      # 予定時刻からこれ以上遅れたものは投稿しない
 MAX_PER_RUN = 2          # 1回の実行で投稿する最大数
 KEEP_DAYS = 14           # 投稿済み素材をサーバーに残す日数
+INSIGHT_DAYS = 45        # 反応を集計する対象（投稿から何日以内か）
+INSIGHT_HOUR = 5         # この時刻（日本時間）以降の最初の実行で、1日1回集計する
 
 
 def parse_at(s):
@@ -203,6 +209,87 @@ def low_stock_alert(cfg, items, now):
                         "自動作成がうまく動いていない可能性があるので、Claudeに確認を頼んでください。")
 
 
+def metric_value(d):
+    if "total_value" in d:
+        return d["total_value"].get("value")
+    vals = d.get("values") or [{}]
+    return vals[0].get("value")
+
+
+def media_insights(mid, token):
+    """1つの投稿の反応。指標の組み合わせが通らない場合は少ない組み合わせで再試行する"""
+    for metrics in ("reach,saved,shares,total_interactions,views", "reach,saved,shares,total_interactions", "reach,saved"):
+        try:
+            res = call("GET", f"{mid}/insights", token, metric=metrics)
+            return {d["name"]: metric_value(d) for d in res.get("data", [])}
+        except Exception:
+            continue
+    return {}
+
+
+def collect_insights(cfg, items):
+    """最近の投稿の反応を集計し、公開フォルダの insights.json に書き出す"""
+    token, ig = cfg["token"], cfg["ig_user_id"]
+    now = datetime.datetime.now(JST)
+    since = now - datetime.timedelta(days=INSIGHT_DAYS)
+    acct = call("GET", ig, token, fields="username,followers_count,follows_count,media_count")
+    medias, res = [], call("GET", f"{ig}/media", token, limit=50,
+                           fields="id,media_type,media_product_type,timestamp,permalink,caption,like_count,comments_count")
+    while True:
+        batch = res.get("data", [])
+        medias += batch
+        nxt = res.get("paging", {}).get("next")
+        if not batch or not nxt or parse_at(batch[-1]["timestamp"][:19] + "+00:00") < since:
+            break
+        res = json.loads(fetch(nxt).decode())
+    # 投稿IDとの対応（投稿時の記録 → なければ予定時刻に近いものを当てる）
+    by_media = {}
+    p = os.path.join(HERE, "posted_media.txt")
+    if os.path.exists(p):
+        for line in open(p, encoding="utf-8"):
+            parts = line.split()
+            if len(parts) == 2:
+                by_media[parts[1]] = parts[0]
+    ats = [(parse_at(it["at"]), it) for it in items]
+    out = []
+    for m in medias:
+        ts = parse_at(m["timestamp"][:19] + "+00:00")
+        if ts < since:
+            continue
+        kind = "reel" if m.get("media_product_type") == "REELS" else ("carousel" if m.get("media_type") == "CAROUSEL_ALBUM" else "other")
+        pid = by_media.get(m["id"])
+        if not pid:
+            near = [(abs((ts - at).total_seconds()), it["id"]) for at, it in ats
+                    if it["type"] == kind and datetime.timedelta(minutes=-10) <= ts - at <= datetime.timedelta(hours=MAX_LATE_HOURS)]
+            pid = min(near)[1] if near else None
+        row = {"post_id": pid, "media_id": m["id"], "type": kind, "posted_at": ts.astimezone(JST).isoformat(),
+               "permalink": m.get("permalink"), "caption_head": (m.get("caption") or "").split("\n")[0][:80],
+               "likes": m.get("like_count"), "comments": m.get("comments_count")}
+        row.update(media_insights(m["id"], token))
+        out.append(row)
+    data = {"updated_at": now.isoformat(), "username": acct.get("username"),
+            "followers": acct.get("followers_count"), "follows": acct.get("follows_count"),
+            "media_count": acct.get("media_count"), "items": out}
+    mdir, mbase = media_paths(cfg)
+    os.makedirs(mdir, exist_ok=True)
+    path = os.path.join(mdir, "insights.json")
+    with open(path + ".part", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False)
+    os.replace(path + ".part", path)
+    log(f"反応を集計しました（{len(out)}件、フォロワー {acct.get('followers_count')}）→ {mbase}/insights.json")
+
+
+def daily_insights(cfg, items, now):
+    stamp = now.strftime("%Y-%m-%d")
+    if now.hour < INSIGHT_HOUR or stamp in read_set("insights_days.txt"):
+        return
+    try:
+        collect_insights(cfg, items)
+        add_line("insights_days.txt", stamp)
+    except Exception as e:  # 集計の失敗で投稿を止めない（LINE通知もしない）
+        log(f"反応の集計に失敗: {e}")
+
+
 def main():
     cfg = load_cfg()
     if not cfg.get("token") or "ここに" in cfg.get("token"):
@@ -212,6 +299,9 @@ def main():
     now = datetime.datetime.now(JST)
     posted = read_set("posted_ids.txt")
 
+    if "--insights" in sys.argv:
+        collect_insights(cfg, items)
+        return
     if "--list" in sys.argv:
         for it in items:
             mark = "済" if it["id"] in posted else "  "
@@ -225,6 +315,7 @@ def main():
                 res = publish(cfg, item, dry=(flag == "--dry-run"))
                 if flag == "--now":
                     add_line("posted_ids.txt", iid)
+                    add_line("posted_media.txt", f"{iid} {res}")
                 log(f"{iid}: {res}")
                 notify(cfg, f"🧪 Instagram {iid}（{item['type']}）：{res}" if flag == "--dry-run" else f"✅ Instagram：{iid} を投稿しました。")
             except Exception as e:
@@ -250,6 +341,7 @@ def main():
         try:
             mid = publish(cfg, it)
             add_line("posted_ids.txt", it["id"])
+            add_line("posted_media.txt", f"{it['id']} {mid}")
             log(f"{it['id']}（{it['type']}）を投稿しました（media_id={mid}）")
             done += 1
         except Exception as e:
@@ -261,6 +353,7 @@ def main():
                             f"\n原因：{short_error(e)}\nClaudeに確認を頼んでください。")
     low_stock_alert(cfg, items, now)
     cleanup(cfg, items)
+    daily_insights(cfg, items, now)
 
 
 if __name__ == "__main__":

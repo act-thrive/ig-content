@@ -22,6 +22,13 @@ Instagram（@556bear_556）の自動投稿用の素材置き場です。
 
 くまのポーズは自動で選ばれます。変えたいときは場面やスライドに `"bear": "idea"` のように書きます（`"none"` で非表示）。
 
+## Muse の動画で出だしを差し替える
+- `python tools/build.py content/<週>.json --only <投稿id> --muse <投稿id>=muse_in/<投稿id>.mp4`
+  - `--only` を付けると、その投稿だけを作り直す（manifest のほかの予定は変えない）。
+  - `--muse` を付けたリールは、最初の場面（hook）を「Muse の動画（音は消す）＋ hook の文字」に差し替える。動画は 1080x1920 に切り抜き、2.5〜3.0 秒にそろえる（短いときは最後のコマで止める）。表紙は 1.5 秒目から取る。
+- Muse の元動画は `muse_in/` に置く（公開しないので .gitignore 済み）。
+- 流れ全体：土曜の週次タスクが LINE で依頼 → ジンさんが動画を LINE に送り返す → Supabase に保存（`public.muse_requests`）→ 組み込みタスク（`skills/muse-apply/SKILL.md`）が1日3回差し替えて push。
+
 ## 投稿の反応の集計
 - サーバーの `igpost.py` が1日1回（朝5時以降の最初の実行）、最近45日の投稿の反応（リーチ・保存・シェア・いいね・コメント・再生）とフォロワー数を集計し、公開フォルダの `insights.json`（https://ai-work-note.com/ig-media/insights.json）に書き出す。
 - 週次タスクが Supabase の `private.ig_insights_request()` → `private.ig_insights_import(番号)` で取り込み、`public.ig_insights` と `public.ig_account_daily` に記録する。

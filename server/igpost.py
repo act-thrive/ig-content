@@ -147,17 +147,63 @@ def wait_ready(cid, token, tries=60, sleep=10):
     raise RuntimeError("メディアの準備がタイムアウトしました")
 
 
+def pick_audio(audios, used):
+    """流行りの曲の一覧から、まだ使っていない最初の曲の id を返す（全部使用済みなら先頭、空なら None）"""
+    ids = [str(a["audio_id"]) for a in audios if a.get("audio_id")]
+    for i in ids:
+        if i not in used:
+            return i
+    return ids[0] if ids else None
+
+
+def reel_params(video, cover, caption, audio_id):
+    """リールを作るときの引数。audio_id があればインスタの曲をつける（動画自体の音はほぼ消す）"""
+    params = dict(media_type="REELS", video_url=video, caption=caption, share_to_feed="true")
+    if cover:
+        params["cover_url"] = cover
+    if audio_id:
+        params["audio_configuration"] = json.dumps({"audio_id": str(audio_id), "audio_volume": 100, "video_volume": 1})
+    return params
+
+
+def find_audio(cfg):
+    """Audio API で流行りの曲を探す。使えない設定・エラーのときは None（投稿は止めない）"""
+    if cfg.get("reel_music", "on").strip().lower() == "off":
+        return None
+    try:
+        res = call("GET", "ig_audio", cfg["token"], audio_type="music", user_id=cfg["ig_user_id"])
+        return pick_audio(res.get("audio", []), read_set("used_audio.txt"))
+    except Exception as e:
+        log(f"曲を探せませんでした（曲なしで投稿します）: {short_error(e)}")
+        return None
+
+
 def publish(cfg, item, dry=False):
     token, ig = cfg["token"], cfg["ig_user_id"]
     urls = stage_files(cfg, item)
     if item["type"] == "reel":
         video = next(u for u in urls if u.endswith(".mp4"))
         cover = next((u for u in urls if u.endswith(".jpg")), None)
-        params = dict(media_type="REELS", video_url=video, caption=item["caption"], share_to_feed="true")
-        if cover:
-            params["cover_url"] = cover
-        cid = call("POST", f"{ig}/media", token, **params)["id"]
-        wait_ready(cid, token)
+        audio_id = find_audio(cfg)
+        try:
+            cid = call("POST", f"{ig}/media", token, **reel_params(video, cover, item["caption"], audio_id))["id"]
+            wait_ready(cid, token)
+            if not dry:
+                mid = call("POST", f"{ig}/media_publish", token, creation_id=cid)["id"]
+        except Exception as e:
+            if not audio_id:
+                raise
+            log(f"{item['id']}: 曲つきで作れませんでした（曲なしで作り直します）: {short_error(e)}")
+            audio_id = None
+            cid = call("POST", f"{ig}/media", token, **reel_params(video, cover, item["caption"], None))["id"]
+            wait_ready(cid, token)
+            if not dry:
+                mid = call("POST", f"{ig}/media_publish", token, creation_id=cid)["id"]
+        if dry:
+            return "テストOK（投稿の準備まで成功・投稿はしていません）" + (f"／曲 {audio_id}" if audio_id else "／曲なし")
+        if audio_id:
+            add_line("used_audio.txt", audio_id)
+        return mid
     else:
         children = []
         for u in urls:

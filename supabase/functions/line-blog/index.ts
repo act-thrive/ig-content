@@ -1,4 +1,7 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { type LineMessage, museMessages } from "./muse.ts";
+
+const RAW_BASE = "https://raw.githubusercontent.com/act-thrive/ig-content/main";
 
 const WP = "https://ai-work-note.com";
 const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
@@ -45,6 +48,31 @@ async function linePush(...texts: string[]) {
   const body = await res.text();
   if (!res.ok) throw new Error(`LINE push ${res.status}: ${body.slice(0, 300)}`);
   return `LINE push ${res.status}`;
+}
+
+// 文字以外（画像など）も送れる push。messages は5件まで
+async function linePushRaw(messages: LineMessage[]) {
+  const tok = await secret("line_channel_access_token");
+  const to = await secret("line_user_id");
+  const res = await fetch("https://api.line.me/v2/bot/message/push", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Authorization: "Bearer " + tok },
+    body: JSON.stringify({ to, messages }),
+  });
+  const body = await res.text();
+  if (!res.ok) throw new Error(`LINE push ${res.status}: ${body.slice(0, 300)}`);
+}
+
+// 週の Muse 動画の依頼を LINE で送る
+async function museSend(weekStart: string): Promise<string> {
+  const { data, error } = await sb.from("muse_requests")
+    .select("no,post_id,post_at,pose,hook_text,prompt_ja,prompt_en")
+    .eq("week_start", weekStart).order("no");
+  if (error) throw new Error(error.message);
+  if (!data || !data.length) throw new Error("no muse rows for " + weekStart);
+  const chunks = museMessages(data, RAW_BASE);
+  for (const c of chunks) await linePushRaw(c);
+  return `sent ${data.length} rows in ${chunks.length} pushes`;
 }
 
 async function lineReply(replyToken: string, ...texts: string[]) {
@@ -237,6 +265,10 @@ Deno.serve(async (req) => {
     }
     if (p.action === "resend") {
       try { return new Response(await resend(Number(p.id))); }
+      catch (e) { return new Response(String(e), { status: 500 }); }
+    }
+    if (p.action === "muse_send") {
+      try { return new Response(await museSend(String(p.week_start))); }
       catch (e) { return new Response(String(e), { status: 500 }); }
     }
     return new Response("ok");

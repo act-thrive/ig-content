@@ -60,3 +60,32 @@ export function museMessages(rows: MuseRow[], base: string): LineMessage[][] {
   for (let i = 0; i < all.length; i += 5) chunks.push(all.slice(i, i + 5));
   return chunks;
 }
+
+// ---- 受け取りの番号の割り当て ----
+export type SlotRow = { id: number; no: number; post_at: string; status: string; reserved_at: string | null };
+
+export const LEAD_MIN = 40;      // 投稿のこれより前でないと差し替えない
+export const RESERVE_MIN = 10;   // 番号の指定が有効な時間
+
+/** 送られてきた動画を入れる行を選ぶ。なければ null */
+export function pickSlot(rows: SlotRow[], now: Date): SlotRow | null {
+  const t = now.getTime();
+  const open = rows.filter((r) => r.status === "sent" && new Date(r.post_at).getTime() > t + LEAD_MIN * 60000);
+  const reserved = open
+    .filter((r) => r.reserved_at && t - new Date(r.reserved_at).getTime() <= RESERVE_MIN * 60000)
+    .sort((a, b) => new Date(b.reserved_at!).getTime() - new Date(a.reserved_at!).getTime());
+  if (reserved.length) return reserved[0];
+  open.sort((a, b) => new Date(a.post_at).getTime() - new Date(b.post_at).getTime() || a.no - b.no);
+  return open[0] || null;
+}
+
+/** 「⑤」「５」「5」「5番」→ 5。1〜14 以外や、ほかの文字が混ざるものは null */
+export function parseNo(text: string): number | null {
+  const t = text.trim();
+  let n: number | null = null;
+  const c = t.match(/^([①-⑳])$/);
+  if (c) n = c[1].charCodeAt(0) - 0x2460 + 1;
+  const d = t.replace(/[０-９]/g, (x) => String.fromCharCode(x.charCodeAt(0) - 0xfee0)).match(/^(\d{1,2})\s*番?$/);
+  if (d) n = parseInt(d[1]);
+  return n !== null && n >= 1 && n <= 14 ? n : null;
+}

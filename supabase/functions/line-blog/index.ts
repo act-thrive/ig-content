@@ -1,5 +1,5 @@
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { type LineMessage, museMessages } from "./muse.ts";
+import { circled, LEAD_MIN, type LineMessage, museMessages, parseNo, pickSlot, shortSlot } from "./muse.ts";
 
 const RAW_BASE = "https://raw.githubusercontent.com/act-thrive/ig-content/main";
 
@@ -73,6 +73,59 @@ async function museSend(weekStart: string): Promise<string> {
   const chunks = museMessages(data, RAW_BASE);
   for (const c of chunks) await linePushRaw(c);
   return `sent ${data.length} rows in ${chunks.length} pushes`;
+}
+
+// ---- Muse 動画の受け取り ----
+async function openMuseRows() {
+  const since = new Date(Date.now() + LEAD_MIN * 60000).toISOString();
+  const { data, error } = await sb.from("muse_requests")
+    .select("id,no,week_start,post_id,post_at,status,reserved_at")
+    .eq("status", "sent").gt("post_at", since).order("post_at");
+  if (error) throw new Error(error.message);
+  return data || [];
+}
+
+// 「5」などの番号だけの文字：次の動画をその番号に入れる
+async function museReserve(no: number): Promise<string> {
+  const row = (await openMuseRows()).find((r: any) => r.no === no);
+  if (!row) return `${circled(no)} は、もう動画が入っているか、投稿の時刻が近いため入れられません。`;
+  await sb.from("muse_requests").update({ reserved_at: new Date().toISOString() }).eq("id", row.id);
+  return `次の動画を ${circled(no)} ${shortSlot(row.post_at)}のリールに入れます。`;
+}
+
+async function lineContent(messageId: string): Promise<Uint8Array> {
+  const tok = await secret("line_channel_access_token");
+  const h = { Authorization: "Bearer " + tok };
+  for (let i = 0; i < 25; i++) {
+    const res = await fetch(`https://api-data.line.me/v2/bot/message/${messageId}/content`, { headers: h });
+    if (res.status === 200) return new Uint8Array(await res.arrayBuffer());
+    if (res.status !== 202) throw new Error(`LINE content ${res.status}`);
+    await res.body?.cancel();
+    const st = await fetch(`https://api-data.line.me/v2/bot/message/${messageId}/content/transcoding`, { headers: h });
+    const js = await st.json().catch(() => ({}));
+    if (js.status === "failed") throw new Error("LINE transcoding failed");
+    await new Promise((r) => setTimeout(r, 2000));
+  }
+  throw new Error("LINE content timeout");
+}
+
+// 動画が届いたとき：保存して番号に割り当て、結果の文字を返す
+async function museReceive(messageId: string): Promise<string> {
+  const rows = await openMuseRows();
+  const row = pickSlot(rows, new Date()) as any;
+  if (!row) return "今週の分はもう全部そろっています（または、投稿の時刻が近いリールしか残っていません）。";
+  let bytes: Uint8Array;
+  try { bytes = await lineContent(messageId); }
+  catch (e) { return "受け取れませんでした。もう一度送ってください。（" + String(e).slice(0, 80) + "）"; }
+  const path = `${row.week_start}/${String(row.no).padStart(2, "0")}_${row.post_id}.mp4`;
+  const up = await sb.storage.from("muse").upload(path, bytes, { contentType: "video/mp4", upsert: true });
+  if (up.error) return "受け取れませんでした。もう一度送ってください。（保存に失敗）";
+  await sb.from("muse_requests").update({
+    status: "received", video_path: path, line_message_id: messageId,
+    received_at: new Date().toISOString(), reserved_at: null, error: null,
+  }).eq("id", row.id);
+  const left = rows.filter((r: any) => r.id !== row.id).length;
+  return `${circled(row.no)} ${shortSlot(row.post_at)}のリールに入れます（あと${left}本）`;
 }
 
 async function lineReply(replyToken: string, ...texts: string[]) {
@@ -271,6 +324,16 @@ Deno.serve(async (req) => {
       try { return new Response(await museSend(String(p.week_start))); }
       catch (e) { return new Response(String(e), { status: 500 }); }
     }
+    if (p.action === "muse_fetch") {
+      // 組み込みタスクが動画を取りに行くための、30分だけ使えるURLを返す
+      try {
+        const { data: row } = await sb.from("muse_requests").select("video_path").eq("id", Number(p.id)).single();
+        if (!row?.video_path) throw new Error("no video for id " + p.id);
+        const { data, error } = await sb.storage.from("muse").createSignedUrl(row.video_path, 1800);
+        if (error || !data) throw new Error(error?.message || "sign failed");
+        return Response.json({ url: data.signedUrl });
+      } catch (e) { return new Response(String(e), { status: 500 }); }
+    }
     return new Response("ok");
   }
 
@@ -278,10 +341,27 @@ Deno.serve(async (req) => {
   const me = await secret("line_user_id");
   const events = JSON.parse(body).events || [];
   for (const ev of events) {
-    if (ev.type !== "message" || ev.message?.type !== "text" || !ev.replyToken) continue;
+    if (ev.type !== "message" || !ev.replyToken) continue;
+    const mtype = ev.message?.type;
+    if (mtype !== "text" && mtype !== "video") continue;
     if (ev.source?.userId !== me) { await lineReply(ev.replyToken, "このアカウントは通知専用です。"); continue; }
+    if (mtype === "video") {
+      // 動画の取り出しは時間がかかるので、LINE にはすぐ「ok」を返し、裏で処理して push で知らせる
+      const job = (async () => {
+        let msg: string;
+        try { msg = await museReceive(String(ev.message.id)); } catch (e) { msg = "受け取れませんでした。もう一度送ってください。（" + String(e).slice(0, 80) + "）"; }
+        try { await linePush(msg); } catch (_) { /* 送れなくても何もしない */ }
+      })();
+      // deno-lint-ignore no-explicit-any
+      const rt = (globalThis as any).EdgeRuntime;
+      if (rt?.waitUntil) rt.waitUntil(job); else await job;
+      continue;
+    }
     let ans: string[];
-    try { ans = await handleText(ev.message.text); } catch (e) { ans = ["エラー：" + String(e).slice(0, 300)]; }
+    try {
+      const no = parseNo(ev.message.text);
+      ans = no !== null ? [await museReserve(no)] : await handleText(ev.message.text);
+    } catch (e) { ans = ["エラー：" + String(e).slice(0, 300)]; }
     await lineReply(ev.replyToken, ...ans);
   }
   return new Response("ok");

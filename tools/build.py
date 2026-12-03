@@ -153,7 +153,105 @@ def run(cmd):
         raise RuntimeError(" ".join(cmd[:3]) + "...\n" + r.stderr[-1500:])
 
 
-def make_reel(page, post, outdir):
+MUSE_MIN, MUSE_MAX = 2.5, 3.0   # Muse の動画を使う長さ（秒）
+ENC = ["-c:v", "libx264", "-preset", "veryfast", "-profile:v", "high", "-pix_fmt", "yuv420p",
+       "-r", "30", "-b:v", "3000k", "-maxrate", "5M", "-bufsize", "8M",
+       "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart"]
+
+
+def parse_args(argv):
+    """['c.json', '--only', 'A', '--muse', 'A=x.mp4'] → (['c.json'], {'A'}, {'A': 'x.mp4'})"""
+    paths, only, muse = [], set(), {}
+    it = iter(argv)
+    for a in it:
+        if a == "--only":
+            only.add(next(it))
+        elif a == "--muse":
+            k, _, v = next(it).partition("=")
+            muse[k] = v
+        else:
+            paths.append(a)
+    for k in muse:
+        if k not in only:
+            raise ValueError(f"--muse {k} は --only {k} と一緒に指定してください")
+    return paths, only, muse
+
+
+def muse_filter(w, h, dur):
+    """Muse の動画を 1080x1920・30fps にそろえる ffmpeg の -vf と、使う長さ（秒）を返す"""
+    scale = "scale=-2:1920" if w / h > 1080 / 1920 else "scale=1080:-2"
+    vf = f"{scale},crop=1080:1920,setsar=1,fps=30"
+    if dur < MUSE_MIN:
+        vf += f",tpad=stop_mode=clone:stop_duration={round(MUSE_MIN - dur, 2):g}"
+        return vf, MUSE_MIN
+    return vf, round(min(dur, MUSE_MAX), 2)
+
+
+HOOK_OVERLAY_CSS = """
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:'Noto Sans CJK JP','Noto Sans JP',sans-serif;color:#1E2A3A}
+.bar{position:absolute;left:0;top:0;width:100%;height:22px;background:#E8743B}
+.card{position:absolute;left:60px;top:200px;width:960px;padding:56px 36px 60px;border-radius:48px;background:rgba(246,243,236,.86)}
+.brand{font-size:26px;color:#7A8594;letter-spacing:.04em;margin-bottom:36px}
+em{font-style:normal;color:#E8743B}
+.kicker{display:inline-block;background:#1E2A3A;color:#fff;font-size:40px;font-weight:700;padding:14px 32px;border-radius:999px}
+.title{font-size:112px;font-weight:900;line-height:1.28;white-space:pre;margin-top:44px}
+.sub{font-size:46px;color:#4A5668;font-weight:500;margin-top:40px}
+"""
+
+
+def hook_overlay_png(page, hook, path):
+    """hook の文字だけを、背景透明の 1080x1920 の画像にする（Muse の動画に重ねる用）"""
+    inner = (f'<div class="bar"></div><div class="card"><div class="brand">AIで仕事をラクにする｜{e(HANDLE)}</div>'
+             f'<div class="kicker">{e(hook.get("kicker") or "AI活用")}</div>'
+             f'<div class="title">{em(hook["text"])}</div>'
+             + (f'<div class="sub">{e(hook["sub"])}</div>' if hook.get("sub") else "") + "</div>")
+    page.set_viewport_size({"width": 1080, "height": 1920})
+    page.set_content(f'<html><head><meta charset="utf-8"><style>{HOOK_OVERLAY_CSS}</style></head><body>{inner}</body></html>')
+    page.evaluate("""() => { const el = document.querySelector('.title'); let fs = 112;
+      while (el.scrollWidth > 888 && fs > 30) { fs -= 2; el.style.fontSize = fs + 'px'; } }""")
+    page.wait_for_timeout(150)
+    page.screenshot(path=path, omit_background=True)
+
+
+def probe(video):
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height:format=duration",
+                        "-of", "json", video], capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError("ffprobe failed: " + r.stderr[-500:])
+    d = json.loads(r.stdout)
+    st = d["streams"][0]
+    return int(st["width"]), int(st["height"]), float(d["format"]["duration"])
+
+
+def make_reel_muse(page, post, outdir, video):
+    """出だし（hook）を「Muse の動画（音なし）＋ hook の文字」に差し替えたリール"""
+    scenes = post["scenes"]
+    if not scenes or scenes[0].get("type") != "hook":
+        raise ValueError(f"{post['id']}: 最初の場面が hook ではないので Muse の動画を入れられません")
+    w, h, dur = probe(video)
+    vf, length = muse_filter(w, h, dur)
+    ov = os.path.join(outdir, "tmp_hook.png")
+    hook_overlay_png(page, scenes[0], ov)
+    opening = os.path.join(outdir, "tmp_open.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", video, "-loop", "1", "-i", ov,
+         "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+         "-filter_complex", f"[0:v]{vf}[bg];[bg][1:v]overlay=0:0:shortest=0,format=yuv420p[v]",
+         "-map", "[v]", "-map", "2:a", "-t", f"{length:g}", *ENC, opening])
+    make_reel(page, {**post, "scenes": scenes[1:]}, outdir, out="tmp_rest.mp4", cover=False)
+    rest = os.path.join(outdir, "tmp_rest.mp4")
+    final = os.path.join(outdir, "tmp_final.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", opening, "-i", rest,
+         "-filter_complex", "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", *ENC, final])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.5", "-i", final, "-frames:v", "1", "-q:v", "3",
+         os.path.join(outdir, "cover.jpg")])
+    os.replace(final, os.path.join(outdir, "reel.mp4"))
+    for f in (ov, opening, rest):
+        os.remove(f)
+    return ["reel.mp4", "cover.jpg"]
+
+
+def make_reel(page, post, outdir, out="reel.mp4", cover=True):
     """くまのアニメーションつきリール（tools/reel_anim.html を1フレームずつ撮影して動画にする）"""
     tpl = open(os.path.join(ROOT, "tools", "reel_anim.html"), encoding="utf-8").read()
     bears = {}
@@ -183,12 +281,12 @@ def make_reel(page, post, outdir):
             page.evaluate(f"render({t})")
             shot = page.screenshot(type="jpeg", quality=92)
             ff.stdin.write(shot)
-            if abs(t - cover_t) < 1 / 60:
+            if cover and abs(t - cover_t) < 1 / 60:
                 open(os.path.join(outdir, "cover.jpg"), "wb").write(shot)
         ff.stdin.close()
         if ff.wait() != 0:
             raise RuntimeError("ffmpeg (reel) failed: " + ff.stderr.read().decode()[-1500:])
-        os.replace(tmp, os.path.join(outdir, "reel.mp4"))
+        os.replace(tmp, os.path.join(outdir, out))
     return ["reel.mp4", "cover.jpg"]
 
 
@@ -212,8 +310,9 @@ def make_carousel(page, post, outdir):
     return files
 
 
-def main(paths):
+def main(argv):
     from playwright.sync_api import sync_playwright
+    paths, only, muse = parse_args(argv)
     mpath = os.path.join(ROOT, "manifest.json")
     manifest = json.load(open(mpath, encoding="utf-8")) if os.path.exists(mpath) else {"items": []}
     items = {it["id"]: it for it in manifest["items"]}
@@ -222,13 +321,17 @@ def main(paths):
         page = b.new_page()
         for path in paths:
             for post in json.load(open(path, encoding="utf-8"))["posts"]:
+                if only and post["id"] not in only:
+                    continue
                 if len(post.get("caption", "")) > 2200:
                     raise ValueError(f"{post['id']}: キャプションが2200字を超えています")
                 outdir = os.path.join(ROOT, "media", post["id"])
                 os.makedirs(outdir, exist_ok=True)
                 for f in os.listdir(outdir):
                     os.remove(os.path.join(outdir, f))
-                if post["type"] == "reel":
+                if post["type"] == "reel" and post["id"] in muse:
+                    files = make_reel_muse(page, post, outdir, muse[post["id"]])
+                elif post["type"] == "reel":
                     files = make_reel(page, post, outdir)
                 else:
                     files = make_carousel(page, post, outdir)

@@ -191,11 +191,11 @@ HOOK_OVERLAY_CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:'Noto Sans CJK JP','Noto Sans JP',sans-serif;color:#1E2A3A}
 .bar{position:absolute;left:0;top:0;width:100%;height:22px;background:#E8743B}
-.card{position:absolute;left:60px;top:200px;width:960px;padding:56px 36px 60px;border-radius:48px;background:rgba(246,243,236,.86)}
-.brand{font-size:26px;color:#7A8594;letter-spacing:.04em;margin-bottom:36px}
+.card{position:absolute;left:60px;bottom:270px;width:960px;padding:40px 36px 44px;border-radius:48px;background:rgba(246,243,236,.86)}
+.brand{font-size:26px;color:#7A8594;letter-spacing:.04em;margin-bottom:24px}
 em{font-style:normal;color:#E8743B}
 .kicker{display:inline-block;background:#1E2A3A;color:#fff;font-size:40px;font-weight:700;padding:14px 32px;border-radius:999px}
-.title{font-size:112px;font-weight:900;line-height:1.28;white-space:pre;margin-top:44px}
+.title{font-size:92px;font-weight:900;line-height:1.24;white-space:pre;margin-top:28px}
 .sub{font-size:46px;color:#4A5668;font-weight:500;margin-top:40px}
 """
 
@@ -208,7 +208,7 @@ def hook_overlay_png(page, hook, path):
              + (f'<div class="sub">{e(hook["sub"])}</div>' if hook.get("sub") else "") + "</div>")
     page.set_viewport_size({"width": 1080, "height": 1920})
     page.set_content(f'<html><head><meta charset="utf-8"><style>{HOOK_OVERLAY_CSS}</style></head><body>{inner}</body></html>')
-    page.evaluate("""() => { const el = document.querySelector('.title'); let fs = 112;
+    page.evaluate("""() => { const el = document.querySelector('.title'); let fs = 92;
       while (el.scrollWidth > 888 && fs > 30) { fs -= 2; el.style.fontSize = fs + 'px'; } }""")
     page.wait_for_timeout(150)
     page.screenshot(path=path, omit_background=True)
@@ -225,7 +225,8 @@ def probe(video):
 
 
 def make_reel_muse(page, post, outdir, video):
-    """出だし（hook）を「Muse の動画（音なし）＋ hook の文字」に差し替えたリール"""
+    """出だし（hook）を「Muse の動画（音なし）＋ hook の文字」に差し替えたリール。
+    文字の帯は下寄せ（Muse の動画はくまが中央・上下に余白があるため。下端270pxはインスタの説明文と重なるので空ける）"""
     scenes = post["scenes"]
     if not scenes or scenes[0].get("type") != "hook":
         raise ValueError(f"{post['id']}: 最初の場面が hook ではないので Muse の動画を入れられません")

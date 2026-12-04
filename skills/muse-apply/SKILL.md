@@ -35,7 +35,7 @@ Instagram（@556bear_556）のリールの出だし（最初の2〜3秒）を、
    2. ダウンロード：`mkdir -p muse_in && curl -sSf -m 120 -o muse_in/<post_id>.mp4 '<url>'`
    3. その投稿が入っている JSON を探す：`grep -l '"id": "<post_id>"' content/*.json`
    4. 作り直す：`python3 tools/build.py <そのJSON> --only <post_id> --muse <post_id>=muse_in/<post_id>.mp4`（1本1〜2分。timeout は長めに）
-   5. 確認：`ffprobe` で 1080x1920・音声ありを確かめ、0.5秒・1.5秒・3.5秒のコマを切り出して見る。**1秒目〜1.5秒目に結論の文字が読めること**。読めない・真っ黒・動画が崩れている場合は、`git checkout -- media/<post_id> manifest.json` で元に戻し、その行を `failed`（error に理由）にする。
+   5. 確認：`ffprobe` で 1080x1920・音声ありを確かめ、0.5秒・1.5秒・3.5秒のコマを切り出して見る。**1秒目〜1.5秒目に結論の文字が読めること**。`storyboards/<post_id>.json` がある投稿は、Muse の動画まるごとにテロップを重ねた版になる（長さは Muse の動画と同じ）。このときは最後の1秒のコマも見て、締めの文字が読めることも確かめる。読めない・真っ黒・動画が崩れている場合は、`git checkout -- media/<post_id> manifest.json` で元に戻し、その行を `failed`（error に理由）にする。
    6. 成功したら、その行の id を「成功リスト」に入れておく（まだ applied にしない）。
 5. **push の直前にもう一度、40分のルールを確かめる**：成功リストのうち `post_at < now() + interval '40 minutes'` になったものは、`git checkout -- media/<post_id>` で元に戻し、`expired` にする。
 6. **まとめて push**：成功リストが1件以上あれば

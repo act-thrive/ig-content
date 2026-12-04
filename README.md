@@ -33,3 +33,9 @@ Instagram（@556bear_556）の自動投稿用の素材置き場です。
 - サーバーの `igpost.py` が1日1回（朝5時以降の最初の実行）、最近45日の投稿の反応（リーチ・保存・シェア・いいね・コメント・再生）とフォロワー数を集計し、公開フォルダの `insights.json`（https://ai-work-note.com/ig-media/insights.json）に書き出す。
 - 週次タスクが Supabase の `private.ig_insights_request()` → `private.ig_insights_import(番号)` で取り込み、`public.ig_insights` と `public.ig_account_daily` に記録する。
 - 投稿JSONの `angle`（型）と `category`（話題／季節／定番／ブログ誘導）と突き合わせて、伸びた切り口を分析する（`skills/ig-trend-analyst/SKILL.md` の手順0）。
+
+## Muse の動画でリールをまるごと作る（2026/12/4〜）
+1. 土 22:13、このパソコンの定期タスクが `skills/muse-storyboard` に従い、`python tools/storyboard.py content/<ファイル>.json --only <ID>` で Codex に絵コンテを作らせ、`storyboards/<ID>.json`・`.md` を push して、LINE に依頼（①〜⑭）を送る。
+2. ジンさんが Muse で動画を作り、LINE に番号順で送る。
+3. 組み込みタスクが `build.py --muse <ID>=<動画>` を実行。`storyboards/<ID>.json` があれば、動画まるごとに絵コンテの時刻どおりテロップを重ねる（無ければ出だし3秒だけ差し替え）。
+4. パソコンが止まっていた週は、土 23:43 のクラウドのタスク（`skills/muse-request`）が出だし3秒用の依頼を送る。

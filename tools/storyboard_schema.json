@@ -1,0 +1,20 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["duration", "concept", "pose", "cuts", "telops", "prompt_ja", "prompt_en"],
+  "properties": {
+    "duration": {"type": "number"},
+    "concept": {"type": "string"},
+    "pose": {"type": "string", "enum": ["wave", "point", "idea", "good", "surprise", "thanks", "think"]},
+    "cuts": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["start", "end", "shot", "action", "camera", "light", "sound"],
+      "properties": {"start": {"type": "number"}, "end": {"type": "number"}, "shot": {"type": "string"},
+        "action": {"type": "string"}, "camera": {"type": "string"}, "light": {"type": "string"}, "sound": {"type": "string"}}}},
+    "telops": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+      "required": ["start", "end", "kicker", "title", "body"],
+      "properties": {"start": {"type": "number"}, "end": {"type": "number"}, "kicker": {"type": "string"},
+        "title": {"type": "string"}, "body": {"type": "string"}}}},
+    "prompt_ja": {"type": "string"},
+    "prompt_en": {"type": "string"}
+  }
+}

@@ -1,0 +1,8 @@
+{"duration": 20, "concept": "試作", "pose": "wave",
+ "cuts": [{"start": 0, "end": 3, "shot": "胸上", "action": "顔を上げる", "camera": "寄り", "light": "柔光", "sound": "ポン"}],
+ "telops": [
+  {"start": 0, "end": 3, "kicker": "年末の振り返り", "title": "振り返りは\nAIに**質問**させる", "body": ""},
+  {"start": 3, "end": 11, "kicker": "**1つずつ**聞いてもらう", "title": "", "body": "今年の仕事を振り返りたい。\n質問を1つずつして"},
+  {"start": 11, "end": 20, "kicker": "毎日1つ", "title": "お昼は\n**スライド**の頼み方", "body": ""}
+ ],
+ "prompt_ja": "テスト", "prompt_en": "test"}

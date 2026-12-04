@@ -252,6 +252,81 @@ def make_reel_muse(page, post, outdir, video):
     return ["reel.mp4", "cover.jpg"]
 
 
+FULL_CSS = """
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:transparent;font-family:'Noto Sans CJK JP','Noto Sans JP','Yu Gothic',sans-serif;color:#1E2A3A}
+.brand{position:absolute;left:48px;top:64px;font-size:30px;font-weight:700;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.card{position:absolute;left:54px;right:54px;bottom:300px;padding:34px 40px 40px;border-radius:40px;background:rgba(246,243,236,.9);box-shadow:0 10px 30px rgba(30,42,58,.18)}
+.kicker{display:inline-block;background:#1E2A3A;color:#fff;font-size:36px;font-weight:700;padding:10px 28px;border-radius:999px}
+.kicker em{color:#FFB27A}
+.title{font-size:84px;font-weight:900;line-height:1.22;margin-top:20px;white-space:nowrap}
+.body{font-size:50px;font-weight:700;line-height:1.45;margin-top:18px;color:#24324A;white-space:nowrap}
+em{font-style:normal;color:#E8743B}
+"""
+
+
+def load_storyboard(post_id):
+    """storyboards/<id>.json（Codex の絵コンテ）。無ければ None"""
+    p = os.path.join(ROOT, "storyboards", f"{post_id}.json")
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else None
+
+
+def scale_telops(telops, sb_dur, video_dur):
+    """絵コンテの時刻を、実際の動画の長さに合わせて伸び縮みさせる。最後の文字は動画の終わりまで出す"""
+    k = video_dur / sb_dur
+    out = [{**t, "start": round(t["start"] * k, 2), "end": round(t["end"] * k, 2)} for t in telops]
+    if out:
+        out[-1]["end"] = round(video_dur, 2)
+    return out
+
+
+def telop_inner(t):
+    br = lambda s: em(s).replace("\n", "<br>")
+    return (f'<div class="brand">{e(HANDLE)}</div><div class="card">'
+            + (f'<div class="kicker">{br(t["kicker"])}</div>' if t.get("kicker") else "")
+            + (f'<div class="title">{br(t["title"])}</div>' if t.get("title") else "")
+            + (f'<div class="body">{br(t["body"])}</div>' if t.get("body") else "") + "</div>")
+
+
+def make_reel_full(page, post, outdir, video, sb):
+    """Muse の動画（まるごと）に、絵コンテの時刻どおりテロップを重ねたリール"""
+    w, h, dur = probe(video)
+    scale = "scale=-2:1920" if w / h > 1080 / 1920 else "scale=1080:-2"
+    telops = scale_telops(sb["telops"], float(sb["duration"]), dur)
+    page.set_viewport_size({"width": 1080, "height": 1920})
+    pngs = []
+    for i, t in enumerate(telops):
+        page.set_content(f'<html><head><meta charset="utf-8"><style>{FULL_CSS}</style></head><body>{telop_inner(t)}</body></html>')
+        page.evaluate("""() => { for (const [sel, max] of [['.title', 84], ['.body', 50]]) {
+            const el = document.querySelector(sel); if (!el) continue; let fs = max;
+            while (el.scrollWidth > 892 && fs > 24) { fs -= 2; el.style.fontSize = fs + 'px'; } } }""")
+        page.wait_for_timeout(100)
+        f = os.path.join(outdir, f"tmp_t{i}.png")
+        page.screenshot(path=f, omit_background=True)
+        pngs.append(f)
+    has_audio = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "a", "-show_entries", "stream=index",
+                                "-of", "csv=p=0", video], capture_output=True, text=True).stdout.strip() != ""
+    args = ["ffmpeg", "-y", "-loglevel", "error", "-i", video]
+    for f in pngs:
+        args += ["-i", f]
+    if not has_audio:
+        args += ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+    chain, last = [f"[0:v]{scale},crop=1080:1920,setsar=1,fps=30[b]"], "[b]"
+    for i, t in enumerate(telops):
+        chain.append(f"{last}[{i + 1}:v]overlay=0:0:enable='between(t,{t['start']},{t['end'] - 0.001:.3f})'[v{i}]")
+        last = f"[v{i}]"
+    chain.append(f"{last}format=yuv420p[vo]")
+    audio = "0:a" if has_audio else f"{len(pngs) + 1}:a"
+    tmp = os.path.join(outdir, "tmp_full.mp4")
+    run(args + ["-filter_complex", ";".join(chain), "-map", "[vo]", "-map", audio, "-t", f"{dur:.3f}", *ENC, tmp])
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", "1.5", "-i", tmp, "-frames:v", "1", "-q:v", "3",
+         os.path.join(outdir, "cover.jpg")])
+    os.replace(tmp, os.path.join(outdir, "reel.mp4"))
+    for f in pngs:
+        os.remove(f)
+    return ["reel.mp4", "cover.jpg"]
+
+
 def make_reel(page, post, outdir, out="reel.mp4", cover=True):
     """くまのアニメーションつきリール（tools/reel_anim.html を1フレームずつ撮影して動画にする）"""
     tpl = open(os.path.join(ROOT, "tools", "reel_anim.html"), encoding="utf-8").read()
@@ -330,7 +405,9 @@ def main(argv):
                 os.makedirs(outdir, exist_ok=True)
                 for f in os.listdir(outdir):
                     os.remove(os.path.join(outdir, f))
-                if post["type"] == "reel" and post["id"] in muse:
+                if post["type"] == "reel" and post["id"] in muse and load_storyboard(post["id"]):
+                    files = make_reel_full(page, post, outdir, muse[post["id"]], load_storyboard(post["id"]))
+                elif post["type"] == "reel" and post["id"] in muse:
                     files = make_reel_muse(page, post, outdir, muse[post["id"]])
                 elif post["type"] == "reel":
                     files = make_reel(page, post, outdir)

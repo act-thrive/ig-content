@@ -1,17 +1,17 @@
 ---
 name: muse-storyboard
-description: 来週のリール14本について、このパソコンの Codex でプロ仕様の絵コンテと Muse 用プロンプトを作り、GitHub に保存して、ジンさんの LINE に依頼を送る（土曜の夜にこのパソコンの定期タスクが使う）。
+description: 来週のリール14本について、このパソコンの Codex でプロ仕様の絵コンテと Muse 用プロンプトを作り、GitHub に保存して、依頼を記録する（Muse への送信は skills/muse-browser）（土曜の夜にこのパソコンの定期タスクが使う）。
 ---
 
 # Codex の絵コンテで Muse の依頼を送る
 
-報告は日本語で短く。**成功しても LINE で報告はしない**（依頼そのものが LINE に届くため）。秘密情報は読まない・書き出さない。
+報告は日本語で短く。**LINE は送らない**（記録できなかったときだけ例外）。秘密情報は読まない・書き出さない。
 
 ## 前提
 - 作業フォルダ：`C:\dev\ig-content`（act-thrive/ig-content）。Bash（Git Bash）で動かす。
 - 道具の場所：最初に `export PATH="/c/Users/Admin/AppData/Local/Programs/Python/Python312:/c/Users/Admin/AppData/Local/Programs/Python/Python312/Scripts:$PATH"; export PYTHONIOENCODING=utf-8`。Codex は `codex`（ログイン済み）。
 - Supabase は Supabase の `execute_sql`（project_id: `gxpnfftlixwyhxafcgdy`）。
-- 動かなかった週は、土 23:43 のクラウドのタスク（skills/muse-request）が「出だし3秒」の依頼を代わりに送る。だから、**失敗しても LINE で知らせなくてよい**。
+- 動かなかった週は、土 23:43 のクラウドのタスク（skills/muse-request）が「出だし3秒」の依頼を代わりに記録する。だから、**失敗しても LINE で知らせなくてよい**。
 
 ## 手順
 1. `cd /c/dev/ig-content && git checkout main && git pull --ff-only origin main`（ほかの変更が残っていて切り替えられないときは、何もせず理由を報告して終わる）。
@@ -31,6 +31,6 @@ description: 来週のリール14本について、このパソコンの Codex �
    values (…), (…) on conflict (post_id) do nothing;
    ```
    文字の中の `'` は `''` にする。長いので数件ずつに分けてもよい。
-6. **LINE に送る**：`select private.blog_action('{"action":"muse_send","week_start":"<同じ日付>"}'::jsonb) as rid;` → 数秒後に `select status_code, content from net._http_response where id=<rid>;` が 200 なら成功。
-7. 送れなかったときだけ `select private.notify_line('⚠️ 来週の Muse 動画の依頼を送れませんでした：<理由を短く>');`。
-8. **報告**：作れた本数・作れなかった ID と理由・送れたかどうか。
+6. **LINE には送らない**：依頼は、パソコンが開いているときに定期タスク（skills/muse-browser）が Claude から直接 Muse に送る（パソコンが閉じたままなら、skills/muse-apply の手順0が LINE で代わりに送る）。
+7. insert できなかったときだけ `select private.notify_line('⚠️ 来週の Muse 動画の依頼を作れませんでした：<理由を短く>');`。
+8. **報告**：作れた本数・作れなかった ID と理由・記録できたかどうか。

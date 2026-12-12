@@ -5,7 +5,7 @@ description: ジンさんが LINE で送り返した Muse の動画を、リー�
 
 # Muse の動画をリールに組み込む
 
-Instagram（@556bear_556）のリールの出だし（最初の2〜3秒）を、ジンさんが Meta の Muse で作って LINE に送り返した動画に差し替えるタスクです。報告はすべて日本語で、短く。**LINE は送らない**（成功でも失敗でも）。
+Instagram（@556bear_556）のリールの出だし（最初の2〜3秒）を、ジンさんが Meta の Muse で作って LINE に送り返した動画に差し替えるタスクです。報告はすべて日本語で、短く。**LINE は送らない**（成功でも失敗でも。手順0の依頼だけは例外）。
 
 ## 前提
 - リポジトリ act-thrive/ig-content が手元にある（なければ clone する）。作業はリポジトリの一番上で行う。
@@ -16,6 +16,15 @@ Instagram（@556bear_556）のリールの出だし（最初の2〜3秒）を、
 - 秘密情報（トークン・キー）は読まない・書き出さない。Muse の元動画は `muse_in/` に置く（.gitignore 済み。コミットしない）。
 
 ## 手順
+0. **LINE での代わりの依頼（パソコンが閉じていたとき）**：ふだんは Claude が内蔵ブラウザで Muse に直接頼む（skills/muse-browser）。まだ Muse に頼めていない週が、最初のリールの30時間前になっても残っていたら、LINE で依頼を送る：
+   ```sql
+   select week_start, count(*) n, min(post_at) first_at from public.muse_requests
+   where status='sent' and muse_thread is null and line_sent_at is null
+   group by week_start having min(post_at) < now() + interval '30 hours';
+   ```
+   あれば week_start ごとに `select private.blog_action('{"action":"muse_send","week_start":"<週>"}'::jsonb) as rid;` → 数秒後に `select status_code from net._http_response where id=<rid>;` が 200 なら
+   `update public.muse_requests set line_sent_at=now() where week_start='<週>' and line_sent_at is null;`。
+   この LINE は依頼そのものなので、これだけは送ってよい。
 1. **間に合わないものを締める**
    ```sql
    update public.muse_requests set status='expired'

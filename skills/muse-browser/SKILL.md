@@ -83,17 +83,19 @@ order by post_at;
 1. **道具を置く**（ページを開くたびに1回）：
    ```js
    window.__ext = async (n) => { const sleep=ms=>new Promise(r=>setTimeout(r,ms)); await sleep(2000);
-    const d=document.querySelector('[role=dialog]'); const v=d&&[...d.querySelectorAll('video')].find(v=>v.videoHeight>=1000);
+    const d=document.querySelector('[role=dialog]'); const vs=d?[...d.querySelectorAll('video')].filter(v=>v.currentSrc||v.src):[];
+    const v=vs.find(v=>v.videoHeight>=1000)||vs[vs.length-1];
     const nm=d?d.innerText.split('\n')[0]:''; if(!v||nm!==n) return 'mismatch:'+nm;
-    const blob=await (await fetch(v.currentSrc||v.src)).blob(); const buf=new Uint8Array(await blob.arrayBuffer());
+    const blob=await (await fetch(v.currentSrc||v.src)).blob(); if(!blob.type.startsWith('video')) return 'notvideo:'+blob.type;
+    const buf=new Uint8Array(await blob.arrayBuffer());
     let s=''; for(let i=0;i<buf.length;i+=0x8000) s+=String.fromCharCode(...buf.subarray(i,i+0x8000));
     window.__vids=window.__vids||{}; window.__vids[n]=btoa(s);
     d.querySelectorAll('button[aria-label*="閉じる"]').forEach(b=>b.click());
-    return {n,len:window.__vids[n].length,w:v.videoWidth,h:v.videoHeight,d:v.duration,parts:Math.ceil(window.__vids[n].length/400000)}; };
+    return {n,len:window.__vids[n].length,type:blob.type,parts:Math.ceil(window.__vids[n].length/400000)}; };
    window.__part=(n,i)=>{const s=window.__vids[n]; const k=Math.ceil(s.length/400000); return `@@MUSE@@${n}@@${i}@@${k}@@${s.length}@@`+s.slice(i*400000,(i+1)*400000)+'#'.repeat(300000);};
    'ok'
    ```
-2. **1本ずつ開いて読み込む**：`find` で見つけたボタンを `computer` の `left_click`（ref）で押し、すぐに `javascript_tool` で `await window.__ext('<post_id>.mp4')`。`mismatch` が出たら、ダイアログを閉じて（`document.querySelectorAll('[role=dialog] button[aria-label*="閉じる"]').forEach(b=>b.click())`）2秒待ってからやり直す。
+2. **1本ずつ開いて読み込む**：`find` で見つけたボタンを `computer` の `left_click`（ref）で押し、すぐに `javascript_tool` で `await window.__ext('<post_id>.mp4')`。`mismatch` が出たら、ダイアログを閉じて（`document.querySelectorAll('[role=dialog] button[aria-label*="閉じる"]').forEach(b=>b.click())`）2秒待ってからやり直す。`notvideo` や、ダイアログが開かない（名前が「メディアのプレビュー」）ときは、`screenshot` を撮って、その動画のサムネイル（くまの絵）を座標でクリックして開き直す。
 3. **取り出す**：読み込んだ動画ごとに、`parts` の数だけ `window.__part('<post_id>.mp4', 0)`、`window.__part('<post_id>.mp4', 1)` … を `javascript_tool` で実行する（1回に1つ。いくつかを並べて同時に呼んでよい）。結果は大きいので自動でファイルに保存される（`#` の詰め物は、小さい断片が会話に直接出てしまうのを防ぐため。消さないこと）。
 4. **組み立てる**：`python3 -I tools/muse_collect.py /tmp/claude-tool-results muse_in`（保存先のフォルダが違うときは、ツールの結果に書かれたフォルダを渡す）。そろった動画が `muse_in/<post_id>.mp4` にできる。「足りない」と出た断片だけ、もう一度 3 を行う。
 5. **確かめる**：`ffprobe` で縦長（高さ > 幅）であること、2秒目のコマを切り出して、くま（オレンジのマフラーの茶色の子ぐま）が写っていて文字が入っていないことを見る。正方形の動画の上下にクリーム色の帯がついたものは使ってよい。指の数など、hook の数字と動きが合わないものは使ってよいが報告に書く。くまが写っていない・崩れているものは `failed`（error に理由）。

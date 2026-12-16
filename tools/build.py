@@ -351,7 +351,9 @@ def make_reel(page, post, outdir, out="reel.mp4", cover=True):
                                "-r", "30", "-b:v", "3000k", "-maxrate", "5M", "-bufsize", "8M",
                                "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-movflags", "+faststart", tmp],
                               stdin=subprocess.PIPE, stderr=subprocess.PIPE)
-        cover_t = min(2.4, total)
+        # 表紙は出だし（hook）の文字が出ている瞬間を使う（2秒の hook だと2.4秒目は次の場面になるため）
+        hook_sec = post["scenes"][0].get("sec")
+        cover_t = round(min(2.4, total, hook_sec * 0.75 if hook_sec else 2.4) * 30) / 30
         for f in range(int(total * 30)):
             t = f / 30
             page.evaluate(f"render({t})")

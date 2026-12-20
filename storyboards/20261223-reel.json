@@ -1,0 +1,130 @@
+{
+ "duration": 27.0,
+ "concept": "質問を生成りのカード、答えをミント色の裏面で表現。最後の1枚だけ裏返しても色が変わらず、くまの表情と動きで「要確認」を伝える。\n頼み方の全文と回答例2つ、保存用チェックを読み切れるよう、全27秒で構成。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。くまの顔を上部中央、カードを胸元に配置。下1/3は無地の机の前面。",
+   "action": "0.0秒から両前足の中で生成りのカード5枚が扇状に滑り、くまが目を丸くする。0.5秒で落ちかけた1枚を受け止め、1.3秒でほっと笑う。2.5秒までにカードの端をトンとそろえる。",
+   "camera": "冒頭0.4秒だけ約6％寄り、その後は固定。",
+   "light": "左上からの柔らかな暖色光。瞳の小さな映り込みと毛のふわふわ感を際立たせる。",
+   "sound": "冒頭に小さな紙の擦れる音。束をそろえる軽いトンという音。"
+  },
+  {
+   "start": 2.5,
+   "end": 7.5,
+   "shot": "斜め正面のミディアム。左にくま、右に無地のノートPC。机上のカードも上2/3に収める。",
+   "action": "2.5〜3.5秒でカードの束をPCの横に置く。3.5〜5.5秒で前足を交互に小さく動かして入力。5.5〜6.5秒で入力を止め、画面に顔を少し寄せる。6.5〜7.5秒で耳をぴくっと動かし、期待した表情になる。",
+   "camera": "固定。画面の光とくまの横顔が同時に見える角度。",
+   "light": "左上の暖色光を維持。PCからの均一な淡い光を頬にわずかに反射させる。",
+   "sound": "控えめな入力音を数回。最後は静かにする。"
+  },
+  {
+   "start": 7.5,
+   "end": 13.5,
+   "shot": "斜め上からの手元寄り。机の中央に生成りのカード2枚を横並びで大きく見せ、奥にくまの顔を入れる。",
+   "action": "7.5〜8.5秒で左のカードを前足で裏返し、無地のミント色の面を見せる。8.5〜10.5秒でくまが一度うなずく。10.5〜11.5秒で右のカードも同じように裏返す。11.5〜13.5秒で2枚を見渡し、満足そうに微笑む。",
+   "camera": "固定。2回の動作を同じ構図とテンポで見せる。",
+   "light": "左上からの拡散光。生成りと淡いミントの色差がわかる自然な明るさ。",
+   "sound": "8.5秒と11.5秒に同じ小さな紙のめくれる音。"
+  },
+  {
+   "start": 13.5,
+   "end": 16,
+   "shot": "やや引いた斜め俯瞰。左にミント面のカード4枚、右に生成りのカード1枚。奥にくまの顔。",
+   "action": "13.5〜14.3秒で右端の1枚を裏返す。裏も生成りのまま。14.3〜15.2秒でくまが動きを止め、目をぱちっと瞬かせる。15.2〜16.0秒で首を少しかしげ、その1枚を右へ離す。",
+   "camera": "固定。色の違う1枚と表情を同時に見せる。",
+   "light": "同じ暖色の拡散光。カードの間にはごく薄い接地影だけを残す。",
+   "sound": "紙をめくる音の後に短い無音。警告音は入れない。"
+  },
+  {
+   "start": 16,
+   "end": 19.5,
+   "shot": "斜め正面の胸元寄り。くまが持つミント色のカードと右奥のPCを画面上側に配置。",
+   "action": "16.0〜17.0秒でミント色のカードを1枚持ち上げる。17.0〜18.5秒でカードとPCを交互に見比べ、少し真剣な顔になる。18.5〜19.5秒でゆっくりうなずき、元の位置に戻す。生成りの1枚は離したままにする。",
+   "camera": "固定。視線の往復が伝わる斜め前の角度。",
+   "light": "左上の柔らかな光。頬とオレンジのマフラーに穏やかなハイライト。",
+   "sound": "カードを持ち上げる小さな紙音と、置く音だけ。"
+  },
+  {
+   "start": 19.5,
+   "end": 23.5,
+   "shot": "正面寄りの軽い俯瞰。上部にくまの顔、中央に5枚のカード。下1/3は平らなクリーム色の机の前面。",
+   "action": "19.5〜20.8秒でミント色の4枚を少しずつ重ね、枚数が見えるように整える。20.8〜21.8秒で右の生成りの1枚との間を空ける。21.8〜22.6秒で両前足を引き、全体を見渡す。22.6〜23.5秒でカメラに向かって小さくうなずく。",
+   "camera": "固定。整理されたカードが途中で隠れない構図。",
+   "light": "暖かなクリーム色を維持し、机の前面は均一に明るくする。",
+   "sound": "紙を滑らせる柔らかな音。整え終えたら静かにする。"
+  },
+  {
+   "start": 23.5,
+   "end": 27.0,
+   "shot": "正面のバストアップ。くまの顔を上部中央、振る前足を顔の横に配置。背景は同じ仕事部屋。",
+   "action": "23.5〜24.3秒でくまがカメラと目を合わせ、にっこり笑う。24.3〜26.2秒で片方の前足を顔の横で小さく2回振る。26.2〜27.0秒で笑顔のまま軽く首をかしげ、自然な動きの途中で終了。",
+   "camera": "固定。最後まで同じ画角を保ち、そのまま終了。",
+   "light": "冒頭と同じ左上の柔らかな暖色光。瞳に自然な輝きを残す。",
+   "sound": "前足を振るときのごく小さな衣擦れのみ。終了音なし。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "何度も聞かれる",
+   "title": "同じ質問は\n**5つ**まとめて\nFAQに",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 7.5,
+   "kicker": "AIへの頼み方",
+   "title": "**問い合わせ**から",
+   "body": "「このチャットのやり取りから、\nよくある質問と答えを5つ作って」"
+  },
+  {
+   "start": 7.5,
+   "end": 10.5,
+   "kicker": "AIの返事｜Q1",
+   "title": "経費の締め切りは？",
+   "body": "A　**毎月〇日まで**"
+  },
+  {
+   "start": 10.5,
+   "end": 13.5,
+   "kicker": "AIの返事｜Q2",
+   "title": "申請はどこから？",
+   "body": "A　**社内ポータル**から"
+  },
+  {
+   "start": 13.5,
+   "end": 16,
+   "kicker": "注意",
+   "title": "答えがないものは",
+   "body": "「**要確認**」と表示"
+  },
+  {
+   "start": 16,
+   "end": 19.5,
+   "kicker": "コツ",
+   "title": "答えは\n**担当者**が\n確認",
+   "body": "古いルールがまざることがある"
+  },
+  {
+   "start": 19.5,
+   "end": 23.5,
+   "kicker": "チェック",
+   "title": "保存して使う",
+   "body": "よくある質問 **5つ**\n答えは 担当が確認\nわからないものは 要確認"
+  },
+  {
+   "start": 23.5,
+   "end": 27.0,
+   "kicker": "フォローしてね",
+   "title": "明日も\n**仕事の型**\nを1つ",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、27秒ちょうど、縦9:16の動画を1本生成する。\n主役は茶色のふわふわの毛とオレンジのマフラーを持つ子ぐま1匹。かわいい高品質な3DCG。全カットで参考画像の顔立ち、体形、毛色、マフラーを厳密に維持する。自然な瞬き、耳の動き、柔らかな毛の揺れ。背景は温かいクリーム色の落ち着いた仕事部屋。左上からの柔らかな拡散光と統一した暖色。無地の生成りのカード5枚を使い、4枚は裏面が淡いミント色、残り1枚は両面とも生成り。冒頭以外はカメラ固定。\n0.0–2.5秒。ハードカット。正面の胸上。初フレームから両前足のカード5枚が扇状に滑り、目を丸くする。落ちかけた1枚をすぐ受け止め、1.3秒でほっと笑い、束をトンとそろえる。最初の0.4秒だけ軽く寄る。\n2.5–7.5秒。ハードカット。斜め正面。カードをノートPCの横に置き、前足で小さく入力する。画面に顔を寄せ、耳をぴくっと動かす。PC画面は均一な淡い光だけ。\n7.5–13.5秒。ハードカット。手元を斜め上から寄りで撮り、奥に顔を入れる。生成りのカード2枚を横に並べる。7.5秒に左、10.5秒に右を順に裏返し、ミント色の裏面を見せる。1枚ずつうなずき、微笑む。\n13.5–16.0秒。ハードカット。少し広い俯瞰。左にミント面の4枚、右に生成りの1枚。右の1枚を裏返すが裏も生成り。くまは瞬きし、首をかしげ、その1枚を右に離す。\n16.0–19.5秒。ハードカット。斜め正面の胸上。ミント色の1枚を持ち、真剣な顔でPCと見比べる。ゆっくりうなずいて戻す。生成りの1枚は離したまま。\n19.5–23.5秒。ハードカット。軽い俯瞰。ミント色の4枚を少し重ねて整え、右の生成りの1枚と間隔を空ける。全体を見渡し、カメラにうなずく。\n23.5–27.0秒。ハードカット。正面の胸上。目を合わせて笑い、片方の前足を顔の横で小さく2回振る。首をかしげ、笑顔のまま終了。\n全編で文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面を一切描かない。紙とカードは完全に無地。顔、前足、小物は常に上2/3に収め、下1/3は模様も強い影もない机の前面で空ける。人物、ほかのキャラクター、実在の商品やブランドは禁止。セリフ、ナレーション、音楽なし。紙音と入力音のみごく控えめに。フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the definitive character reference and generate one vertical 9:16 video exactly 27 seconds long.\nFeature a single adorable bear cub with fluffy brown fur and an orange scarf, rendered in high-quality stylized 3D CGI. Preserve the exact facial features, proportions, fur color and scarf from the reference throughout every shot. Include natural blinking, subtle ear movements and soft fur motion. Set the entire video in a calm, warm cream-colored home office with soft diffused light from the upper left and consistent warm color grading. Use five completely blank ivory cards. Four have pale mint-green backs, while the fifth is ivory on both sides. Keep the camera locked except for the opening push-in.\n0.0–2.5s. Hard cut. Front-facing medium close-up. From the very first frame, five cards slip into a fan between the cub’s paws. Its eyes widen immediately. It catches the slipping card, smiles with relief by 1.3 seconds and taps the stack neatly together. A gentle push-in only during the first 0.4 seconds.\n2.5–7.5s. Hard cut. Three-quarter front view. The cub places the cards beside an unbranded laptop and makes small typing movements with its paws. It leans toward the screen and perks up its ears. The screen emits only a uniform pale glow.\n7.5–13.5s. Hard cut. Angled overhead close-up of the paws with the cub’s face visible behind them. Two blank ivory cards lie side by side. The cub flips the left card at 7.5 seconds and the right card at 10.5 seconds, revealing their mint-green backs. It nods after each reveal and smiles.\n13.5–16.0s. Hard cut. Slightly wider overhead angle. Four mint-green cards are on the left and one ivory card is on the right. The cub flips the rightmost card, revealing another ivory side. It pauses, blinks, tilts its head and slides that card farther to the right.\n16.0–19.5s. Hard cut. Three-quarter medium close-up. The cub lifts one mint-green card and thoughtfully looks back and forth between it and the laptop. It nods slowly and returns the card. The ivory card remains separate.\n19.5–23.5s. Hard cut. Gentle overhead angle. The cub neatly arranges the four mint-green cards with slightly overlapping edges, leaving a clear gap before the single ivory card on the right. It surveys the arrangement and nods toward the camera.\n23.5–27.0s. Hard cut. Front-facing medium close-up. The cub makes eye contact, smiles warmly and waves one paw twice beside its face. It gently tilts its head and finishes while still smiling.\nAbsolutely no visible text, letters, numbers, captions, logos, symbols, icons or application interfaces anywhere. All paper and cards must be completely blank. Keep the face, paws and props entirely within the upper two-thirds of every frame. Reserve the lower third for a plain, evenly lit desk front with no patterns or strong shadows. No humans, other characters, real products or recognizable brands. No dialogue, narration or music. Only very quiet paper and typing sounds. No fades, black frames or end cards."
+}

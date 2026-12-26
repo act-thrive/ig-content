@@ -1,0 +1,130 @@
+{
+ "duration": 28.0,
+ "concept": "慌てて打ち直す前足がピタッと止まり、スマホに気づく瞬間で視線をつかむ。AIの返事を3つに分けて読めるよう28秒構成とし、最後は原本と見比べる丁寧な仕草で締める。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 3,
+   "shot": "正面から少し俯瞰のミディアムショット。中央に子ぐま、左にノートPC、中央の天板に白紙、右にスマホ。",
+   "action": "0.0〜0.5秒、困った顔で紙を見ながら両前足で忙しくキーを叩く。0.5〜1.2秒、突然前足を止め、目をまん丸にして耳を立てる。1.2〜2.0秒、右のスマホに視線を移し、口元がほころぶ。2.0〜3.0秒、両前足でスマホを持ち上げる。",
+   "camera": "冒頭0.6秒だけ顔へ約8％寄り、その後は固定。スマホまで画角に残す。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライトを入れ、毛並みをふんわり見せる。",
+   "sound": "冒頭に小さく速い打鍵音。前足が止まる瞬間に打鍵音も止め、スマホを持ち上げる微かな接触音。"
+  },
+  {
+   "start": 3,
+   "end": 8.5,
+   "shot": "斜め上からの手元寄り。上半分にスマホと白紙、奥に子ぐまの顔とオレンジのマフラー。",
+   "action": "3.0〜4.5秒、スマホを白紙の真上に構え、少し傾いた端を紙の辺と平行に合わせる。4.5〜5.3秒、ぴたりと静止して撮影。5.3〜6.8秒、スマホを顔の方へ起こす。6.8〜7.5秒、前足の先で画面に一度触れる。7.5〜8.5秒、期待した表情で待つ。",
+   "camera": "固定。撮影位置を合わせる動きが分かるよう、紙の四辺を画角に収める。",
+   "light": "左上からの拡散光で紙全体を均一に照らす。スマホの光は淡く、白飛びさせない。",
+   "sound": "紙の微かな擦れ。5.0秒に控えめなシャッター音、7.1秒に小さなタップ音。"
+  },
+  {
+   "start": 8.5,
+   "end": 11,
+   "shot": "正面の胸上ショット。スマホの背面を手前に置き、その上に子ぐまの表情を大きく見せる。",
+   "action": "8.5〜9.3秒、スマホをのぞき込む。9.3〜10.3秒、瞳を左から右へ動かして読む。10.3〜11.0秒、耳を少し上げ、納得したように一度うなずく。",
+   "camera": "目線の高さで固定。瞳と鼻先にピントを合わせる。",
+   "light": "暖かな左上の光を維持。スマホの淡い光を頬にわずかに反射させる。",
+   "sound": "静かな室内音と、うなずく際のマフラーの微かな衣擦れ。"
+  },
+  {
+   "start": 11,
+   "end": 16,
+   "shot": "斜め前からのバストアップ。スマホを胸元に持ち、目線と首の傾きがよく見える構図。",
+   "action": "11.0〜12.2秒、読んでいた目が途中で止まる。12.2〜13.5秒、小さく首をかしげ、片耳を傾ける。13.5〜14.5秒、前足の先を画面の上へ一度滑らせる。14.5〜16.0秒、視線を下へ移し、続きを確認して静かにうなずく。",
+   "camera": "固定。13.5秒のテロップ切り替えと前足の動きを合わせる。",
+   "light": "クリーム色の背景と柔らかな左上光を維持。顔の影を薄くする。",
+   "sound": "13.8秒付近にごく小さな指の擦れ音。それ以外は静かに。"
+  },
+  {
+   "start": 16,
+   "end": 19.5,
+   "shot": "顔と前足のクローズアップ。スマホを画面右寄りに配置し、子ぐまの表情を中央に置く。",
+   "action": "16.0〜17.0秒、考え込むようにスマホを見つめ、空いた前足を画面に近づける。17.0〜18.0秒、触れる寸前で止める。18.0〜19.0秒、前足を引いて小さく首を横に振る。19.0〜19.5秒、落ち着いた表情で机の紙へ視線を移す。",
+   "camera": "固定。前足が止まる一拍をしっかり見せる。",
+   "light": "左上からの柔らかな光で前足の輪郭を出す。背景は明るく均一に。",
+   "sound": "前足が止まる瞬間は静寂。引く際に小さな毛の擦れ音。"
+  },
+  {
+   "start": 19.5,
+   "end": 23.5,
+   "shot": "正面のミディアムショット。画面左に白紙、右にスマホ、その間に子ぐまの顔。",
+   "action": "19.5〜20.5秒、片方の前足で白紙を持ち上げる。20.5〜21.3秒、紙とスマホを同じ高さにそろえる。21.3〜22.8秒、紙、スマホ、紙の順に視線を往復させる。22.8〜23.5秒、確認を終えて満足そうにうなずく。",
+   "camera": "固定。両方の小物と目線の移動が一目で分かる距離を取る。",
+   "light": "白紙を明るく照らし、スマホとの明暗差を抑える。机の前面に強い影を落とさない。",
+   "sound": "紙を持ち上げる軽い音と、マフラーが揺れる微かな音。"
+  },
+  {
+   "start": 23.5,
+   "end": 28.0,
+   "shot": "正面の胸上ショット。子ぐまの顔を上寄り中央に置き、顔の横に前足を振れる余白を確保。",
+   "action": "23.5〜24.5秒、紙とスマホを天板にそっと置く。24.5〜25.3秒、カメラに顔を向けてにっこり笑う。25.3〜27.3秒、顔の横で片方の前足をゆっくり二度振る。27.3〜28.0秒、笑顔のまま一度まばたきし、自然な呼吸を続ける。",
+   "camera": "固定。最後まで同じ明るさと画角を保ち、動きのある状態で終了。",
+   "light": "左上の暖かな光で瞳とオレンジのマフラーを引き立てる。全編と同じ色温度。",
+   "sound": "小物を置く柔らかな接触音。手を振る際の微かな衣擦れのみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 3,
+   "kicker": "打ち直していませんか",
+   "title": "紙の書類は\n**写真**から\n文字にする",
+   "body": ""
+  },
+  {
+   "start": 3,
+   "end": 8.5,
+   "kicker": "AIへの頼み方",
+   "title": "**写真**を渡す",
+   "body": "（写真）この紙の文字を\nそのまま書き起こして。\n読めない所は［？］に"
+  },
+  {
+   "start": 8.5,
+   "end": 11,
+   "kicker": "AIの返事",
+   "title": "**書き起こし**",
+   "body": "4月の定例会\n場所：3階会議室"
+  },
+  {
+   "start": 11,
+   "end": 13.5,
+   "kicker": "AIの返事",
+   "title": "読めない所",
+   "body": "持ち物：前回の資料、**［？］**"
+  },
+  {
+   "start": 13.5,
+   "end": 16,
+   "kicker": "AIの返事",
+   "title": "**期限**",
+   "body": "申し込み：3/10までに総務へ"
+  },
+  {
+   "start": 16,
+   "end": 19.5,
+   "kicker": "ここがコツ",
+   "title": "読めない字は\n**［？］**で\n残させる",
+   "body": "AIが勝手に埋めないように"
+  },
+  {
+   "start": 19.5,
+   "end": 23.5,
+   "kicker": "チェック",
+   "title": "保存して使う",
+   "body": "まっすぐ明るく撮る\n読めない所は**［？］**\n最後に原本と見比べる"
+  },
+  {
+   "start": 23.5,
+   "end": 28.0,
+   "kicker": "次回予告",
+   "title": "明日は\n毎月の締め日を\n**1月に全部**",
+   "body": "フォローして明日もチェック\n一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、28秒ちょうど、縦9:16の動画を1本生成する。\n主役は参考画像と同じ子ぐま1匹。茶色のふわふわの毛、丸い耳、愛らしい瞳、オレンジのマフラー。顔立ち、毛色、体型、マフラーを全カットで完全に統一。上質でかわいい3DCG。自然なまばたき、呼吸、耳と毛先の繊細な動き。暖かなクリーム色の落ち着いた仕事部屋。左上から柔らかな拡散光。机の左に無刻印のノートPC、中央に無地の白紙1枚、右に無地のスマホ。小物の位置と形を維持する。\n0.0–3.0秒。ハードカット。正面やや俯瞰のミディアム。初フレームから困った顔で忙しく打鍵。冒頭0.6秒だけ短く寄る。0.5秒で両前足をピタッと止め、目を丸くして耳を立てる。右のスマホに気づき、笑顔で持ち上げる。小さな打鍵音が急に止まる。\n3.0–8.5秒。ハードカット。斜め上から手元寄り、固定。白紙の真上でスマホを平行に合わせ、5秒で静止して撮影。小さなシャッター音。スマホを顔へ起こし、7秒で画面に一度触れ、期待して待つ。\n8.5–11.0秒。ハードカット。正面胸上、固定。スマホの背越しに顔を見せる。瞳を左右に動かして読み、耳を上げてうなずく。\n11.0–16.0秒。ハードカット。斜め前の胸上、固定。読む目が止まり、不思議そうに首をかしげる。13.5秒で前足を画面上へ滑らせ、続きを確認してうなずく。\n16.0–19.5秒。ハードカット。顔と前足に寄った固定画。前足を画面に近づけ、触れる寸前で一拍止める。前足を引いて小さく首を横に振り、紙を見る。\n19.5–23.5秒。ハードカット。正面ミディアム、固定。白紙とスマホを左右に並べて持ち、紙、スマホ、紙と視線を往復。納得してうなずく。微かな紙の音。\n23.5–28.0秒。ハードカット。正面胸上、固定。小物を机に置き、カメラに笑顔を向け、顔の横で前足を二度振る。自然にまばたきし、笑顔のまま終了。\n全編、文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切なし。画面は均一な淡い光だけ。紙は完全に無地。顔、前足、小物は常に上2/3以内。下1/3は模様も強い影もない明るい無地の机の前面だけ。人物、他のキャラクター、実在の商品やブランドなし。前置き、フェード、暗転、エンドカードなし。セリフ、ナレーション、音楽なし。効果音は控えめに。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one vertical 9:16 video exactly 28 seconds long.\nThe only character is the same bear cub from the reference image, with fluffy brown fur, round ears, adorable eyes and an orange scarf. Keep the facial features, fur color, proportions and scarf identical throughout every shot. Premium, charming 3D animation with natural blinking, breathing and subtle ear and fur movement. A calm, warm cream-colored home office with soft diffused light from the upper left. Place an unbranded laptop with completely blank keys on the left, one blank white sheet in the center and a plain smartphone on the right. Maintain prop continuity.\n0.0–3.0 seconds. Hard cut. Slightly elevated frontal medium shot. From the very first frame, the worried cub is typing frantically. Brief gentle push-in for the first 0.6 seconds only. At 0.5 seconds, both paws suddenly freeze, the eyes widen and the ears perk up. The cub notices the phone on the right, smiles and picks it up. Quiet typing sounds stop abruptly.\n3.0–8.5 seconds. Hard cut. Locked elevated three-quarter close-up of the paws. Align the phone directly above and parallel to the blank paper. Hold still and take a photo at 5 seconds with a quiet shutter sound. Tilt the phone toward the face, tap once at 7 seconds and wait expectantly.\n8.5–11.0 seconds. Hard cut. Locked frontal chest-up shot. Show the face above the back of the phone. The cub moves its eyes across the screen as if reading, raises its ears and nods.\n11.0–16.0 seconds. Hard cut. Locked three-quarter chest-up shot. The cub stops reading and tilts its head curiously. At 13.5 seconds, slide one paw upward across the screen, continue reading and nod gently.\n16.0–19.5 seconds. Hard cut. Locked close-up of the face and paws. One paw approaches the screen and pauses just before touching it. The cub withdraws the paw, gently shakes its head and looks toward the paper.\n19.5–23.5 seconds. Hard cut. Locked frontal medium shot. Hold the blank paper and phone side by side. Look from the paper to the phone and back to the paper, then nod with satisfaction. Faint paper rustle.\n23.5–28.0 seconds. Hard cut. Locked frontal chest-up shot. Gently place both objects on the desk, smile at the camera and wave one paw twice beside the face. Blink naturally and finish while still smiling.\nAbsolutely no text, numbers, captions, logos, symbols, icons or application interfaces anywhere. All screens emit only a uniform pale glow. The paper remains completely blank. Keep the face, paws and props entirely within the upper two-thirds throughout. Reserve the lower third exclusively for the plain, light-colored front panel of the desk, free of patterns and strong shadows. No humans, additional characters, real products or brands. No introduction, fades, blackouts or end cards. No dialogue, narration or music. Use only subtle sound effects."
+}

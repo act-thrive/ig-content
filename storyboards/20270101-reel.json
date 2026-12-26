@@ -1,0 +1,130 @@
+{
+ "duration": 26.0,
+ "concept": "1枚に見えたカードが、子ぐまの驚いた表情とともに3色に開く。上司・新人・お客さんを色と仕草で描き分け、AIに頼む文はじっくり読めるように5秒確保する。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。子ぐまの顔を画面上部中央、胸元のカードを画面中央に配置。",
+   "action": "0.0〜0.4秒、重ねたカードを持った子ぐまが、目をまん丸にして耳をぴくっと動かす。0.4〜1.2秒、1枚に見えたカードを両前足で扇状に開き、淡い青・緑・藤色の3枚を見せる。1.2〜2.5秒、カードからカメラへ視線を移してにっこり。",
+   "camera": "開始直後の0.6秒だけ素早く約8％寄り、その後は固定。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライト。毛並みとマフラーの質感を際立たせる。",
+   "sound": "カードが開く瞬間に短く軽い「パサッ」。"
+  },
+  {
+   "start": 2.5,
+   "end": 7.5,
+   "shot": "斜め正面のミディアムショット。画面左に小型ノートPC、右に子ぐま。机上に左から青・緑・藤色のカードを並べる。",
+   "action": "2.5〜3.5秒、子ぐまがPCに向き直る。3.5〜5.0秒、無地のタッチパッドを前足で軽く2回たたく。5.0〜6.5秒、3枚のカードを順に見渡す。6.5〜7.5秒、納得したように小さくうなずく。",
+   "camera": "固定。PCは横に近い角度から見せ、読む時間を邪魔する動きは抑える。",
+   "light": "左上からの柔らかい光を維持。PC画面は均一な淡い乳白色で、顔への反射はごく弱くする。",
+   "sound": "タッチパッドをたたく小さな「トッ、トッ」。"
+  },
+  {
+   "start": 7.5,
+   "end": 10,
+   "shot": "正面の胸上ミディアム。3枚のカードと両前足が見える構図。青のカードを主役にする。",
+   "action": "7.5〜8.2秒、左の青いカードを両前足で胸元へすっと持ち上げる。8.2〜9.3秒、背筋を伸ばし、カメラ目線で一度きっぱりとうなずく。9.3〜10.0秒、元の位置に戻す。",
+   "camera": "固定。以降の相手別3カットは同じ画角とカメラ位置で統一。",
+   "light": "クリーム色の背景と左上の柔光を維持。青のカードは落ち着いたパステルカラー。",
+   "sound": "紙を持ち上げる軽い「スッ」。"
+  },
+  {
+   "start": 10,
+   "end": 12.5,
+   "shot": "直前と同じ正面構図。中央の緑のカードに視線を集める。",
+   "action": "10.0〜10.5秒、子ぐまが中央の緑のカードに顔を近づける。10.5〜11.9秒、片方の前足でカードの左端、中央、右端に順番に触れる。11.9〜12.5秒、顔を上げて優しくほほ笑む。",
+   "camera": "固定。前足の動きを目で追える速度にする。",
+   "light": "同じ左上からの柔光。緑のカードに強い反射や影を作らない。",
+   "sound": "前足が触れる小さな「トッ、トッ、トッ」。"
+  },
+  {
+   "start": 12.5,
+   "end": 15,
+   "shot": "直前と同じ正面構図。右の藤色のカードを子ぐまの顔の下に見せる。",
+   "action": "12.5〜13.3秒、右の藤色のカードを両前足で持ち、見る人へ渡すように少し差し出す。13.3〜14.4秒、首を軽くかしげて穏やかにほほ笑む。14.4〜15.0秒、元の位置に戻す。",
+   "camera": "固定。差し出したカードも画面の上2/3に収める。",
+   "light": "左上からの暖かな柔光を維持。顔と藤色のカードを均等に照らす。",
+   "sound": "控えめな紙の擦れる音。"
+  },
+  {
+   "start": 15,
+   "end": 22,
+   "shot": "少し高い位置からのミディアムショット。顔と机上の3枚を同時に見せる。下1/3は無地の机の前面。",
+   "action": "15.0〜16.3秒、子ぐまが3枚を見比べて少し考える。16.3〜18.5秒、両前足でカードの手前の縁を一直線にそろえ、顔を上げてうなずく。18.5〜20.0秒、青のカードを緑の上に重ねる。20.0〜21.3秒、その2枚を藤色の上に重ねる。21.3〜22.0秒、そろった束を両前足で軽く押さえて満足そうに笑う。",
+   "camera": "固定。18.5秒のテロップ切り替えに合わせ、整列から重ねる動作へ自然につなぐ。",
+   "light": "左上からの柔光。机の前面は明るいクリーム色で均一に保つ。",
+   "sound": "整列時に「スッ」、重ねるたびに柔らかな「パタッ」。"
+  },
+  {
+   "start": 22,
+   "end": 26.0,
+   "shot": "正面のバストアップ。左端にノートPC、胸元の横にそろえたカードの束。子ぐまの顔を大きく見せる。",
+   "action": "22.0〜23.0秒、子ぐまがPCを見て少し目を見開く。23.0〜24.0秒、ひらめいたように耳を立ててカメラを見る。24.0〜26.0秒、笑顔で片方の前足を小さく2回振り、最後の瞬間まで自然に動き続ける。",
+   "camera": "固定。最後まで同じ明るさと構図を保ち、そのまま終了。",
+   "light": "冒頭と同じ暖かな左上光。瞳とオレンジのマフラーを明るく見せる。",
+   "sound": "前足を振るときのごく小さな衣擦れ。終了音なし。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "伝わらない…",
+   "title": "同じ説明は\n**相手別に**\n3通り作る",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 7.5,
+   "kicker": "**3人分**に言い換える",
+   "title": "AIに頼む文",
+   "body": "「この説明を、\n上司・新人・お客さん向けに\n3通りにして。各2文で」"
+  },
+  {
+   "start": 7.5,
+   "end": 10,
+   "kicker": "AIの返事",
+   "title": "**上司**向け",
+   "body": "結論と費用、\nいつ決めるかを先に"
+  },
+  {
+   "start": 10,
+   "end": 12.5,
+   "kicker": "AIの返事",
+   "title": "**新人**向け",
+   "body": "まず何をすればいいかを\n順番に"
+  },
+  {
+   "start": 12.5,
+   "end": 15,
+   "kicker": "AIの返事",
+   "title": "**お客さん**向け",
+   "body": "変わることと、\n手続きが要るか"
+  },
+  {
+   "start": 15,
+   "end": 18.5,
+   "kicker": "コツ",
+   "title": "相手が\n**知りたいこと**\nを先に書く",
+   "body": "相手ごとに知りたいことが違う"
+  },
+  {
+   "start": 18.5,
+   "end": 22,
+   "kicker": "保存して使う",
+   "title": "相手を3人決める\n知りたいことを先に\n各**2文**まで",
+   "body": ""
+  },
+  {
+   "start": 22,
+   "end": 26.0,
+   "kicker": "フォローして次回もチェック",
+   "title": "明日は\nエラーを\n**そのまま貼る**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、26秒ちょうど、縦9:16の動画を1本生成する。\n主役は茶色のふわふわの毛とオレンジのマフラーが特徴の子ぐま1匹。かわいく上質な3DCG。参考画像の顔立ち、体形、毛色、マフラーを全カットで厳密に維持する。背景は暖かいクリーム色の落ち着いた仕事部屋。左上からの柔らかな自然光。丸みのある無地の机。淡い青、緑、藤色の同じ大きさの無地カードを各1枚使用。自然な重さと滑らかな動き。\n0.0–2.5秒。ハードカット。正面バストアップ。初フレームから子ぐまの目が大きく開き、耳がぴくっと動く。重ねて1枚に見えるカードを両前足で1.2秒までに扇状に開き、3色を見せる。カメラを見て笑う。冒頭0.6秒だけ素早く少し寄る。\n2.5–7.5秒。ハードカット。斜め正面。左に無印のノートPC、右に子ぐま。机上に左から青、緑、藤色のカード。PCに向き直り、無地のタッチパッドを軽く2回たたく。カードを順に見てうなずく。\n7.5–10.0秒。ハードカット。正面の胸上。左の青いカードを胸元に持ち上げ、背筋を伸ばしてきっぱりとうなずき、元に戻す。\n10.0–12.5秒。ハードカット。同じ構図。中央の緑のカードに顔を近づけ、前足で左端、中央、右端に順に触れ、優しく笑う。\n12.5–15.0秒。ハードカット。同じ構図。右の藤色のカードを両前足でそっと差し出し、首をかしげてほほ笑み、元に戻す。\n15.0–22.0秒。ハードカット。少し高い正面位置から撮影。3枚を見比べ、手前の縁をそろえてうなずく。18.5秒から青を緑に重ね、続いて藤色の上に重ねる。束を両前足で軽く押さえて満足そうに笑う。\n22.0–26.0秒。ハードカット。正面バストアップ。左端のPCを見て目を見開き、耳を立ててカメラに向き直る。笑顔で片方の前足を小さく2回振り、そのまま終了。\n冒頭以外はカメラ固定。全編で文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面を一切描かない。PC画面は均一な淡い光のみ。紙は完全な無地。顔、前足、小物は上2/3に収め、下1/3は模様や強い影のない明るい机の前面だけにする。人物、他のキャラクター、実在の商品やブランドは出さない。セリフ、ナレーション、音楽なし。紙と前足の小さな効果音のみ。フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the character guide and generate one vertical 9:16 video exactly 26 seconds long.\nThe sole character is a cute little bear with fluffy brown fur and an orange scarf, rendered in polished, charming 3D CGI. Preserve the reference character's exact facial features, proportions, fur color and scarf throughout every shot. Set the scene in a calm, warm cream-colored home office with soft natural light from the upper left and a plain desk with rounded edges. Use exactly three equally sized, completely blank pastel cards, one light blue, one mint green and one lavender. Give objects natural weight and movement.\n0.0–2.5s. Hard cut. Frontal bust shot. From the very first frame, the bear's eyes widen and ears twitch. Using both paws, fan out the stacked cards that initially look like a single card, revealing all three colors by 1.2s. Look at the camera and smile. A short, gentle push-in during the first 0.6s only.\n2.5–7.5s. Hard cut. Three-quarter frontal medium shot. An unbranded laptop on the left, the bear on the right. The cards lie on the desk in blue, green and lavender order from left to right. The bear turns toward the laptop, lightly taps the blank trackpad twice, looks across the three cards and nods.\n7.5–10.0s. Hard cut. Frontal chest-up shot. Lift the blue card from the left to chest height, straighten up, give one decisive nod and return the card to its original position.\n10.0–12.5s. Hard cut. Identical framing. Lean toward the green card in the middle. Gently touch its left edge, center and right edge in sequence with one paw, then smile warmly.\n12.5–15.0s. Hard cut. Identical framing. Gently offer the lavender card on the right toward the viewer with both paws. Tilt the head, smile softly and return the card to its original position.\n15.0–22.0s. Hard cut. Slightly elevated frontal medium shot. Compare the three cards, align their front edges and nod. At 18.5s, place the blue card on the green one, then place both on the lavender one. Rest both paws gently on the neat stack and smile with satisfaction.\n22.0–26.0s. Hard cut. Frontal bust shot. Look at the laptop on the left with widening eyes, perk up the ears and turn toward the camera. Smile and give two small waves with one paw. End directly on the movement.\nKeep the camera locked after the opening push-in. Absolutely no text, letters, numbers, subtitles, logos, symbols, icons or application interfaces anywhere. The laptop screen emits only a uniform pale glow. All paper is completely blank. Keep the bear's face, paws and every prop within the upper two-thirds. Reserve the entire bottom third for a clean, evenly lit, plain desk front without patterns or strong shadows. No humans, additional characters, real products or brands. No dialogue, narration or music. Only subtle paper and paw sound effects. No fades, black frames or end cards."
+}

@@ -1,0 +1,130 @@
+{
+ "duration": 27.0,
+ "concept": "英語を前に固まる子ぐまの表情で、会社員の「あるある」を引き出す。水色のカードを裏返すと下書きと同じ薄桃色になる演出で、日本語に戻して意味を確かめるコツを直感的に伝える。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "shot": "正面のバストアップ。子ぐまの顔を画面上部中央に大きく配置し、左にノートPC、右に薄桃色のカードを見せる。",
+   "action": "0.0〜0.5秒、PCに向かっていた両前足をぱっと胸元に引き、目をまん丸にして口を小さく開ける。0.5〜1.1秒、前足を浮かせたまま固まる。1.1〜1.5秒、視線だけ右の薄桃色のカードへ移す。1.5〜2.8秒、表情がほぐれ、カードに前足を伸ばす。",
+   "camera": "最初の0.5秒だけ顔へ約8％寄り、その後は固定。初フレームから動かす。",
+   "light": "左上から柔らかな暖色光。瞳のキャッチライトと毛先の明るさで驚きを際立たせる。",
+   "sound": "冒頭に小さなキー音を一度。前足を引く瞬間に軽い衣擦れ。固まる間は無音。"
+  },
+  {
+   "start": 2.8,
+   "end": 8.6,
+   "shot": "正面から少し見下ろすミディアム。机の奥側に左からPC、水色の返事カード、薄桃色の下書きカード。下1/3は無地の机の前面。",
+   "action": "2.8〜4.2秒、右の薄桃色のカードを手元に引き寄せ、少し首を傾けて見つめる。4.2〜5.2秒、納得したように一度うなずく。5.2〜7.8秒、カードを右に置き、PCに向き直って両前足を交互に小さく動かす。7.8〜8.6秒、入力を止め、期待した表情で顔を上げる。",
+   "camera": "固定。長めのテロップを読めるよう、演技の速度を落とす。",
+   "light": "クリーム色の背景と左上からの拡散光を維持。PCの淡い光が頬にわずかに映る。",
+   "sound": "カードが机を滑る音と、控えめな入力音を数回。"
+  },
+  {
+   "start": 8.6,
+   "end": 13.4,
+   "shot": "正面のミディアムアップ。水色のカードを胸の前に収め、顔とマフラーを隠さない。",
+   "action": "8.6〜9.4秒、中央の水色のカードを両前足で持ち上げる。9.4〜10.8秒、目を細めて丁寧に小さくお辞儀する。10.8〜12.3秒、顔を上げ、真剣な表情で一度しっかりうなずく。12.3〜13.4秒、水色の面を上にしてカードを机に戻す。",
+   "camera": "固定。10.8秒のお礼から本題への切り替えは、表情と姿勢だけで見せる。",
+   "light": "左上からの柔らかな光。水色のカードは淡いパステル調で、背景の暖色を保つ。",
+   "sound": "カードを持ち上げる紙音と、机に戻す小さな接触音。"
+  },
+  {
+   "start": 13.4,
+   "end": 16.2,
+   "shot": "やや俯瞰の手元寄り。画面上部に子ぐまの目元、中央に水色と薄桃色のカードを並べる。",
+   "action": "13.4〜14.1秒、水色のカードの端に前足を添える。14.1〜15.1秒、カードを一度だけゆっくり裏返し、薄桃色の裏面を見せる。15.1〜16.2秒、右の下書きカードと横に並べ、左右に視線を動かす。",
+   "camera": "固定。カードの表裏が入れ替わる一連の動きを途切れずに見せる。",
+   "light": "左上からの拡散光。2枚の薄桃色が同じ色に見える均一な明るさ。",
+   "sound": "裏返す瞬間の柔らかな紙の音を一度。"
+  },
+  {
+   "start": 16.2,
+   "end": 19.7,
+   "shot": "正面のミディアムアップ。子ぐまの表情と、並んだ2枚の薄桃色のカードを同時に見せる。",
+   "action": "16.2〜17.4秒、左右のカードを交互に見て、考えるように首を傾ける。17.4〜18.6秒、右の下書きカードを前足で少し動かし、2枚の端を丁寧にそろえる。18.6〜19.7秒、安心した笑顔でゆっくりうなずく。",
+   "camera": "固定。目線の移動と前足の細かな動きに集中させる。",
+   "light": "暖かい左上光を維持。頬とマフラーの柔らかな立体感を残す。",
+   "sound": "紙が軽く擦れる音。うなずく瞬間は無音。"
+  },
+  {
+   "start": 19.7,
+   "end": 23.2,
+   "shot": "少し引いた正面のミディアム。PCと2枚のカード、子ぐまの両前足を上2/3にまとめる。",
+   "action": "19.7〜20.8秒、右の下書きカードに前足を軽く置く。20.8〜21.9秒、左のPCへ視線を移して片方の前足を向ける。21.9〜23.2秒、2枚のカードを見比べ、カメラに向かって満足そうにうなずく。3つの動作を等間隔に見せる。",
+   "camera": "固定。チェック項目を順番に追える一定のテンポ。",
+   "light": "クリーム色の背景、淡い木目のない机、左上からの柔らかな暖色光で統一。",
+   "sound": "カードに触れる小さな音と、ごく軽いキー音。電子的な通知音は入れない。"
+  },
+  {
+   "start": 23.2,
+   "end": 27.0,
+   "shot": "正面のバストアップ。子ぐまの顔を上部中央に置き、片方の前足を顔の横に出す。背景と机はそのまま。",
+   "action": "23.2〜24.4秒、2枚のカードを丁寧に重ねて机の右側に置く。24.4〜25.3秒、顔を上げてカメラと目を合わせ、にっこり笑う。25.3〜27.0秒、片方の前足を小さく2回振り、笑顔と動きを残したまま終了する。",
+   "camera": "固定。最後まで同じ仕事部屋の実景を維持し、エンドカードに切り替えない。",
+   "light": "左上からの柔らかな暖色光。瞳に自然な光を残し、最後まで明るさを変えない。",
+   "sound": "カードを重ねる軽い音とマフラーの衣擦れ。余韻の音楽や終了音は入れない。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "kicker": "英語が来ると止まる",
+   "title": "英語の返信は\n**日本語で**\n書いてから",
+   "body": ""
+  },
+  {
+   "start": 2.8,
+   "end": 8.6,
+   "kicker": "AIへの頼み方",
+   "title": "**日本語**で下書き",
+   "body": "この日本語の返事を、\n丁寧で短い英語にして。\n最後に日本語に戻して見せて"
+  },
+  {
+   "start": 8.6,
+   "end": 10.8,
+   "kicker": "AIの返事",
+   "title": "お礼",
+   "body": "**Thank you**\nfor your email."
+  },
+  {
+   "start": 10.8,
+   "end": 13.4,
+   "kicker": "AIの返事",
+   "title": "本題",
+   "body": "I'll send it\n**by Friday**."
+  },
+  {
+   "start": 13.4,
+   "end": 16.2,
+   "kicker": "確認　日本語に戻すと",
+   "title": "**金曜までに**\n送ります",
+   "body": "I'll send it\nby Friday."
+  },
+  {
+   "start": 16.2,
+   "end": 19.7,
+   "kicker": "コツ",
+   "title": "**日本語に戻して**\n意味を\n確かめる",
+   "body": "ずれていたら 日本語の方を直す"
+  },
+  {
+   "start": 19.7,
+   "end": 23.2,
+   "kicker": "保存して使う",
+   "title": "日本語で短く書く\n丁寧で短い英語に\n**日本語に**戻して確認",
+   "body": ""
+  },
+  {
+   "start": 23.2,
+   "end": 27.0,
+   "kicker": "フォローして次のコツも",
+   "title": "明日は\n休み明けの\n**未読**を片づける",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、27秒ちょうど、縦9:16の動画を1本生成する。\n主役は茶色のふわふわの毛とオレンジのマフラーの子ぐま1匹。上質でかわいい3DCGアニメーション。全カットで参考画像と同じ顔立ち、体形、毛色、マフラーを維持。丸い瞳と自然な前足の動きで感情を表現する。\n舞台は暖かいクリーム色の静かな仕事部屋。左上からの柔らかな拡散光。机の奥側に画面左から無印のノートPC、水色の返事カード、薄桃色の下書きカードを置く。カードは同じ大きさの無地で、水色のカードの裏面だけが薄桃色。小物の位置と数を維持する。\n0.0–2.8秒。ハードカット。正面バストアップ。初フレームから両前足を胸元へぱっと引いて目を丸くし、固まる。最初の0.5秒だけ顔に短く寄る。1.1秒で右の薄桃色のカードに視線を移し、表情をほぐして前足を伸ばす。\n2.8–8.6秒。ハードカット。少し俯瞰の中景。薄桃色のカードを引き寄せて考え、一度うなずく。カードを右に置き、PCに向かって両前足で小さく入力する動作。最後に期待して顔を上げる。\n8.6–13.4秒。ハードカット。正面中近景。水色のカードを胸の前に持ち、笑顔で小さくお辞儀。10.8秒で顔を上げ、真剣にうなずき、水色の面を上にして机に戻す。\n13.4–16.2秒。ハードカット。やや俯瞰の手元寄り。水色のカードを物理的に一度だけ裏返し、薄桃色の裏面を見せる。右の薄桃色のカードと横に並べて見比べる。\n16.2–19.7秒。ハードカット。正面中近景。2枚を交互に見て首を傾け、右のカードを動かして端をそろえる。安心した笑顔でうなずく。\n19.7–23.2秒。ハードカット。正面中景。右のカードに触れる、左のPCに前足を向ける、2枚を見比べてうなずく、の順で3動作。\n23.2–27.0秒。ハードカット。正面バストアップ。カードを重ね、カメラに笑顔を向け、片方の前足を小さく2回振りながら終了。\n冒頭以外はカメラ固定。顔、前足、小物は常に上2/3。下1/3は模様も強い影もない明るい机の前面で空ける。文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切禁止。PC画面は均一な淡い光のみ。人物、他のキャラクター、実在商品、ブランドなし。セリフ、ナレーション、音楽なし。紙音と入力音のみ控えめに。フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one vertical 9:16 video exactly 27 seconds long.\nThe sole character is a little bear with fluffy brown fur and an orange scarf. High-quality, adorable 3D animation. Preserve the reference character's exact facial features, body proportions, fur color and scarf throughout every shot. Express emotions through round eyes and natural paw movements.\nSet the entire video in a quiet, warm cream-colored home office with soft diffused light from the upper left. Arrange an unbranded laptop on the left, a pastel blue reply card in the middle and a pale pink draft card on the right, all toward the back of the desk. Both cards are blank and the same size. The reverse side of the blue card is pale pink. Maintain prop continuity and quantity.\n0.0–2.8s. Hard cut. Frontal medium close-up. From the very first frame, the bear quickly pulls both paws toward its chest, widens its eyes and freezes in surprise. Make a brief push-in during the first 0.5 seconds only. At 1.1 seconds, shift its gaze toward the pink card on the right, soften its expression and reach for it.\n2.8–8.6s. Hard cut. Slightly elevated medium shot. The bear draws the pink card closer, thinks and nods once. It places the card on the right, turns toward the laptop and makes small alternating typing motions with both paws. It finishes by looking up expectantly.\n8.6–13.4s. Hard cut. Frontal medium close-up. The bear holds the blue card at chest level, smiles and gives a small polite bow. At 10.8 seconds, it raises its head, nods seriously and returns the card to the desk with its blue side facing up.\n13.4–16.2s. Hard cut. Slightly elevated close-up of the paws. The bear physically flips the blue card over exactly once, revealing its pale pink reverse side. It places the card beside the original pink card on the right and compares them.\n16.2–19.7s. Hard cut. Frontal medium close-up. The bear looks back and forth between the two cards, tilts its head and adjusts the right card to align their edges. It nods with a relieved smile.\n19.7–23.2s. Hard cut. Frontal medium shot. Three evenly spaced gestures in sequence. Touch the right card, gesture toward the laptop on the left, then compare the two cards and nod.\n23.2–27.0s. Hard cut. Frontal medium close-up. The bear stacks the cards, smiles directly at the camera and gives two small waves with one paw. End while the bear is still smiling and moving.\nKeep the camera locked after the opening push-in. Keep the face, paws and all props entirely within the upper two-thirds of every frame. Reserve the bottom third as a clean, bright, plain desk front with no patterns or strong shadows. Absolutely no text, letters, numbers, subtitles, logos, symbols, icons or app interfaces. The laptop screen emits only a uniform soft glow. No humans, additional characters, real products or brands. No dialogue, narration or music. Only subtle paper and typing sounds. No fades, black frames or end cards."
+}

@@ -1,0 +1,121 @@
+{
+ "duration": 26.0,
+ "concept": "未読の山から、くまのマフラーと同じオレンジ色のカードだけが3枚抜け出す。頼み方をじっくり読める26秒構成で、カードが並ぶ動きに合わせてAIの返事を1件ずつ見せる。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "shot": "正面のミディアムショット。上部右にくまの顔、左に顔の高さまで積まれた無地のカード。下1/3はクリーム色の机の前面。",
+   "action": "0.0秒、カードの山がくまへ傾き始める。0.3秒、くまが目を丸くして両前足を上げる。0.8秒、倒れかけた山を受け止める。1.5秒、山の横から顔をのぞかせ、2.3秒に困った表情でこちらを見る。",
+   "camera": "冒頭0.7秒だけ素早く約8％寄り、以降は固定。",
+   "light": "左上から柔らかな暖色光。毛の輪郭とカードの厚みに淡い陰影をつける。",
+   "sound": "冒頭に小さな紙の滑る音。受け止める瞬間に軽いポフッという音。"
+  },
+  {
+   "start": 2.8,
+   "end": 9.2,
+   "shot": "斜め前からのミディアムショット。左にカードの山、中央にくま、右に無地のノートPC。画面は均一な淡い光のみ。",
+   "action": "2.8〜4.2秒、くまが自分の胸に片方の前足を当てる。4.2〜5.8秒、もう片方の前足でカードの山を示す。5.8〜7.2秒、PCに向き直り無地のタッチパッドにそっと触れる。7.2〜9.2秒、山の中からオレンジ色のカード3枚の端が少しずつ突き出し、くまが期待した表情で見つめる。",
+   "camera": "固定。胸元、前足、カードの山を同時に見せる。",
+   "light": "左上からの暖色光を維持。PCの淡い光を頬にごく弱く反射させる。",
+   "sound": "衣擦れとタッチパッドの小さなクリック音。最後に微かな紙擦れ。"
+  },
+  {
+   "start": 9.2,
+   "end": 16.2,
+   "shot": "やや俯瞰のミディアムショット。左奥にカードの山、上部中央にくまの顔。机上の横一列分の空間を上2/3に確保する。",
+   "action": "9.2〜11.6秒、オレンジ色のカード1枚目が山から滑り出て左に着地。くまが目で追う。11.6〜13.8秒、2枚目が中央に並び、くまが小さくうなずく。13.8〜16.2秒、3枚目が右に並ぶ。くまが3枚を見渡し、安心した笑顔になる。残りのカードは山に留まる。",
+   "camera": "固定。カードが左から右へ順に並ぶ動きを切らずに見せる。",
+   "light": "淡いクリーム色の机に、オレンジ色のカードが自然に映える拡散光。影は薄く短くする。",
+   "sound": "カードが並ぶたびに、控えめなシュッ、トンという紙の音を1回ずつ。"
+  },
+  {
+   "start": 16.2,
+   "end": 19.5,
+   "shot": "正面のバストアップ。くまの顔とオレンジのマフラーを上部中央に大きく配置。",
+   "action": "16.2〜17.2秒、くまがこちらを見て少し首を傾げる。17.2〜18.5秒、片方の前足で自分の胸元を優しく2回示す。18.5〜19.5秒、目を細めて納得したようにうなずく。",
+   "camera": "固定。胸を示す前足が見切れないサイズ。",
+   "light": "左上の柔らかな光で瞳に自然なキャッチライト。背景は同じ暖色のまま柔らかくぼかす。",
+   "sound": "胸元に触れる小さなポンポンという布の音。"
+  },
+  {
+   "start": 19.5,
+   "end": 22.5,
+   "shot": "斜め上からのミディアムショット。くまの前にオレンジ色の無地カードが3枚横並び。",
+   "action": "19.5〜20.5秒、くまが左端のカードを軽く押さえる。20.5〜21.5秒、中央のカードの向きを整える。21.5〜22.5秒、右端のカードをそろえ、左端の1枚だけを少し手前へ引き出す。",
+   "camera": "固定。3枚の位置関係と前足の動きが読み取れる角度。",
+   "light": "左上から均一な暖色光。机の前面には影を落とさない。",
+   "sound": "3回の小さな紙擦れ。最後だけ軽い着地音。"
+  },
+  {
+   "start": 22.5,
+   "end": 26.0,
+   "shot": "正面のミディアムクローズアップ。くまの顔と両前足、無地のカード1枚を上2/3に収める。",
+   "action": "22.5〜23.7秒、くまが左端のカードを両前足で持ち上げる。23.7〜25.0秒、相手にお願いするようにカードをこちらへ優しく差し出す。25.0〜26.0秒、笑顔で小さくお辞儀し、顔を上げたところで終了。",
+   "camera": "固定。カードを差し出しても顔が隠れない構図。",
+   "light": "冒頭と同じ暖かなクリーム色。マフラーとカードのオレンジ色をそろえる。",
+   "sound": "カードを持ち上げる微かな音と、お辞儀に伴う柔らかな衣擦れ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "kicker": "休み明け、未読の山",
+   "title": "未読の山は\n**自分への依頼**\nだけ抜く",
+   "body": ""
+  },
+  {
+   "start": 2.8,
+   "end": 9.2,
+   "kicker": "AIへの頼み方",
+   "title": "**依頼と期限**だけ抜く",
+   "body": "休み中のチャットです。\n私（佐藤）への依頼と期限だけ、\n期限の近い順に出して"
+  },
+  {
+   "start": 9.2,
+   "end": 11.6,
+   "kicker": "AIの返事",
+   "title": "急ぎ　**1/5**\n見積もりの確認",
+   "body": "（田中さん）"
+  },
+  {
+   "start": 11.6,
+   "end": 13.8,
+   "kicker": "AIの返事",
+   "title": "今週　**1/8**\n新年会の出欠",
+   "body": "（総務）"
+  },
+  {
+   "start": 13.8,
+   "end": 16.2,
+   "kicker": "AIの返事",
+   "title": "**期限なし**\n資料の置き場所の質問",
+   "body": ""
+  },
+  {
+   "start": 16.2,
+   "end": 19.5,
+   "kicker": "頼み方のコツ",
+   "title": "**自分の名前**\nを伝えて\n頼む",
+   "body": "自分あてかどうか\n見分けやすくなる"
+  },
+  {
+   "start": 19.5,
+   "end": 22.5,
+   "kicker": "チェック",
+   "title": "保存して使う",
+   "body": "自分の名前を書く\n依頼と期限だけ\n期限の**近い順**に"
+  },
+  {
+   "start": 22.5,
+   "end": 26.0,
+   "kicker": "次回予告｜フォローしてね",
+   "title": "昼は\n人に頼むとき\nの**完成形**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、26秒ちょうど、縦9:16の動画を1本生成する。\n主役は参考画像と同じ、茶色のふわふわの毛とオレンジのマフラーの子ぐま1匹。かわいい高品質な3DCG。顔立ち、目の形、毛色、体格、マフラーを全カットで厳密に統一。背景は暖かいクリーム色の静かな仕事部屋。左上から柔らかな自然光。机は淡いクリーム色。白い無地のカードの山に、マフラーと同色のオレンジの無地カードが3枚だけ混ざっている。\n0.0–2.8秒。ハードカット。正面ミディアム。初フレームから左のカードの山がくまへ傾く。くまが目を丸くして両前足で受け止め、山の横から困った顔をのぞかせる。冒頭0.7秒だけ素早く少し寄る。\n2.8–9.2秒。ハードカット。斜め前から固定。左にカードの山、中央にくま、右に無地のノートPC。くまが自分の胸を示し、山を示し、PCのタッチパッドに触れる。7.2秒からオレンジのカード3枚の端が山から少し突き出す。くまが期待して見つめる。\n9.2–16.2秒。ハードカット。やや俯瞰で固定。オレンジのカードだけが山から滑り出す。9.2秒に1枚目が左、11.6秒に2枚目が中央、13.8秒に3枚目が右へ移動し、机上に横一列に並ぶ。白いカードは山に残る。くまが順に目で追い、安心して笑う。\n16.2–19.5秒。ハードカット。正面のバストアップで固定。くまがこちらを見て首を傾げ、自分の胸元を前足で優しく2回示し、笑顔でうなずく。\n19.5–22.5秒。ハードカット。斜め上から固定。くまが3枚のオレンジのカードを左から順に整え、左端の1枚だけ少し手前へ引く。\n22.5–26.0秒。ハードカット。正面から固定。左端のカードを両前足で持ち上げ、お願いするようにこちらへ差し出す。笑顔で小さくお辞儀し、顔を上げて終了。\n全編で顔、前足、小物は上2/3に収める。下1/3は模様も強い影もない無地の机の前面だけ。文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切禁止。PC画面は均一な淡い光のみ。紙とカードは完全な無地。人物、他のキャラクター、実在の商品やブランドなし。フェード、暗転、エンドカードなし。セリフ、ナレーション、音楽なし。紙擦れと衣擦れ、微かなクリック音のみ。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one continuous 26-second vertical 9:16 video of exactly 26 seconds.\nThe only character is the same little bear as in the reference, with fluffy brown fur and an orange scarf. Charming, high-quality 3D CGI animation. Preserve the exact facial features, eye shape, fur color, proportions and scarf across every shot. A quiet, warm cream-colored home office with soft natural light from the upper left and a pale cream desk. A tall stack of completely blank white cards contains exactly three blank orange cards matching the scarf.\n0.0–2.8 seconds. Hard cut. Front medium shot. From the very first frame, the stack on the left tips toward the bear. Its eyes widen in surprise as it catches the stack with both front paws, then peeks around it with a worried expression. A brief, gentle push-in during the first 0.7 seconds only.\n2.8–9.2 seconds. Hard cut. Locked three-quarter front view. The card stack is on the left, the bear in the center and an unbranded laptop on the right. The bear gestures toward its own chest, indicates the stack, then touches the laptop trackpad. At 7.2 seconds, the edges of three orange cards begin to protrude slightly from the stack. The bear watches expectantly.\n9.2–16.2 seconds. Hard cut. Locked slightly elevated view. Only the orange cards slide out of the stack. At 9.2 seconds the first moves to the left, at 11.6 seconds the second moves to the center, and at 13.8 seconds the third moves to the right, forming a neat horizontal row on the desk. The white cards remain stacked. The bear follows each card with its eyes and smiles with relief.\n16.2–19.5 seconds. Hard cut. Locked frontal chest-up shot. The bear looks at the viewer, tilts its head, gently gestures toward its own chest twice with one paw, then smiles and nods.\n19.5–22.5 seconds. Hard cut. Locked elevated three-quarter view. The bear straightens the three orange cards from left to right, then pulls the leftmost card slightly forward.\n22.5–26.0 seconds. Hard cut. Locked frontal shot. The bear lifts the leftmost card with both paws and gently offers it toward the viewer as if making a polite request. It smiles, bows slightly and raises its head as the video ends.\nKeep the bear's face, paws and all props within the upper two-thirds throughout. Reserve the bottom third exclusively for the plain cream desk front, free of patterns and strong shadows. Absolutely no text, letters, numbers, captions, logos, symbols, icons or application interfaces. The laptop screen emits only a uniform pale glow. All paper and cards are completely blank. No humans, other characters, real products or brands. No fades, blackouts or end cards. No dialogue, narration or music. Only subtle paper rustles, fabric sounds and a quiet click."
+}

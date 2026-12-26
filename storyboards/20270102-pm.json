@@ -1,0 +1,109 @@
+{
+ "duration": 24.0,
+ "concept": "5枚のメモの陰から子ぐまの表情が飛び出す冒頭で視線をつかむ。メモを貼る、撮る、並べる、しまうという手元の動きで、年明けに使える頼み方を印象づける。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。扇状の無地のメモ5枚と子ぐまの顔を画面上部に大きく配置。",
+   "action": "0.0〜0.5秒、口元を隠していた5枚のメモを両前足でサッと下げ、目を丸くして耳を立てる。0.5〜1.5秒、カメラ目線で驚き顔からにっこり笑顔へ。1.5〜2.5秒、手前の淡い黄色の1枚を持ち上げる。",
+   "camera": "冒頭0.5秒だけ約8％素早く寄り、その後は固定。顔の中心を画面上から30％付近に保つ。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライトを入れ、毛並みをふんわり見せる。",
+   "sound": "冒頭に短い紙の擦れる音。メモを持ち上げる瞬間に小さくカサッ。"
+  },
+  {
+   "start": 2.5,
+   "end": 5.5,
+   "shot": "左斜め前からのミディアムショット。左に子ぐま、右に開いたノートPCの無地の背面。",
+   "action": "2.5〜3.3秒、黄色いメモを見て小さくうなずく。3.3〜4.6秒、ノートPCの背面上部にメモを貼る。4.6〜5.5秒、前足で端を丁寧に押さえ、満足そうに目を細める。",
+   "camera": "固定。メモを持ち上げた前カットの動きから自然につなぐ。",
+   "light": "左上からの拡散光を維持。黄色いメモと茶色い毛の境界が見える明るさ。",
+   "sound": "メモを貼る軽いペタッという音。"
+  },
+  {
+   "start": 5.5,
+   "end": 9,
+   "shot": "斜め上からの手元寄り。無地の白い紙、スマホ、子ぐまの横顔を上2/3に収める。",
+   "action": "5.5〜6.5秒、白い紙を前足でまっすぐに整える。6.5〜7.8秒、両前足でスマホを紙の真上に構える。7.8〜8.3秒、側面を軽く押して撮影。8.3〜9.0秒、スマホを少し下げてうなずく。",
+   "camera": "固定の浅い俯瞰。スマホの画面は均一な淡い光だけにする。",
+   "light": "左上から柔らかく照らし、白い紙の白飛びとスマホの強い反射を抑える。",
+   "sound": "紙を整える小さな擦過音と、8.0秒付近に控えめなシャッター音。"
+  },
+  {
+   "start": 9,
+   "end": 11.5,
+   "shot": "正面やや俯瞰のミディアムショット。机の奥側に無地のカード4枚を等間隔で横一列に置く。",
+   "action": "9.0〜9.5秒、右端のカードに前足を置く。9.5〜11.0秒、視線と前足を連動させ、左へ1枚ずつ3回たどる。11.0〜11.5秒、左端を軽く押さえてうなずく。",
+   "camera": "固定。カード4枚が同時に見える構図を保つ。",
+   "light": "クリーム色の背景と暖色の拡散光を維持。カードの影は薄く短くする。",
+   "sound": "前足の移動に合わせて、小さなトッ、トッ、トッという接触音。"
+  },
+  {
+   "start": 11.5,
+   "end": 15,
+   "shot": "正面の手元を含むミディアムショット。4枚のカードを左右2枚ずつに分け、右の1枚だけを少し傾ける。",
+   "action": "11.5〜12.5秒、左右のカードを交互に見比べる。12.5〜13.3秒、傾いた1枚に気づき、首をかしげて眉を上げる。13.3〜14.5秒、前足でその1枚をまっすぐに直す。14.5〜15.0秒、ほっとした笑顔になる。",
+   "camera": "固定。表情とカードの傾きが同時に分かる距離。",
+   "light": "左上から同じ柔らかな光。カードは淡い黄色とアイボリーで統一。",
+   "sound": "カードを直す瞬間に短いスッという紙の音。"
+  },
+  {
+   "start": 15,
+   "end": 19,
+   "shot": "斜め前からのミディアムショット。4枚のカードと浅い木製トレーを机の奥側に配置。",
+   "action": "15.0〜16.2秒、左右2枚ずつのカードを中央に集める。16.2〜17.5秒、4枚をひと束にしてトレーへ丁寧に収める。17.5〜18.3秒、両前足でトレーを軽く押さえる。18.3〜19.0秒、画面下へ一瞬視線を送り、カメラに微笑む。",
+   "camera": "固定。トレーの手前に十分な無地の余白を確保する。",
+   "light": "暖かなクリーム色を維持。木製トレーの質感は控えめで、下部に影を落とさない。",
+   "sound": "カードが重なる柔らかな音と、トレーに収まる小さなコトッという音。"
+  },
+  {
+   "start": 19,
+   "end": 24.0,
+   "shot": "正面のバストアップ。子ぐまを中央、淡く光るノートPCを画面の端に配置。",
+   "action": "19.0〜20.2秒、ノートPCに視線を向け、興味深そうに耳を立てる。20.2〜21.5秒、片方の前足で無地のメモ3枚を扇状に掲げる。21.5〜22.5秒、カメラを見て笑顔でうなずく。22.5〜24.0秒、もう片方の前足を小さく振り、笑顔のまま動画を終える。",
+   "camera": "固定。冒頭と近い顔の大きさに戻し、最後まで実景を維持する。",
+   "light": "冒頭と同じ暖色光と瞳のキャッチライト。明るさを変えずに終了。",
+   "sound": "メモを広げる小さな紙の音。最後はごく静かな室内音のみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "保存版",
+   "title": "年明けに使う\n頼み方\n**5つ**",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 9,
+   "kicker": "ポイント 01-02",
+   "title": "説明は\n**前提メモ**\n紙は写真で",
+   "body": "前提メモは頼む前に貼る\n読めない字は［？］"
+  },
+  {
+   "start": 9,
+   "end": 15,
+   "kicker": "ポイント 03-04",
+   "title": "締め日・\n相手別・\n**エラー**",
+   "body": "締め日は3日前も\n相手別は各2文"
+  },
+  {
+   "start": 15,
+   "end": 19,
+   "kicker": "保存して使う",
+   "title": "伝言は\n**4項目**",
+   "body": "全文は\nキャプションに"
+  },
+  {
+   "start": 19,
+   "end": 24.0,
+   "kicker": "フォローして次もチェック",
+   "title": "明日は\n研修の録画を\n**3つ**だけ",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\n主役は茶色のふわふわの毛とオレンジのマフラーのかわいい3DCGの子ぐま1匹。全カットで参考画像と同じ顔立ち、毛色、体格、マフラーを厳密に維持。自然な毛の揺れ、豊かな目と耳の演技、滑らかな前足の動き。暖かいクリーム色の落ち着いた仕事部屋、明るい無地の机、左上からの柔らかい拡散光。全編同じ色調。各カットは以下の時間で切り替える。\n0.0–2.5秒。ハードカット。正面バストアップ。初フレームから口元を覆う扇状の無地メモ5枚をサッと下げ、目を丸くして耳を立てる。最初の0.5秒だけ素早く少し寄る。1.5秒までにカメラ目線で笑顔に変わり、黄色い1枚を持ち上げる。\n2.5–5.5秒。ハードカット。斜め前から固定。黄色いメモを開いたノートPCの無地の背面上部に貼り、前足で丁寧に押さえてうなずく。\n5.5–9.0秒。ハードカット。斜め上から固定。無地の白い紙を整え、両前足でスマホを紙の真上に構える。8秒で側面を押して撮影し、満足そうにうなずく。\n9.0–11.5秒。ハードカット。正面やや俯瞰で固定。横一列の無地カード4枚を右端から左へ前足で1枚ずつ3回たどり、左端を押さえる。視線も前足を追う。\n11.5–15.0秒。ハードカット。正面固定。左右2枚ずつのカードを見比べ、右の1枚の傾きに気づいて首をかしげる。前足でまっすぐに直し、安心した笑顔になる。\n15.0–19.0秒。ハードカット。斜め前から固定。4枚をひと束にまとめ、浅い木製トレーに収める。画面下に一瞬視線を送り、カメラに微笑む。\n19.0–24.0秒。ハードカット。正面バストアップ固定。淡く光るノートPCを見て耳を立て、無地のメモ3枚を扇状に掲げる。カメラに笑顔でうなずき、もう片方の前足を小さく振りながら終了。\n全編、文字・数字・字幕・ロゴ・記号・アイコン・アプリ画面は一切なし。紙とカードは完全に無地。電子機器の画面は均一な淡い光のみ。顔、前足、小物は常に上2/3に収め、下1/3は模様や強い影のない明るい机の前面で空ける。人物、他のキャラクター、実在の商品やブランドなし。前置き、フェード、暗転、エンドカードなし。セリフ、ナレーション、音楽なし。紙の擦れる音、軽い接触音、シャッター音のみ控えめに。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one vertical 9:16 video exactly 24 seconds long.\nThe sole character is a cute 3D CGI bear cub with fluffy brown fur and an orange scarf. Strictly preserve the reference image's facial features, fur color, body proportions and scarf across every shot. Use natural fur movement, expressive eyes and ears, and smooth paw movements. Set the entire video in a calm, warm cream-colored home office with a light, plain desk and soft diffused light from the upper left. Maintain consistent color grading throughout. Follow this exact shot sequence.\n0.0–2.5 seconds. Hard cut. Frontal medium close-up. From the very first frame, the cub quickly lowers five blank memo cards fanned out in front of its mouth, widening its eyes and perking up its ears. Make a brief, subtle push-in during the first 0.5 seconds only. By 1.5 seconds, the cub makes eye contact and breaks into a smile, then lifts one pale yellow memo.\n2.5–5.5 seconds. Hard cut. Locked three-quarter front view. The cub sticks the yellow memo onto the upper part of the plain exterior of an open laptop lid, gently presses it down with a paw and nods.\n5.5–9.0 seconds. Hard cut. Locked high-angle view. The cub straightens a blank white sheet and holds a smartphone directly above it with both paws. At 8 seconds, it presses the side button to take a photo, then nods with satisfaction.\n9.0–11.5 seconds. Hard cut. Locked frontal view from slightly above. Four blank cards lie in a horizontal row. Starting at the rightmost card, the cub moves its paw leftward three times, one card at a time, and gently presses the leftmost card. Its gaze follows the paw.\n11.5–15.0 seconds. Hard cut. Locked frontal shot. The cub compares two pairs of cards, one pair on each side. It notices one crooked card on the right, tilts its head, straightens the card with a paw and smiles with relief.\n15.0–19.0 seconds. Hard cut. Locked three-quarter front view. The cub gathers the four cards into one neat stack and places them in a shallow wooden tray. It briefly glances downward and smiles at the camera.\n19.0–24.0 seconds. Hard cut. Locked frontal medium close-up. The cub looks toward a softly glowing laptop, perks up its ears and raises three blank memo cards in a fan. It smiles and nods at the camera, then gently waves with its other paw until the final frame.\nThroughout the entire video, absolutely no text, numbers, subtitles, logos, symbols, icons or application interfaces. All paper and cards must be completely blank. Electronic screens emit only a uniform soft glow. Keep the cub's face, paws and all props within the upper two thirds at all times. Leave the bottom third clear as a light, plain desk front with no patterns or strong shadows, reserved for captions added later. No humans, additional characters, real-world products or brands. No introduction, fades, black frames or end card. No dialogue, narration or music. Use only subtle paper rustling, gentle contact sounds and a quiet camera shutter sound."
+}

@@ -1,0 +1,130 @@
+{
+ "duration": 28.0,
+ "concept": "分厚い紙束に戸惑う子ぐまと、たった1枚の見本を対比させ、完成形を先に見せる大切さを直感的に伝える。情報量の多い依頼文に6秒を確保し、白紙とミント色の見本を重ねる動作でコツを印象づける。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 3,
+   "shot": "正面のバストアップ。画面左に分厚い白い紙束、右にミント色の見本1枚。顔と紙を上2/3に配置。",
+   "action": "0.0〜0.5秒、抱えた紙束の上の数枚がバサッと広がり、くまが目を丸くする。0.5〜1.3秒、紙束と見本を素早く見比べる。1.3〜3.0秒、紙束を脇へ置き、ミント色の見本1枚を顔の横に掲げて表情を明るくする。",
+   "camera": "冒頭0.5秒だけ約8％素早く寄り、その後は固定。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライトを入れ、白紙の白飛びを抑える。",
+   "sound": "冒頭に短い紙のバサッという音。見本を持ち上げる際に小さな紙擦れ。"
+  },
+  {
+   "start": 3,
+   "end": 9,
+   "shot": "斜め正面のミディアム。左に淡く光るタブレット、右に立てかけたミント色の見本、中央にくま。",
+   "action": "3.0〜4.5秒、見本を片方の前足で示す。4.5〜6.8秒、タブレットに向き直り、画面をゆっくり2回タップする。6.8〜9.0秒、少し身を乗り出して画面を見つめ、納得したように一度うなずく。",
+   "camera": "固定。依頼文を読みやすいよう後半の動きを小さくする。",
+   "light": "左上の暖色光を維持。タブレットは均一な淡い乳白色で、顔への照り返しは弱くする。",
+   "sound": "控えめなタップ音を2回。後半はほぼ無音。"
+  },
+  {
+   "start": 9,
+   "end": 11.5,
+   "shot": "正面寄りのバストアップ。机の上段中央に縦長の白紙1枚。",
+   "action": "9.0〜9.8秒、タブレットからレンズへ視線を移す。9.8〜11.5秒、会議で資料を紹介するように白紙へ前足を差し出し、落ち着いた表情でうなずく。",
+   "camera": "目線の高さで固定。",
+   "light": "クリーム色の背景と柔らかな左上光を維持し、顔を明るく見せる。",
+   "sound": "前足が机に触れる小さな音。"
+  },
+  {
+   "start": 11.5,
+   "end": 14.5,
+   "shot": "白紙とくまの顔を並べた寄りのミディアム。縦長の白紙全体が上2/3に収まる構図。",
+   "action": "11.5〜12.5秒、A4比率の白紙を両前足で1枚だけ持ち上げる。12.5〜13.6秒、紙の左側と右側を順に見る。13.6〜14.5秒、白紙を正面へ向けて満足そうに微笑む。",
+   "camera": "固定。紙の輪郭がはっきり見える角度を保つ。",
+   "light": "左上からの拡散光。白紙にごく薄い陰影をつけ、背景との境界を出す。",
+   "sound": "紙を持ち上げる軽いサラッという音。"
+  },
+  {
+   "start": 14.5,
+   "end": 17.5,
+   "shot": "正面のバストアップ。くまの耳と前足が見切れないように余白を取る。",
+   "action": "14.5〜15.5秒、白紙を机に戻す。15.5〜16.5秒、片方の前足を耳に添えて小首をかしげる。16.5〜17.5秒、相談を受け止めるようにレンズを見て優しくうなずく。",
+   "camera": "固定。表情と耳元の仕草を見せる。",
+   "light": "柔らかな左上光。マフラーのオレンジと毛色を前カットに合わせる。",
+   "sound": "紙を置く音と、かすかな衣擦れ。"
+  },
+  {
+   "start": 17.5,
+   "end": 24,
+   "shot": "やや俯瞰のミディアム。上段にくまの顔、中段に白紙、ミント色の見本、無地の薄茶色のフォルダー。",
+   "action": "17.5〜19.0秒、白紙の隣にミント色の見本を並べる。19.0〜21.0秒、2枚を少しずらして重ね、両方の色が見える状態で差し出す。21.0〜22.5秒、2枚の角を丁寧にそろえる。22.5〜24.0秒、開いているフォルダーに一緒に収め、そっと閉じる。",
+   "camera": "固定。テロップの切り替わる21.0秒に、差し出す動作から整理する動作へ移る。",
+   "light": "左上の柔らかな光を維持。ミント色は低彩度で、白紙との違いが分かる明るさにする。",
+   "sound": "薄い紙が重なる音。23秒台にフォルダーを閉じる柔らかな音。"
+  },
+  {
+   "start": 24,
+   "end": 28.0,
+   "shot": "正面のバストアップ。くまを中央に置き、両前足の動きが入る横幅を確保する。",
+   "action": "24.0〜25.2秒、レンズを見て両前足を肩幅に広げる。25.2〜26.7秒、長い発言を短くまとめるように両前足の間隔をぎゅっと縮める。26.7〜28.0秒、口を閉じたままにっこりして一度うなずき、自然な呼吸を続ける。",
+   "camera": "最後まで固定。ポーズの途中で自然に終了する。",
+   "light": "暖かな左上光とクリーム色の背景を維持。瞳の輝きを柔らかく残す。",
+   "sound": "前足を寄せる際の小さな衣擦れだけ。余韻は静かにする。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 3,
+   "kicker": "頼んだのと違う…",
+   "title": "人に頼むときは\n**完成形**を\n先に見せる",
+   "body": ""
+  },
+  {
+   "start": 3,
+   "end": 9,
+   "kicker": "AIへの頼み方",
+   "title": "**頼む文**を整える",
+   "body": "後輩に頼む仕事のメモです。\n目的・完成形・期限・\n相談先の順に整えて"
+  },
+  {
+   "start": 9,
+   "end": 11.5,
+   "kicker": "AIの返事",
+   "title": "**目的**",
+   "body": "来週の会議で\n数字を説明するため"
+  },
+  {
+   "start": 11.5,
+   "end": 14.5,
+   "kicker": "AIの返事",
+   "title": "**完成形**",
+   "body": "A4で1枚、前年との比較つき"
+  },
+  {
+   "start": 14.5,
+   "end": 17.5,
+   "kicker": "AIの返事",
+   "title": "**期限**",
+   "body": "1/7の15時。\n迷ったら途中で聞いて"
+  },
+  {
+   "start": 17.5,
+   "end": 21,
+   "kicker": "コツ",
+   "title": "**見本**が\nあれば\n一緒に渡す",
+   "body": "言葉より 早く伝わる"
+  },
+  {
+   "start": 21,
+   "end": 24,
+   "kicker": "保存して使う",
+   "title": "目的\n**完成形**と見本\n期限と相談先",
+   "body": ""
+  },
+  {
+   "start": 24,
+   "end": 28.0,
+   "kicker": "フォローして明日もチェック",
+   "title": "明日は\n会議の発言を\n**1文**に",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、28秒ちょうど、縦9:16の動画を1本生成する。\n主役は参考画像の子ぐま1匹。ふわふわの茶色い毛、オレンジのマフラー、丸い瞳、かわいい上質な3DCG。顔立ち、体形、毛色、マフラーを全カットで厳密に統一する。あたたかいクリーム色の静かな仕事部屋、明るい木製机、左上からの柔らかな拡散光。自然な毛の揺れと繊細な表情。全7カット。\n0.0–3.0秒。ハードカット。正面バストアップ。初フレームから抱えた分厚い白い紙束の上の数枚がバサッと広がり、くまが目を丸くする。冒頭0.5秒だけ素早く少し寄る。1.3秒までに紙束とミント色の見本を見比べ、紙束を脇へ置いて見本1枚を顔の横に掲げ、表情を明るくする。\n3.0–9.0秒。ハードカット。斜め正面の固定ミディアム。右のミント色の見本を示し、左のタブレットに向き直る。画面をゆっくり2回タップし、少し身を乗り出してから納得してうなずく。\n9.0–11.5秒。ハードカット。正面固定。タブレットからレンズへ視線を移し、会議で資料を紹介するように机の白紙へ前足を差し出す。\n11.5–14.5秒。ハードカット。固定の寄り。A4比率の縦長の白紙を両前足で1枚だけ持ち上げ、左右を順に見て、正面に向けて微笑む。\n14.5–17.5秒。ハードカット。正面固定。白紙を戻し、片方の前足を耳に添えて小首をかしげ、相談を聞くように優しくうなずく。\n17.5–24.0秒。ハードカット。少し俯瞰の固定ミディアム。白紙とミント色の見本を並べ、少しずらして重ねて差し出す。21秒から2枚の角をそろえ、無地の薄茶色のフォルダーに一緒に収めて閉じる。\n24.0–28.0秒。ハードカット。正面固定。レンズを見て両前足を肩幅に広げ、話を短くまとめるように間隔をぎゅっと縮める。にっこりうなずき、自然な動きのまま終了。\n全編に文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面を一切生成しない。紙、見本、フォルダーは完全な無地。端末画面は均一な淡い光のみ。顔、前足、小物は常に上2/3に収め、下1/3は模様や強い影のない明るい机の前面だけにする。人物、ほかのキャラクター、実在の商品やブランドは禁止。前置き、フェード、暗転、エンドカードなし。セリフ、ナレーション、音楽なし。紙擦れとタップ音のみごく控えめに。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one video exactly 28 seconds long in vertical 9:16 format.\nThe sole subject is the bear cub from the reference image, with fluffy brown fur, an orange scarf, round expressive eyes and a charming, high-quality 3D animated appearance. Keep the facial features, proportions, fur color and scarf identical across every shot. Set the entire video in a quiet, warm cream-colored home office with a light wooden desk and soft diffused light from the upper left. Use subtle fur movement and expressive facial animation. Seven shots in total.\n0.0–3.0 seconds. Hard cut. Front-facing medium close-up. From the very first frame, several sheets on top of a thick stack of blank white paper flutter open in the bear's paws. The bear's eyes widen in surprise. Make a quick, subtle push-in during the first 0.5 seconds only. By 1.3 seconds, the bear has glanced between the stack and a single mint-green sample sheet. It sets the stack aside, raises the sample beside its face and brightens up.\n3.0–9.0 seconds. Hard cut. Locked three-quarter medium shot. The bear indicates the mint-green sample on the right, then turns toward a tablet on the left. It slowly taps the screen twice, leans forward slightly and gives an understanding nod.\n9.0–11.5 seconds. Hard cut. Locked frontal shot. The bear shifts its gaze from the tablet to the camera and extends one paw toward a blank sheet on the desk, as if presenting a document at a meeting.\n11.5–14.5 seconds. Hard cut. Locked closer shot. The bear lifts exactly one blank portrait-oriented sheet with A4 proportions using both paws, looks at its left and right sides in sequence, then faces the sheet toward the camera and smiles.\n14.5–17.5 seconds. Hard cut. Locked frontal shot. The bear puts down the sheet, cups one paw beside its ear, tilts its head slightly and nods kindly as if listening to a question.\n17.5–24.0 seconds. Hard cut. Locked medium shot from a slightly elevated angle. The bear places the white sheet and mint-green sample side by side, overlaps them slightly so both colors remain visible and offers them forward together. At 21 seconds, it aligns their corners, slips both into a plain light-brown folder and gently closes it.\n24.0–28.0 seconds. Hard cut. Locked frontal shot. Looking into the camera, the bear spreads its paws shoulder-width apart, then brings them close together as if condensing a long comment into a short sentence. It smiles and nods, ending with natural subtle movement.\nGenerate absolutely no text, numbers, subtitles, logos, symbols, icons or application interfaces anywhere in the video. Every sheet, sample and folder must remain completely blank. Device screens emit only a uniform pale glow. Keep the bear's face, paws and all props entirely within the upper two-thirds throughout. Reserve the entire bottom third for the clean, bright front panel of the desk, free of patterns and strong shadows. No people, additional characters, recognizable real-world products or brands. No introduction, fades, blackouts or end cards. No dialogue, narration or music. Use only very quiet paper rustling and tapping sounds."
+}

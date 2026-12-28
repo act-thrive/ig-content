@@ -57,7 +57,7 @@ function dur(s) {
   if (s.sec) return s.sec;
   if (s.type === 'hook') return 3.2;
   if (s.type === 'cta') return 3.6;
-  if (s.type === 'chat') return 1.0 + Math.min(2.4, s.prompt.length / 14) + 1.0 + s.reply.length * 1.3 + 1.4;
+  if (s.type === 'chat') return 1.3 + s.reply.length * 1.3 + 1.6; // 2026/12/28: 空のチャット枠を見せないよう、打ち込み演出をやめて短く
   if (s.type === 'check') return 0.8 + s.items.length * 1.1 + 1.2;
   return 3.6; // point
 }
@@ -132,8 +132,9 @@ function place(p, type) {
   return [620, 450];
 }
 function chatTimes(sc) {
-  const s = sc.s, typeEnd = 0.5 + Math.min(2.4, s.prompt.length / 14);
-  return { type0: 0.4, typeEnd, dots: typeEnd + 0.2, reply: typeEnd + 1.1 };
+  // 2026/12/28: 依頼文は最初から全文を出し、0.9秒で答えを出す（3秒目に空の枠が映っていた）
+  const s = sc.s, typeEnd = 0.1;
+  return { type0: 0.05, typeEnd, dots: 0.35, reply: 0.9 };
 }
 
 // ---- 1フレーム描画 ----
@@ -145,7 +146,7 @@ window.render = function (t) {
     el.style.opacity = sc === SC[0] && t < FADE ? 1 : o;
     if (!o && !(sc === SC[0] && t < FADE)) return;
     const lt = t - a;
-    sc.pops.forEach((p, k) => { const q = back(prog(lt, .1 + k * .22, .55 + k * .22)); p.style.opacity = clamp(q * 1.5); p.style.transform = `translateY(${(1 - q) * 70}px) scale(${.7 + .3 * q})`; });
+    sc.pops.forEach((p, k) => { const q = sc === SC[0] ? 1 : back(prog(lt, .1 + k * .22, .55 + k * .22)); /* 最初の場面は0秒目から文字を全部出す */ p.style.opacity = clamp(q * 1.5); p.style.transform = `translateY(${(1 - q) * 70}px) scale(${.7 + .3 * q})`; });
     if (s.type === 'hook') { const e2 = el.querySelector('em'); if (e2) { e2.style.display = 'inline-block'; e2.style.transform = `scale(${1 + .16 * Math.sin(prog(lt, 1.3, 1.9) * Math.PI)})`; } }
     if (s.type === 'chat') {
       const c = chatTimes(sc), ph = el.querySelector('.phone');

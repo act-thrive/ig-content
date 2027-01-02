@@ -1,0 +1,130 @@
+{
+ "duration": 24.0,
+ "concept": "胸元でパッと開く3色のカードと、くまの驚いた表情で視線をつかむ。ミント色は成果、桃色は工夫、薄紫は次の目標に対応させ、最後は探し物をするしぐさで次回予告へつなぐ。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。くまの顔を画面上部、3枚の無地カードを胸元に配置。下1/3は無地の机の前板。",
+   "action": "0.0〜0.6秒、両前足に持ったカードが勢いよく扇状に開き、くまが目を丸くして耳をピンと立てる。0.6〜1.5秒、カードとカメラを見比べる。1.5〜2.5秒、ひらめいたように微笑み、カードを机に下ろす。",
+   "camera": "開始直後の0.5秒だけ約8％寄り、その後は固定。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライトを入れ、毛並みをふんわり見せる。",
+   "sound": "冒頭にカードが開く軽い紙の音を一度。"
+  },
+  {
+   "start": 2.5,
+   "end": 7,
+   "shot": "正面から少し見下ろすミディアムショット。左端に淡く光る無地のノートPC、中央にくまとカード。",
+   "action": "2.5〜3.5秒、くまが重なったカードを見下ろす。3.5〜5.5秒、中央の桃色を残し、ミント色を左、薄紫を右へ両前足で滑らせて横一列に並べる。5.5〜7.0秒、PCへ視線を移し、小さくうなずく。",
+   "camera": "固定。カードの並びが一目で分かる浅い俯瞰。",
+   "light": "クリーム色の背景と左上からの柔らかな光を維持。PCの発光はごく淡く抑える。",
+   "sound": "カードが机を滑る小さな音を左右で一度ずつ。"
+  },
+  {
+   "start": 7,
+   "end": 11.6,
+   "shot": "正面のやや寄ったミディアムショット。くまの表情と3枚のカードを上2/3に収める。",
+   "action": "7.0〜8.0秒、左のミント色のカードを前足で少し手前へ引く。8.0〜9.2秒、満足そうに一度うなずく。9.2〜10.4秒、中央の桃色のカードも同じ位置まで引く。10.4〜11.6秒、目を細めてうれしそうに微笑む。",
+   "camera": "固定。9.2秒のテロップ切り替えに合わせて前足の動きを変える。",
+   "light": "左上からの拡散光。淡いカードの色が自然に区別できる明るさ。",
+   "sound": "7.2秒と9.4秒に短く柔らかな紙の擦れる音。"
+  },
+  {
+   "start": 11.6,
+   "end": 13.6,
+   "shot": "くまの斜め右前からのミディアムショット。右側の薄紫のカードに視線を誘導する構図。",
+   "action": "11.6〜12.5秒、くまが薄紫のカードを前足で少し奥へ押す。12.5〜13.6秒、カードの先へ視線を上げ、前向きな表情でうなずく。",
+   "camera": "固定。カードの左右の位置関係は前カットを維持。",
+   "light": "同じ左上の柔らかな暖色光。背景の明るさも一定に保つ。",
+   "sound": "小さな紙の滑る音を一度。"
+  },
+  {
+   "start": 13.6,
+   "end": 17.2,
+   "shot": "正面のバストアップ。左端にPCの淡い光を残し、くまの目と耳の動きを大きく見せる。",
+   "action": "13.6〜14.6秒、PCへ片耳を向け、聞き返されたように小首をかしげる。14.6〜16.0秒、前足をあごに添えて斜め上を見ながら思い出す。16.0〜17.2秒、目をぱっと開き、納得したようにうなずく。",
+   "camera": "固定。表情の変化だけで間をつくる。",
+   "light": "左上からの柔らかな光。顔の陰影は浅く、瞳の輝きを維持。",
+   "sound": "首をかしげるときのマフラーの微かな衣擦れ。"
+  },
+  {
+   "start": 17.2,
+   "end": 20.6,
+   "shot": "浅い俯瞰のミディアムショット。上2/3の中央に3枚のカードと両前足を配置。",
+   "action": "17.2〜18.1秒、ミント色のカードに軽く触れる。18.1〜19.0秒、桃色のカードに触れる。19.0〜19.9秒、薄紫のカードに触れる。19.9〜20.6秒、カメラを見てにっこりうなずく。",
+   "camera": "固定。3項目のチェックを一定のテンポで見せる。",
+   "light": "暖かなクリーム色を維持。机の前板には強い影を落とさない。",
+   "sound": "前足がカードに触れる柔らかな音を3回、控えめに。"
+  },
+  {
+   "start": 20.6,
+   "end": 24.0,
+   "shot": "正面のバストアップ。くまを中央に配置し、左右に視線を動かせる余白を確保。",
+   "action": "20.6〜21.5秒、片方の前足を額の上にかざす。21.5〜22.6秒、探し物をするように左、右と見回す。22.6〜24.0秒、カメラと目が合い、笑顔で小さく前足を振る。動きの途中で自然に終了する。",
+   "camera": "固定。最後まで同じ構図を保ち、フェードアウトしない。",
+   "light": "冒頭と同じ暖かな左上光。オレンジのマフラーを鮮やかに保つ。",
+   "sound": "前足を振る際の微かな衣擦れのみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "自己評価が書けない",
+   "title": "自己評価は\n**やったこと**\nを並べてから",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 7,
+   "kicker": "AIへの頼み方",
+   "title": "1年にやったことを\n箇条書きにしました。",
+   "body": "評価シート用に\n**成果と工夫**に分けて"
+  },
+  {
+   "start": 7,
+   "end": 9.2,
+   "kicker": "AIの返事",
+   "title": "**成果**",
+   "body": "問い合わせの返事を当日中に"
+  },
+  {
+   "start": 9.2,
+   "end": 11.6,
+   "kicker": "AIの返事",
+   "title": "**工夫**",
+   "body": "よくある質問を5つまとめて共有"
+  },
+  {
+   "start": 11.6,
+   "end": 13.6,
+   "kicker": "AIの返事",
+   "title": "**次の目標**",
+   "body": "新人向けの手順をそろえる"
+  },
+  {
+   "start": 13.6,
+   "end": 17.2,
+   "kicker": "コツ",
+   "title": "**数字**は\nAIに\n聞き返させる",
+   "body": "件数や回数を\n思い出しやすくなる"
+  },
+  {
+   "start": 17.2,
+   "end": 20.6,
+   "kicker": "チェック",
+   "title": "保存して使う",
+   "body": "やったことを書き出す\n成果と**工夫**に\n数字を聞き返させる"
+  },
+  {
+   "start": 20.6,
+   "end": 24.0,
+   "kicker": "",
+   "title": "明日は\n探し物を\n**検索ワード5つ**で",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\n主役は茶色のふわふわの毛とオレンジのマフラーが特徴の子ぐま1匹。かわいい上質な3DCG。参考画像の顔立ち、瞳、耳、体形、毛色、マフラーを全カットで厳密に統一。あたたかいクリーム色の落ち着いた仕事部屋。左上から柔らかな自然光。無地の明るい木製机。無地のカードはミント色、桃色、薄紫の各1枚で統一。顔、前足、小物は常に上2/3に収める。自然な重さと滑らかな動き、豊かな表情。冒頭以外はカメラ固定。\n0.0–2.5秒。ハードカット。正面のバストアップ。初フレームから胸元の3枚のカードが両前足の間でパッと扇状に開く。くまが目を丸くして耳を立てる。最初の0.5秒だけ短く寄る。カードとカメラを見比べ、微笑んで机に下ろす。\n2.5–7.0秒。ハードカット。浅い俯瞰の中景。左端に画面が均一に淡く光るノートPC。くまがカードを左からミント色、桃色、薄紫の順に横一列に並べ、PCを見てうなずく。\n7.0–11.6秒。ハードカット。正面の中景。左のミント色を少し手前へ引いてうなずく。9.2秒で中央の桃色も同じ位置まで引き、目を細めて微笑む。\n11.6–13.6秒。ハードカット。斜め右前からの中景。右の薄紫のカードを少し奥へ押し、視線を上げて前向きにうなずく。\n13.6–17.2秒。ハードカット。正面のバストアップ。PCへ片耳を向けて小首をかしげる。前足をあごに添えて斜め上を見つめ、思い出したように目を開いてうなずく。\n17.2–20.6秒。ハードカット。浅い俯瞰。左、中央、右のカードに約0.9秒ずつ順に前足で軽く触れ、カメラに微笑む。\n20.6–24.0秒。ハードカット。正面のバストアップ。前足を額にかざして探し物をするように左右を見回す。カメラと目が合い、笑顔で小さく前足を振りながら終了。\n全編に文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面を一切生成しない。紙とカードは完全に無地。下1/3は模様や強い影のない明るい机の前板だけにする。人物、別のキャラクター、実在の商品やブランドは禁止。前置き、フェード、暗転、エンドカードなし。セリフ、ナレーション、音楽なし。紙と衣擦れの控えめな効果音のみ。",
+ "prompt_en": "Use the attached reference image as the character standard and generate one vertical 9:16 video exactly 24 seconds long.\nThe sole character is a cute bear cub with fluffy brown fur and an orange scarf, rendered in premium, charming 3D CGI. Preserve the exact facial features, eyes, ears, body proportions, fur color and scarf from the reference throughout every shot. Set the scene in a calm, warm cream-colored home office with soft natural light from the upper left. Use a plain light wooden desk and exactly three completely blank pastel cards, one mint green, one peach and one lavender. Keep the face, front paws and all props within the upper two-thirds at all times. Use expressive facial animation, smooth movement and believable physical weight. Lock the camera after the opening push-in.\n0.0–2.5 seconds. Hard cut. Frontal medium close-up. From the very first frame, the three cards suddenly fan open between the cub's paws at chest height. Its eyes widen and ears perk up. Make a short push-in during the first 0.5 seconds only. The cub glances between the cards and the camera, smiles and lowers the cards onto the desk.\n2.5–7.0 seconds. Hard cut. Slightly elevated medium shot. A generic laptop at the far left has a uniformly pale glowing screen. The cub arranges the cards in a horizontal row, mint green on the left, peach in the center and lavender on the right. It looks toward the laptop and nods.\n7.0–11.6 seconds. Hard cut. Frontal medium shot. The cub slides the mint green card slightly closer and nods. At 9.2 seconds, it slides the center peach card forward to the same position and smiles with gently narrowed eyes.\n11.6–13.6 seconds. Hard cut. Medium shot from the front right. The cub nudges the lavender card slightly farther away, raises its gaze and nods with a hopeful expression.\n13.6–17.2 seconds. Hard cut. Frontal medium close-up. The cub tilts its head with one ear toward the laptop. It rests a paw against its chin and looks diagonally upward, then opens its eyes wider and nods as if recalling something.\n17.2–20.6 seconds. Hard cut. Slightly elevated medium shot. The cub gently touches the left, center and right cards in sequence, spending about 0.9 seconds on each, then smiles at the camera.\n20.6–24.0 seconds. Hard cut. Frontal medium close-up. The cub shades its brow with one paw and looks left and right as if searching for something. It catches the camera's gaze, smiles and gives a small wave. End during the waving motion.\nAbsolutely no text, numbers, subtitles, logos, symbols, icons or application interfaces anywhere. All paper and cards must be completely blank. Reserve the entire lower third for the plain, light-colored front panel of the desk, free of patterns and strong shadows. No humans, additional characters, real commercial products or brands. No introduction, fades, black frames or end card. No dialogue, narration or music. Only subtle paper and fabric sound effects."
+}

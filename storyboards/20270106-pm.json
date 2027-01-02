@@ -1,0 +1,91 @@
+{
+ "duration": 22.0,
+ "concept": "両前足をパッと上げると、机に並ぶ6枚のカードが現れる。3枚ずつ紹介し、最後の1枚をぴたりと揃える動きで「埋めるだけ」の手軽さを伝える。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 3,
+   "shot": "正面のミディアムショット。画面上部にくまの顔、中央に両前足と横一列の無地カード6枚。左3枚は淡いピーチ色、右3枚は淡いミント色。",
+   "action": "0.0〜0.5秒、カードを覆っていた両前足を勢いよく頬の横まで上げ、目を丸くする。0.5〜1.5秒、左右のカードに素早く視線を移す。1.5〜3.0秒、カメラを見て笑顔になり、両前足を左右に開いて6枚を見せる。右端の1枚だけ半枚分くま側にずれている。",
+   "camera": "最初の0.4秒だけ約6％寄り、その後は固定。机上が見える軽い俯瞰。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライト。机の前面は均一なクリーム色。",
+   "sound": "前足を上げる瞬間に小さなシュッという衣擦れ音。"
+  },
+  {
+   "start": 3,
+   "end": 8.5,
+   "shot": "画面左側のピーチ色のカード3枚を中心にした寄りのミディアムショット。くまの顔と右前足を上2/3に収める。",
+   "action": "3.0〜4.7秒、くまの右前足で左端のカードに軽く触れ、目を細めてうなずく。4.7〜6.5秒、中央のカードに前足を移し、顔を少し近づける。6.5〜8.5秒、3枚目に触れてから顔を上げ、納得した表情を見せる。カードは動かさない。",
+   "camera": "正面からわずかに画面左へ寄った位置で固定。左右の並びを維持する。",
+   "light": "左上からの柔らかな光を維持。ピーチ色の紙と茶色い毛の質感を自然に見せる。",
+   "sound": "カードに触れるたびに、ごく小さな紙のタップ音を計3回。"
+  },
+  {
+   "start": 8.5,
+   "end": 14,
+   "shot": "画面右側のミント色のカード3枚を中心にした寄りのミディアムショット。直前と同じサイズでくまの顔と左前足を見せる。",
+   "action": "8.5〜10.2秒、左前足でミント色の1枚目に触れ、軽く首を傾ける。10.2〜12.1秒、2枚目を目で追いながら前足を移し、小さくうなずく。12.1〜14.0秒、奥にずれた3枚目に気づいて耳をぴくっと動かし、その奥の縁に前足を添える。",
+   "camera": "画面右側へ構図を切り替えて固定。前カットと同じ俯角、同じ距離。",
+   "light": "左上からの暖色光。ミント色は淡く、背景のクリーム色とマフラーの色を維持する。",
+   "sound": "小さな紙のタップ音を2回。最後は静かに間を取る。"
+  },
+  {
+   "start": 14,
+   "end": 18,
+   "shot": "机上と左前足のクローズアップ。6枚のカードと右端のずれがわかる構図。下1/3は無地の机の前面。",
+   "action": "14.0〜15.0秒、ずれたカードの奥の縁に前足をそっと当てる。15.0〜16.5秒、画面下方向へ半枚分だけ滑らせ、残り5枚とぴたりと揃える。16.5〜18.0秒、前足を離し、きれいに揃った6枚を見せる。",
+   "camera": "やや深い俯瞰で固定。カードの移動先も画面上2/3に収める。",
+   "light": "左上の拡散光で紙の縁に薄い影をつける。下1/3には影を落とさない。",
+   "sound": "短い紙の擦れ音。揃う瞬間に控えめなコトッという音。"
+  },
+  {
+   "start": 18,
+   "end": 22.0,
+   "shot": "冒頭と同じ正面のミディアムショット。整列した6枚のカードの上に、笑顔のくまを配置。",
+   "action": "18.0〜19.0秒、カードからカメラへ視線を上げ、にっこり笑う。19.0〜20.3秒、ゆっくり一度うなずく。20.3〜22.0秒、右前足を頬の横で小さく2回振り、笑顔と目線を保ったまま終わる。",
+   "camera": "正面固定。最後まで通常の映像を維持し、手を振る余韻で終了。",
+   "light": "冒頭と同じ暖かい光。瞳とオレンジのマフラーを柔らかく際立たせる。",
+   "sound": "手を振る際のかすかな衣擦れ音のみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 3,
+   "kicker": "保存版",
+   "title": "仕事始めの\n頼み方\n**6つ**",
+   "body": ""
+  },
+  {
+   "start": 3,
+   "end": 8.5,
+   "kicker": "ポイント 01-03",
+   "title": "未読・頼む・\n**会議**",
+   "body": "未読は依頼と期限だけ\n頼むときは完成形"
+  },
+  {
+   "start": 8.5,
+   "end": 14,
+   "kicker": "ポイント 04-06",
+   "title": "評価・探し物・\n**ToDo**",
+   "body": "検索ワードは言い換えも\nToDoは動詞で"
+  },
+  {
+   "start": 14,
+   "end": 18,
+   "kicker": "保存して使う",
+   "title": "全文は\nキャプションに",
+   "body": "（ ）を\n**埋める**だけ"
+  },
+  {
+   "start": 18,
+   "end": 22.0,
+   "kicker": "次回予告",
+   "title": "明日も\n**仕事の型**を\n1つ",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、22秒ちょうど、縦9:16の動画を1本生成する。\n主役は参考画像と同じ子ぐま1匹。ふわふわの茶色い毛、オレンジのマフラー、大きな瞳、かわいい上質な3DCG。顔立ち、体型、毛色、マフラーを全カットで完全に統一。暖かいクリーム色の落ち着いた仕事部屋。左上から柔らかな自然光。無地の明るい机の向こうにくまが座る。机上には同じ大きさの無地の長方形カードが6枚。画面左に淡いピーチ色3枚、右に淡いミント色3枚を横一列に並べ、右端の1枚だけ半枚分くま側にずらす。カードの枚数と色、左右の順序を維持する。\n0.0–3.0秒。ハードカット。正面、軽い俯瞰のミディアムショット。初フレームから、くまがカードを覆う両前足をパッと頬の横まで上げ、目を丸くする。6枚が現れる。最初の0.4秒だけ短く寄る。1.5秒までに左右を見て、笑顔で両前足を開く。\n3.0–8.5秒。ハードカット。左のピーチ色3枚と顔に寄った固定構図。右前足で左から順に1枚ずつ優しく触れる。視線も前足を追い、3枚目で顔を上げてうなずく。カードは動かさない。\n8.5–14.0秒。ハードカット。右のミント色3枚と顔を同じサイズで固定撮影。左前足で順に2枚に触れ、首を傾ける。奥にずれた最後の1枚に気づき、耳をぴくっと動かしてカードの奥の縁に前足を添える。\n14.0–18.0秒。ハードカット。6枚のカードと前足を俯瞰でクローズアップ。右端の1枚だけを画面下方向に半枚分ゆっくり滑らせる。16.5秒で6枚が一直線に揃う。前足を離して整列を見せる。\n18.0–22.0秒。ハードカット。冒頭と同じ正面固定。くまがカメラを見てにっこり笑い、一度うなずく。右前足を頬の横で小さく2回振り、笑顔のまま終了。\n全編で顔、前足、小物は上2/3に収める。下1/3は模様も強い影もない無地の机の前面で、テロップ用にすっきり空ける。文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切なし。カードは完全な無地。人物、他のキャラクター、実在の商品やブランドなし。フェード、暗転、エンドカードなし。セリフ、ナレーション、音楽なし。小さな紙の音と衣擦れ音のみ。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one vertical 9:16 video exactly 22 seconds long.\nThe sole character is the same bear cub as in the reference image, with fluffy brown fur, an orange scarf, large expressive eyes and an adorable, high-quality 3D animated appearance. Keep its facial features, proportions, fur color and scarf identical across every shot. A calm, warm cream-colored home office with soft natural light from the upper left. The cub sits behind a plain, light-colored desk. Six equally sized blank rectangular cards lie in a horizontal row on the desk. Three pale peach cards are on screen left and three pale mint cards on screen right. The rightmost card is offset half a card depth toward the cub. Maintain the exact card count, colors and left-to-right order throughout.\n0.0–3.0 seconds. Hard cut. Frontal medium shot from a slightly elevated angle. From the very first frame, the cub quickly lifts both front paws from over the cards to either side of its cheeks, widening its eyes in surprise and revealing all six cards. A brief push-in during the first 0.4 seconds only. By 1.5 seconds, the cub glances left and right, then smiles and opens its paws to present the cards.\n3.0–8.5 seconds. Hard cut. Locked closer framing on the three peach cards and the cub's face. With its right front paw, the cub gently touches each card in sequence from screen left to right. Its eyes follow the paw. At the third card, it looks up and nods. Keep the cards stationary.\n8.5–14.0 seconds. Hard cut. Matching locked framing on the three mint cards and the cub's face. The cub touches the first two cards in sequence with its left front paw and tilts its head. It notices the final card sitting farther back, gives a tiny ear twitch and places its paw against the far edge of that card.\n14.0–18.0 seconds. Hard cut. Elevated close-up of all six cards and the paw. Slowly slide only the rightmost card half a card depth toward the bottom of the frame. At 16.5 seconds, all six cards are perfectly aligned in one row. The cub lifts its paw away to reveal the neat arrangement.\n18.0–22.0 seconds. Hard cut. Return to the original locked frontal composition. The cub looks directly into the camera, smiles warmly and nods once. It gives two small waves with its right front paw beside its cheek, ending with a smile.\nThroughout the video, keep the face, paws and all props within the upper two-thirds of the frame. Reserve the entire lower third for later captions with a clean, plain desk front free of patterns and strong shadows. Absolutely no text, numbers, subtitles, logos, symbols, icons or application interfaces. All cards must remain completely blank. No humans, additional characters, real products or recognizable brands. No fades, black frames or end cards. No dialogue, narration or music. Only subtle paper taps, paper sliding and soft fabric rustles."
+}

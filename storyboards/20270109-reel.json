@@ -1,0 +1,130 @@
+{
+ "duration": 27.0,
+ "concept": "「サーバ」と「サーバー」の違いを、長さの違う紙を二度見する子ぐまで表現。3枚の紙が順にそろう動きとAIの回答例を同期させ、最後は自分で直す大切さを伝える。3つの回答例を読み比べられるよう、尺は27秒に設定。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。顔と胸元の紙片を画面上部に大きく配置。下1/3は無地の机の前面。",
+   "action": "0.0–0.5秒、両前足に持った長さの違う白い紙片を上下に並べ、左端をそろえる。0.5–1.3秒、右端のずれを二度見して目を丸くし、耳をぴんと立てる。1.3–2.5秒、紙片を見せたまま首をかしげる。",
+   "camera": "開始直後の0.5秒だけ素早く約8％寄り、その後は固定。",
+   "light": "左上から柔らかな暖色光。瞳の小さな反射と、ふわふわの毛並みを際立たせる。",
+   "sound": "紙が重なる軽い音。目を見開く瞬間にごく小さなポンという音。"
+  },
+  {
+   "start": 2.5,
+   "end": 7,
+   "shot": "斜め前からのミディアムショット。画面左にノートPC、中央に子ぐま。右に木製トレーの一部。",
+   "action": "2.5–3.3秒、紙片を机に置き、PCに向き直る。3.3–5.3秒、両前足で無刻印のキーを軽く打つ。5.3–6.2秒、トラックパッドを一度押す。6.2–7.0秒、期待した表情で少し身を乗り出す。",
+   "camera": "固定。顔と前足の両方にピントを合わせる。",
+   "light": "左上からの暖かな光を維持。PCの均一な淡い光が頬をわずかに照らす。",
+   "sound": "控えめな打鍵音を数回。最後に小さなクリック音。"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "shot": "やや俯瞰のミディアムショット。子ぐまの顔を左上、浅い木製トレーを右側の上2/3に配置。トレーには同じ長さの無地の紙片が上下3段に並ぶ。",
+   "action": "7.0–7.7秒、子ぐまが一番上の紙片に視線を移す。7.7–9.1秒、前足で紙片を右へ滑らせ、トレーの右端にぴたりとそろえる。9.1–10.0秒、納得して小さくうなずく。",
+   "camera": "固定。紙片の移動と表情が同時に見える角度。",
+   "light": "クリーム色の背景と暖かな拡散光。白い紙片の輪郭が自然に見える薄い影。",
+   "sound": "紙が滑るサッという短い音。"
+  },
+  {
+   "start": 10,
+   "end": 13.5,
+   "shot": "横斜めからの手元寄り。トレーの中央段を画面中央より上に置き、子ぐまの口元とオレンジのマフラーも入れる。",
+   "action": "10.0–10.8秒、中央の紙片をじっと見る。10.8–12.4秒、前足でゆっくり右へ滑らせ、上の紙片と右端をそろえる。12.4–13.5秒、上下の端を見比べて満足そうに微笑む。",
+   "camera": "固定。前のカットと紙片の移動方向を一致させる。",
+   "light": "左上からの柔らかな光。マフラーのオレンジと木の淡い色を保つ。",
+   "sound": "小さな紙擦れの音。"
+  },
+  {
+   "start": 13.5,
+   "end": 16.5,
+   "shot": "少し高い位置からのトレー全体のアップ。3段の紙片と前足を上2/3に収める。",
+   "action": "13.5–14.1秒、一番下の紙片に前足を添える。14.1–15.3秒、右へ滑らせて残りの2枚と端をそろえる。15.3–16.5秒、前足を引き、きれいに並んだ3枚を見せる。",
+   "camera": "固定。整った3枚が一目で分かる構図を保つ。",
+   "light": "紙の白が飛ばない柔らかな暖色光。下1/3には影を落とさない。",
+   "sound": "短い紙擦れと、端がそろう瞬間の軽いコトッという音。"
+  },
+  {
+   "start": 16.5,
+   "end": 23.5,
+   "shot": "正面寄りのミディアムショット。中央に子ぐま、左にPC、右に3枚の紙片がそろったトレー。",
+   "action": "16.5–17.7秒、片方の前足を自分の胸に当て、しっかりうなずく。17.7–19.5秒、PCに向き直り、自分でキーを打つ。19.5–22.5秒、トレーの上・中・下の紙片を約1秒ずつ順に前足で確認する。22.5–23.5秒、PCに視線を戻し、最後のキーを押して微笑む。",
+   "camera": "固定。19.5秒のテロップ切り替えに合わせて、子ぐまの視線をPCからトレーへ移す。",
+   "light": "左上からの暖色光を維持。顔と手元を均等に照らし、机の前面は明るく保つ。",
+   "sound": "柔らかな打鍵音。確認動作に合わせた小さな紙の音を3回。"
+  },
+  {
+   "start": 23.5,
+   "end": 27.0,
+   "shot": "正面のバストアップ。子ぐまを中央上に配置。机と背景には十分な余白を残す。",
+   "action": "23.5–24.3秒、顔を上げてカメラと目を合わせる。24.3–25.0秒、耳を上げてにっこり笑う。25.0–26.5秒、顔の横で前足を小さく2回振る。26.5–27.0秒、笑顔のまま軽く首を傾けて終える。",
+   "camera": "固定。最後まで同じ画角を維持し、フェードせず終了。",
+   "light": "全編と同じ暖かな光。瞳に柔らかな反射を入れ、親しみのある表情にする。",
+   "sound": "前足を振るときのかすかな衣擦れのみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "サーバ？サーバー？",
+   "title": "表記ゆれは\n**一覧**で\n直す",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 7,
+   "kicker": "AIへの頼み方",
+   "title": "**表記ゆれ**を探す",
+   "body": "この文章の表記ゆれを、\nどちらにそろえるか一覧にして"
+  },
+  {
+   "start": 7,
+   "end": 10,
+   "kicker": "AIの返事例｜カタカナ",
+   "title": "サーバ／サーバー",
+   "body": "→ **サーバー**（5か所）"
+  },
+  {
+   "start": 10,
+   "end": 13.5,
+   "kicker": "AIの返事例｜送りがな",
+   "title": "問合せ／問い合わせ",
+   "body": "→ **問い合わせ**（3か所）"
+  },
+  {
+   "start": 13.5,
+   "end": 16.5,
+   "kicker": "AIの返事例｜数字",
+   "title": "1月／１月",
+   "body": "→ **半角の1月**（2か所）"
+  },
+  {
+   "start": 16.5,
+   "end": 19.5,
+   "kicker": "コツ",
+   "title": "直すのは\n**自分**で",
+   "body": "AIには一覧だけ\n出してもらう"
+  },
+  {
+   "start": 19.5,
+   "end": 23.5,
+   "kicker": "チェック",
+   "title": "保存して使う",
+   "body": "どちらにそろえるか\n**か所の数**\n直すのは自分で"
+  },
+  {
+   "start": 23.5,
+   "end": 27.0,
+   "kicker": "次回予告｜フォローしてね",
+   "title": "夜は\n今週の頼み方を\n**まとめて**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、27秒ちょうど、縦9:16の動画を1本生成する。\n茶色のふわふわの毛とオレンジのマフラーのかわいい子ぐま1匹。上質な3DCGアニメーション。全カットで参考画像と同じ顔立ち、体形、毛色、マフラーを厳密に維持する。暖かいクリーム色の落ち着いた仕事部屋、明るい木の机、左上からの柔らかな拡散光。自然な重みのある動作と豊かな表情。冒頭以外はカメラ固定。\n0.0–2.5秒。ハードカット。正面の胸上アップ。最初のフレームから長さの違う白い紙片2枚を両前足で上下に並べて左端をそろえる。右端のずれを二度見し、1.3秒までに目を丸くして耳を立て、首をかしげる。最初の0.5秒だけ短く寄る。\n2.5–7.0秒。ハードカット。斜め前からの中景。紙片を置き、左側のノートPCに向き直る。前足で無刻印のキーを打ち、トラックパッドを押し、期待して身を乗り出す。画面は均一な淡い光だけ。\n7.0–10.0秒。ハードカット。やや俯瞰。右側の浅い木製トレーに同じ長さの無地の白い紙片が上下3段に並んでいる。子ぐまが一番上の紙片を右へ滑らせ、トレーの右端にそろえてうなずく。\n10.0–13.5秒。ハードカット。斜めから手元に寄った構図。中央の紙片を前足で右へ滑らせ、上の紙片と端をそろえて微笑む。\n13.5–16.5秒。ハードカット。高い位置からトレーのアップ。一番下の紙片を右へ滑らせ、3枚の右端をそろえる。前足を引き、整った3枚を見せる。\n16.5–23.5秒。ハードカット。正面の中景。左にPC、右にトレー。胸に前足を当ててうなずき、自分でキーを打つ。19.5秒から3枚の紙片を上から順に約1秒ずつ前足で確認し、最後にキーを押して微笑む。\n23.5–27.0秒。ハードカット。正面の胸上アップ。カメラを見てにっこり笑い、顔の横で前足を小さく2回振る。笑顔で首を傾けて終了。\n全編に文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面を一切出さない。紙は完全な無地。顔、前足、小物は常に上2/3に収め、下1/3は模様や強い影のない明るい机の前面として空ける。人物、別のキャラクター、実在の商品やブランドは禁止。セリフ、ナレーション、音楽なし。紙擦れと打鍵などの小さな効果音だけ。フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the character model and generate one vertical 9:16 video lasting exactly 27 seconds.\nFeature a single adorable bear cub with fluffy brown fur and an orange scarf, rendered in polished 3D animation. Strictly preserve the reference character's facial features, body proportions, fur color and scarf across every shot. Set the scene in a calm, warm cream-colored home office with a light wooden desk and soft diffused light from the upper left. Use expressive facial animation and natural movements with convincing weight. Keep the camera locked except for the opening push-in.\n0.0–2.5 seconds. Hard cut. Frontal chest-up close-up. From the very first frame, the cub brings two blank white paper strips of different lengths together, one above the other, aligning their left edges. It does a double take at the uneven right edges, widens its eyes and perks up its ears by 1.3 seconds, then tilts its head. Make a brief push-in during the first 0.5 seconds only.\n2.5–7.0 seconds. Hard cut. Three-quarter medium shot. The cub puts down the strips and turns toward an unbranded laptop on the left. It types with its front paws on unmarked keys, presses the trackpad once and leans forward expectantly. The screen emits only a uniform soft pale glow.\n7.0–10.0 seconds. Hard cut. Slightly elevated angle. A shallow wooden tray on the right contains three equally long blank white paper strips arranged in three horizontal rows. The cub slides the top strip to the right until it meets the tray's right edge, then nods.\n10.0–13.5 seconds. Hard cut. Angled close-up of the paws. The cub gently slides the middle strip to the right, aligning its edge with the top strip, then smiles.\n13.5–16.5 seconds. Hard cut. High-angle close-up of the tray. The cub slides the bottom strip to the right until all three right edges align. It withdraws its paw, revealing the neatly arranged strips.\n16.5–23.5 seconds. Hard cut. Frontal medium shot with the laptop on the left and tray on the right. The cub places a paw on its chest, nods confidently and types on the laptop. Starting at 19.5 seconds, it checks the three paper strips with its paw from top to bottom, spending approximately one second on each. It presses one final key and smiles.\n23.5–27.0 seconds. Hard cut. Frontal chest-up close-up. The cub makes eye contact with the camera, smiles warmly and gives two small waves beside its face. Finish with a smiling head tilt.\nAbsolutely no text, letters, numbers, captions, logos, symbols, icons or application interfaces anywhere in the footage. All paper must be completely blank. Keep the face, paws and props entirely within the upper two-thirds of every frame. Reserve the lower third as a clear, evenly lit, plain desk front without patterns or strong shadows. No people, additional characters, real products or brands. No dialogue, narration or music. Use only subtle paper rustles and quiet typing sounds. No fades, black frames or end cards."
+}

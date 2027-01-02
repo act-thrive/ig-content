@@ -1,0 +1,123 @@
+{
+ "duration": 24.0,
+ "concept": "「了解です」だけで返事を出しかけた子ぐまが、ハッと気づいて手を止める。白いカードを「引き受け」、砂時計を「期限」、水色のファイルを「出すもの」に見立て、返信に必要な3点を視覚的に印象づける。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "shot": "正面のバストアップ。画面上部にくまの顔、中央に前足と白いカード。下1/3は無地の机の前面。",
+   "action": "0.0〜0.5秒、白いカードを勢いよく手前に滑らせながら、突然目を丸くする。0.5〜1.3秒、両前足でカードを止め、慌てて引き戻す。1.3〜2.8秒、カードを見つめ、困ったように首をかしげる。",
+   "camera": "開始直後の0.4秒だけ約8％寄り、その後は固定。カードが下1/3に入る前に止める。",
+   "light": "左上からの柔らかな暖色光。瞳のハイライトと毛並みを際立たせる。",
+   "sound": "紙が滑る短い音と、止まる瞬間の小さなトッという音。"
+  },
+  {
+   "start": 2.8,
+   "end": 7.6,
+   "shot": "斜め正面からのミディアムショット。左にくま、右に淡く光る無地のタブレット。",
+   "action": "2.8〜3.8秒、カードからタブレットへ視線を移す。3.8〜5.2秒、前足で画面に軽く触れる。5.2〜6.4秒、画面全体の淡い光がわずかに強まり、くまの耳がぴんと立つ。6.4〜7.6秒、納得した表情で一度うなずく。",
+   "camera": "固定。顔とタブレットを上2/3に収め、視線の動きで誘導する。",
+   "light": "左上の暖色光を維持。タブレットの淡い白色光を頬にごく弱く反射させる。",
+   "sound": "控えめなタップ音を一度。"
+  },
+  {
+   "start": 7.6,
+   "end": 10.5,
+   "shot": "正面のミディアムショット。机の左に白いカード、右に水色のファイル。中央は空けておく。",
+   "action": "7.6〜8.5秒、くまが白いカードを左側に丁寧に置く。8.5〜9.7秒、水色の無地のファイルを右側へ滑らせる。9.7〜10.5秒、両方を見比べ、にっこりする。",
+   "camera": "固定。机の天板が少し見える浅い俯瞰。",
+   "light": "左上からの柔らかな光。白と淡い水色をクリーム色の背景から自然に分離する。",
+   "sound": "カードを置く音とファイルが滑る音。"
+  },
+  {
+   "start": 10.5,
+   "end": 13,
+   "shot": "くまの顔と机上の小物を捉えた、やや寄りの正面ショット。",
+   "action": "10.5〜11.4秒、小さな砂時計を両前足で持ち、白いカードと水色のファイルの間に置く。11.4〜12.3秒、琥珀色の砂が落ち始める。12.3〜13.0秒、砂時計を見て、しっかりとうなずく。",
+   "camera": "固定。砂時計を画面中央より少し上に配置し、くまの表情も鮮明に保つ。",
+   "light": "暖色の拡散光を維持。砂時計のガラスに細く柔らかな反射を入れる。",
+   "sound": "砂時計の木製台座が机に触れる小さなコトッという音。"
+  },
+  {
+   "start": 13,
+   "end": 17,
+   "shot": "斜め正面のミディアムショット。左のカード、中央の砂時計、右のファイルが見渡せる構図。",
+   "action": "13.0〜14.0秒、くまがファイルを開き、まだ作業中の様子で眉を下げる。14.0〜15.0秒、砂時計に目を移してハッとする。15.0〜16.3秒、ファイルを机に残し、白いカードだけを少し手前へ差し出す。16.3〜17.0秒、安心した表情に変わる。",
+   "camera": "固定。視線がファイル、砂時計、カードの順に移る様子を見せる。",
+   "light": "左上の柔らかな光と背景の暖色を維持。机の前面には強い影を落とさない。",
+   "sound": "ファイルを開く微かな音と、紙を差し出す音。"
+  },
+  {
+   "start": 17,
+   "end": 20.3,
+   "shot": "やや俯瞰の正面ミディアムショット。白いカード、砂時計、水色のファイルを左から等間隔に並べる。",
+   "action": "17.0〜17.8秒、白いカードに前足を添える。17.8〜18.6秒、砂時計の台座に触れる。18.6〜19.4秒、水色のファイルを軽くたたく。19.4〜20.3秒、カメラを見て満足そうにうなずく。",
+   "camera": "固定。3つの小物を同じ高さに並べ、チェック項目と動きを対応させる。",
+   "light": "均一な暖色の拡散光。小物の接地影は薄く短くする。",
+   "sound": "前足の動きに合わせて、小さな接触音を3回。"
+  },
+  {
+   "start": 20.3,
+   "end": 24.0,
+   "shot": "正面のバストアップ。くまの顔を上部中央に置き、机上の無地のカードを中央に見せる。",
+   "action": "20.3〜21.5秒、数枚の白いカードを両前足でまとめる。21.5〜22.4秒、カードの端を机に軽く当ててきれいにそろえる。22.4〜24.0秒、カメラを見て笑顔になり、片方の前足を小さく振る。動きの途中で映像を終える。",
+   "camera": "固定。冒頭に近い顔のサイズに戻し、自然にループできる構図にする。",
+   "light": "冒頭と同じクリーム色の背景と左上からの柔らかな光。",
+   "sound": "紙をそろえる軽い音。最後は静かに終える。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.8,
+   "kicker": "「了解です」だけ…",
+   "title": "返事は\n**いつまでに何を**\nまで書く",
+   "body": ""
+  },
+  {
+   "start": 2.8,
+   "end": 7.6,
+   "kicker": "AIへの頼み方",
+   "title": "返事を**1行**足す",
+   "body": "「この依頼への返事を、\nいつまでに何を出すか入れて1行で」"
+  },
+  {
+   "start": 7.6,
+   "end": 10.5,
+   "kicker": "AIの返事｜引き受け",
+   "title": "承知しました。",
+   "body": "**見積もり案**を送ります"
+  },
+  {
+   "start": 10.5,
+   "end": 13,
+   "kicker": "AIの返事｜期限",
+   "title": "1/12（火）\n**15時まで**",
+   "body": ""
+  },
+  {
+   "start": 13,
+   "end": 17,
+   "kicker": "コツ",
+   "title": "すぐ出せない\nときは\n**途中報告**の日",
+   "body": "「明日10時に 途中経過を送ります」"
+  },
+  {
+   "start": 17,
+   "end": 20.3,
+   "kicker": "返信前のチェック",
+   "title": "保存して使う",
+   "body": "引き受けるひと言\n**期限**（曜日つき）\n出すもの"
+  },
+  {
+   "start": 20.3,
+   "end": 24.0,
+   "kicker": "フォローして次もチェック",
+   "title": "次は\n社内の略語を\n**一覧に**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\n主役は参考画像と同じ子ぐま1匹。茶色のふわふわの毛、オレンジのマフラー、大きな瞳、愛らしい高品質な3DCG。顔立ち、体格、毛色、衣装を全カットで完全に統一。あたたかいクリーム色の落ち着いた仕事部屋と明るい木製の机。左上から柔らかな拡散光。自然な毛の揺れ、瞬き、視線、前足の動きを丁寧に描く。全7カット。カメラは冒頭以外固定。\n0.0–2.8秒。ハードカット。正面バストアップ。最初のフレームから白いカードを手前に滑らせ、突然目を丸くして両前足で止め、慌てて引き戻す。最初の0.4秒だけ素早く少し寄る。困った顔で首をかしげる。\n2.8–7.6秒。ハードカット。斜め正面。右側のタブレットに視線を移し、前足で軽く触れる。無地の画面全体が淡く明るくなる。耳がぴんと立ち、納得してうなずく。\n7.6–10.5秒。ハードカット。正面から浅い俯瞰。机の左に白いカード、右に水色の無地のファイルを置く。中央は空ける。見比べて微笑む。\n10.5–13.0秒。ハードカット。やや寄り。カードとファイルの間に、小さな木枠の透明な砂時計を両前足で置く。琥珀色の砂が落ちる様子を見てうなずく。\n13.0–17.0秒。ハードカット。斜め正面。ファイルを開いて困った顔になり、砂時計を見てハッとする。ファイルを残し、白いカードだけを少し手前へ差し出して安心する。\n17.0–20.3秒。ハードカット。正面から浅い俯瞰。横一列の白いカード、砂時計の台座、水色のファイルに左から順番に前足で触れる。カメラを見てうなずく。\n20.3–24.0秒。ハードカット。正面バストアップ。数枚の白いカードをまとめて端をきれいにそろえ、笑顔でカメラに向かって片方の前足を小さく振る。そのまま終了。\n全編、文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切禁止。画面は均一な淡い光だけ。紙や小物は無地。顔、前足、小物は常に上2/3に収める。下1/3は模様や強い影のない明るい机の前面だけにして空ける。人物、ほかのキャラクター、実在の商品やブランドなし。セリフ、ナレーション、音楽なし。紙や小物の控えめな接触音のみ。フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one vertical 9:16 video exactly 24 seconds long.\nThe sole character is the same bear cub as in the reference image, with fluffy brown fur, an orange scarf, large expressive eyes and an adorable, high-quality 3D animated appearance. Maintain identical facial features, proportions, fur color and clothing throughout every shot. A calm, warm cream-colored home office with a light wooden desk. Soft diffused light from the upper left. Animate subtle fur movement, blinking, eye direction and natural paw movements. Seven shots in total. Keep the camera locked except for the opening push-in.\n0.0–2.8 seconds. Hard cut. Frontal medium close-up. From the very first frame, the cub slides a blank white card forward, suddenly widens its eyes, stops the card with both paws and quickly pulls it back. A brief, subtle push-in during the first 0.4 seconds. The cub tilts its head with a puzzled expression.\n2.8–7.6 seconds. Hard cut. Three-quarter front view. The cub looks toward a tablet on the right and gently taps it with one paw. The entire blank screen becomes slightly brighter with a uniform soft glow. Its ears perk up and it nods with understanding.\n7.6–10.5 seconds. Hard cut. Slightly elevated frontal view. The cub places a blank white card on the left and a plain light blue folder on the right, leaving an empty space between them. It looks from one to the other and smiles.\n10.5–13.0 seconds. Hard cut. Slightly tighter framing. The cub uses both paws to place a small transparent glass hourglass with a wooden frame between the card and the folder. It watches the amber-colored sand fall and nods.\n13.0–17.0 seconds. Hard cut. Three-quarter front view. The cub opens the folder, looks concerned and suddenly notices the hourglass. It leaves the folder on the desk, gently offers only the white card forward and looks relieved.\n17.0–20.3 seconds. Hard cut. Slightly elevated frontal view. The cub touches the three objects arranged in a horizontal row, moving from left to right across the white card, the base of the hourglass and the light blue folder. It looks into the camera and nods.\n20.3–24.0 seconds. Hard cut. Frontal medium close-up. The cub gathers several blank white cards, neatly aligns their edges, smiles at the camera and gives a small wave with one paw. End directly on the movement.\nAbsolutely no text, numbers, captions, logos, symbols, icons or app interfaces anywhere in the video. Screens display only a uniform pale glow. All paper and props are unmarked. Keep the face, paws and props entirely within the upper two-thirds of the frame at all times. Reserve the bottom third exclusively for the plain, light-colored front of the desk, free of patterns and strong shadows. No humans, other characters, identifiable commercial products or brands. No dialogue, narration or music. Only subtle paper and object contact sounds. No fades, black frames or end cards."
+}

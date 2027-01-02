@@ -1,0 +1,130 @@
+{
+ "duration": 24.0,
+ "concept": "予定の多さを、書類の束を持ち上げる子ぐまの演技で表現。重い週と軽い週の違いを直感的に見せ、空き週に仕事を寄せる気持ちよさで締める。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のミディアムクローズアップ。上半分にくまの顔、中央に分厚い書類の束。",
+   "action": "0.0秒、抱えた分厚い書類の束がずり落ち始める。0.3秒、目を丸くして両前足で受け止める。0.8秒、重みで肩と耳がぐっと下がる。1.5秒、困った顔でカメラを見つめ、2.3秒に机へ下ろす。",
+   "camera": "冒頭0.6秒だけ約8％素早く寄り、その後固定。",
+   "light": "左上から柔らかな暖色光。瞳に小さな輝きを入れ、毛並みを際立たせる。",
+   "sound": "紙がずれる小さな音と、受け止める柔らかなトンッ。"
+  },
+  {
+   "start": 2.5,
+   "end": 6,
+   "shot": "斜め前方からのミディアム。左に無地のノートパソコン、右にくま。",
+   "action": "2.5秒、くまがパソコンに身を寄せる。2.9〜4.7秒、両前足でリズミカルに入力する。4.8秒、入力を止めて画面を見つめる。5.5秒、耳がぴんと立ち、期待した表情になる。",
+   "camera": "固定。顔と入力する前足が同時に見える角度。",
+   "light": "共通の左上光。淡い画面光が頬にわずかに映る。",
+   "sound": "控えめなキータッチ音を数回。"
+  },
+  {
+   "start": 6,
+   "end": 8.5,
+   "shot": "正面のミディアム。胸元にくすみブルーの無地の表紙と分厚い白紙の束。",
+   "action": "6.0秒、両前足で厚い束を持ち上げる。6.5秒、わずかに浮いたところで前足がぷるぷる震える。7.2秒、眉を寄せて踏ん張る。8.1秒、そっと机に戻す。",
+   "camera": "固定。次の2カットと顔の位置、画角をそろえる。",
+   "light": "クリーム色の背景と左上からの柔らかな光。紙の厚みに淡い陰影をつける。",
+   "sound": "紙のこすれる音と低めのコトッ。"
+  },
+  {
+   "start": 8.5,
+   "end": 11,
+   "shot": "直前と同じ正面構図。今度はごく薄い書類の束。",
+   "action": "8.5秒、同じ姿勢から薄い束を持ち上げる。8.9秒、予想以上に軽く、前足が肩の高さまでふわっと上がる。9.5秒、目を輝かせてにっこり。10.6秒、軽やかに机へ戻す。",
+   "camera": "固定。直前との持ち上がる高さの差を見せる。",
+   "light": "前カットと同じ暖色光。白紙の白飛びを抑える。",
+   "sound": "軽く紙が揺れるサラッという音。"
+  },
+  {
+   "start": 11,
+   "end": 13.5,
+   "shot": "同じ正面構図。中くらいの厚さの書類の束。",
+   "action": "11.0秒、両前足で中くらいの束を持つ。11.5秒、胸の高さまで安定して持ち上げる。12.2秒、納得した表情で一度うなずく。13.1秒、丁寧に机へ戻す。",
+   "camera": "固定。3段階の重さを同じ尺度で比較できる構図。",
+   "light": "左上からの拡散光。毛色と背景の色温度を維持する。",
+   "sound": "中程度の柔らかなトッという着地音。"
+  },
+  {
+   "start": 13.5,
+   "end": 20.5,
+   "shot": "やや高い正面からのミディアムワイド。上半身と、左から厚い・薄い・中くらいの順に並ぶ3つの束を映す。",
+   "action": "13.5秒、くまが3つの束を見比べる。14.4秒、両前足で無地の淡い桃色の薄いフォルダーを持つ。15.2〜16.6秒、中央の薄い束に重ねる。17.0秒、満足そうに微笑む。17.5〜19.5秒、左・中央・右の順に視線を移して確認する。19.8秒、両前足をそろえてうなずく。",
+   "camera": "固定。机の奥側にすべての書類を並べ、下1/3には無地の机の前面だけを残す。",
+   "light": "左上の柔らかな光を維持。机の前面には強い影を落とさない。",
+   "sound": "フォルダーを滑らせる小さな音。確認中は静かにする。"
+  },
+  {
+   "start": 20.5,
+   "end": 24.0,
+   "shot": "正面のミディアムクローズアップ。くまの顔とオレンジのマフラーを大きく映す。",
+   "action": "20.5秒、くまがカメラに目を向ける。21.0秒、安心した笑顔で片方の前足を上げる。21.5〜23.5秒、小さく2回手を振る。最後まで笑顔と自然な耳の動きを保つ。",
+   "camera": "固定。手を振る前足も上2/3に収め、動きのある状態で終了。",
+   "light": "共通の暖色光。目元とマフラーに柔らかなハイライト。",
+   "sound": "前足を動かすかすかな布ずれ音のみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "1月が不安…",
+   "title": "1月は\n**週ごとに★**で\n重さを見る",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 6,
+   "kicker": "AIへの頼み方",
+   "title": "1月の予定を\n週ごとに★1〜3で\n**重さ**をつけて",
+   "body": ""
+  },
+  {
+   "start": 6,
+   "end": 8.5,
+   "kicker": "AIの返事例｜重い",
+   "title": "1/4の週\n**★★★**",
+   "body": "仕事始めと締め日"
+  },
+  {
+   "start": 8.5,
+   "end": 11,
+   "kicker": "AIの返事例｜空き",
+   "title": "1/18の週\n**★**",
+   "body": "会議が少ない"
+  },
+  {
+   "start": 11,
+   "end": 13.5,
+   "kicker": "AIの返事例｜月末",
+   "title": "1/25の週\n**★★**",
+   "body": "月末の提出がある"
+  },
+  {
+   "start": 13.5,
+   "end": 17.5,
+   "kicker": "予定を組むコツ",
+   "title": "★1の週に\n**まとめ作業**\nを寄せる",
+   "body": "重い週の準備は前の週にずらす"
+  },
+  {
+   "start": 17.5,
+   "end": 20.5,
+   "kicker": "チェック",
+   "title": "保存して使う",
+   "body": "週ごとに★1〜3\n理由を**1行**\n空き週に寄せる作業"
+  },
+  {
+   "start": 20.5,
+   "end": 24.0,
+   "kicker": "フォローして次回もチェック",
+   "title": "明日は\n依頼への\n**返事の1行**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\n主役は茶色のふわふわの毛とオレンジのマフラーが特徴の子ぐま1匹。参考画像の顔立ち、体形、毛色、マフラーを全カットで厳密に統一。かわいい高品質な3DCG。自然な重力と毛並みの揺れ、豊かな目と耳の表情。あたたかいクリーム色の仕事部屋、明るい木の机、左上からの柔らかな拡散光。全編同じ色調。書類は白紙をくすみブルーの無地の表紙で挟んだ束。厚さで仕事の重さを表現する。\n0.0–2.5秒。ハードカット。正面の上半身アップ。初フレームから分厚い書類の束が腕の中でずり落ち、くまが目を丸くして両前足で慌てて受け止める。重みで肩と耳が下がり、困った顔でこちらを見る。机に下ろす。冒頭0.6秒だけ短く寄る。\n2.5–6.0秒。ハードカット。斜め前から固定。無地のノートパソコンに身を寄せ、両前足で入力。手を止めて淡く光る画面を見つめ、期待に耳を立てる。\n6.0–8.5秒。ハードカット。正面固定。分厚い書類の束を両前足でわずかに持ち上げ、ぷるぷる震えて踏ん張り、机に戻す。\n8.5–11.0秒。ハードカット。同じ構図。ごく薄い束を軽々と肩まで持ち上げ、目を輝かせて笑い、机に戻す。\n11.0–13.5秒。ハードカット。同じ構図。中くらいの厚さの束を胸まで安定して持ち上げ、納得してうなずき、机に戻す。\n13.5–20.5秒。ハードカット。やや高い正面から固定。机の奥に左から厚い束、薄い束、中くらいの束が並ぶ。見比べてから淡い桃色の無地の薄いフォルダーを中央の薄い束に重ねる。17.5秒から左、中央、右と順に目で確認し、満足そうにうなずく。\n20.5–24.0秒。ハードカット。正面の上半身アップ。カメラに向かって優しく微笑み、片方の前足を小さく2回振る。笑顔のまま終了。\n全編、文字、数字、字幕、ロゴ、記号、星印、アイコン、アプリ画面は一切描かない。画面は均一な淡い光のみ、キーも紙も完全な無地。顔、前足、小物は上2/3に収め、下1/3は模様も強い影もない明るい机の前面で空ける。人物、別のキャラクター、実在の商品やブランドは禁止。セリフ、ナレーション、音楽なし。紙や入力の小さな効果音のみ。前置き、フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the character model and generate one vertical 9:16 video exactly 24 seconds long.\nThe only character is a little bear with fluffy brown fur and an orange scarf. Strictly preserve the reference character's facial features, proportions, fur color and scarf throughout every shot. High-quality, adorable 3D CGI with natural gravity, subtle fur movement and expressive eyes and ears. A cozy cream-colored home office, a light wooden desk and soft diffused light from the upper left. Maintain consistent colors throughout. Represent workload through the physical thickness of stacks of blank white paper between plain muted-blue covers.\n0.0–2.5 seconds. Hard cut. Front-facing medium close-up. From the very first frame, a thick stack of papers starts slipping from the bear's arms. Its eyes widen as it quickly catches the stack with both front paws. Its shoulders and ears droop under the weight. It looks at the camera with a worried expression and lowers the stack onto the desk. A brief push-in during the first 0.6 seconds only.\n2.5–6.0 seconds. Hard cut. Locked three-quarter front view. The bear leans toward an unbranded laptop and types with both front paws. It pauses, watches the softly glowing screen and perks up its ears in anticipation.\n6.0–8.5 seconds. Hard cut. Locked front view. The bear barely lifts a very thick stack of papers with both paws. Its paws tremble slightly with effort before it sets the stack back down.\n8.5–11.0 seconds. Hard cut. Identical framing. The bear effortlessly lifts a very thin stack to shoulder height, smiles with sparkling eyes and sets it down.\n11.0–13.5 seconds. Hard cut. Identical framing. The bear steadily lifts a medium-thickness stack to chest height, nods with understanding and sets it down.\n13.5–20.5 seconds. Hard cut. Locked, slightly elevated front view. Three stacks sit along the far side of the desk, arranged from left to right as thick, thin and medium. The bear compares them, then places a thin, plain pale-peach folder on the thin stack in the center. From 17.5 seconds, it checks the stacks visually from left to center to right and nods with satisfaction.\n20.5–24.0 seconds. Hard cut. Front-facing medium close-up. The bear smiles warmly at the camera and gently waves one front paw twice. End while it is still smiling.\nAbsolutely no text, numbers, subtitles, logos, symbols, stars, icons or app interfaces anywhere. The laptop screen emits only a uniform pale glow. All keys and papers are completely blank. Keep the bear's face, front paws and every prop within the upper two-thirds of the frame. Reserve the lower third as a clean, light-colored desk front with no patterns or strong shadows. No humans, other characters, real products or brands. No dialogue, narration or music. Only subtle paper and typing sound effects. No introductory sequence, fades, blackout or end card."
+}

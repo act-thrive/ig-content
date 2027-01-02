@@ -1,0 +1,130 @@
+{
+ "duration": 24.0,
+ "concept": "冒頭で子ぐまが取り落としかける3枚のカードを、3つのToDoに見立てる。迷って止まる前足と、動詞に合わせて軽快に動く前足の対比で、最初の一歩が決まる気持ちよさを伝える。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。顔を画面上部、胸元のカードと両前足を中央に配置。",
+   "action": "0.0〜0.5秒、抱えた杏色・若草色・水色の無地カードが扇状に滑り、目を大きく見開く。0.5〜1.2秒、慌てて両前足で挟み、落ちる寸前で受け止める。1.2〜2.5秒、困った顔で首をかしげ、右のノートPCに視線を移す。",
+   "camera": "冒頭0.6秒だけ素早く約8％寄り、以降は固定。",
+   "light": "左上から柔らかな暖色光。瞳の小さな反射と毛の立体感を際立たせる。机の前面は均一な明るさ。",
+   "sound": "カードが滑る小さな紙擦れ音。受け止めた瞬間に軽いパサッという音。"
+  },
+  {
+   "start": 2.5,
+   "end": 6.5,
+   "shot": "正面から少し斜めのミディアム。左にカード、中央に子ぐま、右にノートPC。",
+   "action": "2.5〜3.3秒、カードを机の左側に重ねて置く。3.3〜5.6秒、少し身を乗り出し、両前足を交互に動かして無刻印のキーを打つ。5.6〜6.5秒、最後に一度キーを押し、期待した表情で耳を立てる。",
+   "camera": "固定。顔とキーを打つ前足が同時に見える角度。",
+   "light": "左上の暖色光を維持。画面の淡い光を頬にごく弱く反射させる。",
+   "sound": "控えめな打鍵音を数回。最後の一打だけ少し明瞭に。"
+  },
+  {
+   "start": 6.5,
+   "end": 9,
+   "shot": "斜め正面の寄り。杏色の無地カード、マウス、子ぐまの顔と前足を画面中央より上に収める。",
+   "action": "6.5〜7.2秒、杏色のカードを見てからPCへ視線を上げる。7.2〜8.4秒、前足でマウスを小さく滑らせ、メールを送るように一度クリック。8.4〜9.0秒、満足そうにうなずく。",
+   "camera": "固定。マウスを押す前足の動きを明確に見せる。",
+   "light": "クリーム色の背景と左上からの柔らかな光。杏色のカードは低彩度。",
+   "sound": "小さなマウスのクリック音を一度。"
+  },
+  {
+   "start": 9,
+   "end": 11,
+   "shot": "正面のミディアム。中央に無地の卓上カレンダーと若草色のカード。奥に子ぐまの顔。",
+   "action": "9.0〜10.2秒、若草色のカードをつまみ、予約を入れるように白無地の卓上カレンダーの台座の溝へ差し込む。10.2〜11.0秒、前足を離し、位置を確かめてうなずく。",
+   "camera": "固定。台座の溝が見える程度の浅い俯角。",
+   "light": "左上からの暖かい拡散光。白い紙の白飛びを抑える。",
+   "sound": "カードを差し込む短いスッという音。"
+  },
+  {
+   "start": 11,
+   "end": 14,
+   "shot": "軽い俯瞰のミディアム。水色のカードを挟んだファイルと、のぞき込む子ぐま。",
+   "action": "11.0〜12.2秒、机上のファイルを両前足で開く。12.2〜13.5秒、目次を確認するように無地の最初のページを上から下へ前足でたどる。13.5〜14.0秒、視線を一点に止め、納得した笑顔になる。",
+   "camera": "固定。開いたファイルの下端も画面上部2/3に収める。",
+   "light": "左上からの柔らかい光。紙面は淡いアイボリーで統一。",
+   "sound": "ファイルを開く音と、薄い紙が擦れる音。"
+  },
+  {
+   "start": 14,
+   "end": 17,
+   "shot": "正面のバストアップ。机の上に3色の無地カードを横一列に並べる。",
+   "action": "14.0〜14.8秒、眉を少し下げて3枚を見渡す。14.8〜16.2秒、選びかけた前足がカードの上を左右に迷う。16.2〜17.0秒、前足を宙に止めたまま、困った表情で首をかしげる。",
+   "camera": "完全固定。止まった前足と視線の動きで迷いを見せる。",
+   "light": "同じ暖色光とクリーム色の背景。表情が読み取れる明るさを保つ。",
+   "sound": "前足の動きに合わせてわずかな毛擦れ音。最後の0.8秒は無音。"
+  },
+  {
+   "start": 17,
+   "end": 24.0,
+   "shot": "正面のミディアム。上部中央に子ぐまの顔、その下に3色のカードと両前足。下1/3は無地の机の前面。",
+   "action": "17.0〜17.5秒、耳が立ち、表情が明るくなる。17.5秒、18.6秒、19.7秒に左から順にカードを一枚ずつ軽くたたく。20.5〜21.5秒、顔を上げてカメラと目を合わせる。21.5〜24.0秒、にっこり笑い、片方の前足を顔の横でゆっくり二度振る。自然な動きの途中で終了。",
+   "camera": "固定。チェックから次回予告への切り替えは視線と演技だけでつなぐ。",
+   "light": "左上からの柔らかな暖色光を維持。オレンジのマフラーと瞳の輝きを自然に見せる。",
+   "sound": "カードをたたく柔らかな音を3回。手を振る場面はごく小さな毛擦れ音のみ。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "ToDoが減らない…",
+   "title": "ToDoは\n**動詞で**書くと\n進む",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 6.5,
+   "kicker": "AIへの頼み方",
+   "title": "**動詞**で書く",
+   "body": "このToDoを、\n最初にやる動作が分かる\n書き方に直して"
+  },
+  {
+   "start": 6.5,
+   "end": 9,
+   "kicker": "AIの返事",
+   "title": "「見積もり」→\n田中さんに金額を\nメールで**聞く**",
+   "body": ""
+  },
+  {
+   "start": 9,
+   "end": 11,
+   "kicker": "AIの返事",
+   "title": "「会議」→\n会議室を\n**予約する**",
+   "body": ""
+  },
+  {
+   "start": 11,
+   "end": 14,
+   "kicker": "AIの返事",
+   "title": "「資料」→\n去年の資料を開いて\n目次を**見る**",
+   "body": ""
+  },
+  {
+   "start": 14,
+   "end": 17,
+   "kicker": "ポイント｜コツ",
+   "title": "名詞だけの\nToDoは\n**止まる**",
+   "body": "何から始めるか 迷うから"
+  },
+  {
+   "start": 17,
+   "end": 20.5,
+   "kicker": "保存して使う",
+   "title": "**動詞**で終わる",
+   "body": "最初の一歩を書く\n「だれに・何で」も書く"
+  },
+  {
+   "start": 20.5,
+   "end": 24.0,
+   "kicker": "次回予告｜フォローしてね",
+   "title": "夜は\n今週の頼み方を\n**まとめて**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\n茶色のふわふわの毛とオレンジのマフラーの子ぐま1匹。参考画像と同じ顔立ち、体形、毛色、マフラーを全カットで厳密に維持。かわいい高品質3DCG。自然な毛の揺れ、豊かな目と耳の演技。あたたかいクリーム色の落ち着いた仕事部屋。左上から柔らかな拡散光。全編同じ色調。顔・前足・小物は常に上2/3。下1/3は明るい無地の机の前面を映す。冒頭以外はカメラ固定。\n0.0–2.5秒。ハードカット。正面バストアップ。初フレームから杏色・若草色・水色の無地カードが前足から扇状に滑り、目を見開く。0.6秒だけ素早く寄る。1.2秒までに両前足で慌てて挟んで受け止め、首をかしげて右のノートPCを見る。小さな紙擦れ音。\n2.5–6.5秒。ハードカット。斜め正面。カードを左に置き、身を乗り出して無刻印のキーボードを両前足で軽快に打つ。最後にキーを一度押し、期待して耳を立てる。小さな打鍵音。\n6.5–9.0秒。ハードカット。寄り。杏色のカードからPCへ視線を移し、マウスを滑らせてメールを送るように一度クリックし、うなずく。小さなクリック音。\n9.0–11.0秒。ハードカット。正面。若草色のカードを白無地の卓上カレンダーの台座の溝に差し込み、位置を確かめてうなずく。軽い紙音。\n11.0–14.0秒。ハードカット。軽い俯瞰。水色のカードを挟んだファイルを開き、無地の最初のページを前足で上から下へたどり、納得して微笑む。紙を開く音。\n14.0–17.0秒。ハードカット。正面。横一列の3色のカードを見渡し、前足が左右に迷う。16.2秒で前足が宙に止まり、困った顔で首をかしげる。静寂。\n17.0–24.0秒。ハードカット。正面ミディアム。耳が立ち、笑顔になる。17.5秒、18.6秒、19.7秒に左からカードを順に軽くたたく。柔らかな音を3回。20.5秒から顔を上げ、カメラを見て前足を顔の横でゆっくり二度振る。動きの途中で終了。\n文字・数字・字幕・ロゴ・記号・アイコン・アプリ画面は一切なし。PC画面は均一な淡い光のみ。紙やカードは完全な無地。下1/3は模様・小物・強い影がなくすっきり。人物・ほかのキャラクター・実在の商品やブランドなし。セリフ・ナレーション・音楽なし。効果音は控えめ。フェード、暗転、エンドカードなし。",
+ "prompt_en": "Use the attached reference image as the definitive character reference and generate one vertical 9:16 video exactly 24 seconds long.\nOne adorable baby bear with fluffy brown fur and an orange scarf. Strictly preserve the reference image's facial features, body proportions, fur color and scarf across every shot. High-quality cute 3D CGI, subtle natural fur movement and expressive eyes and ears. A calm, warm cream-colored home office with soft diffused light from the upper left. Maintain consistent color grading throughout. Keep the face, front paws and all props within the upper two-thirds of the frame. The bottom third shows the brightly lit, plain front panel of the desk. Lock the camera after the opening push-in.\n0.0–2.5s. Hard cut. Front-facing medium close-up. From the very first frame, three blank cards in apricot, sage green and pale blue slip apart like a fan between the bear's paws. Its eyes widen in surprise. Make a quick push-in lasting only 0.6s. By 1.2s, the bear hurriedly catches the cards between both paws, then tilts its head and looks toward the laptop on the right. Soft paper rustle.\n2.5–6.5s. Hard cut. Three-quarter front view. The bear places the cards on the left, leans forward and types briskly with alternating front paws on an unmarked keyboard. It presses one final key and perks up its ears expectantly. Quiet keystrokes.\n6.5–9.0s. Hard cut. Close-up. The bear shifts its gaze from the apricot card to the laptop, slides the mouse, clicks once as if sending an email and nods. One quiet mouse click.\n9.0–11.0s. Hard cut. Front view. The bear inserts the sage green card into the groove at the base of a completely blank white desktop calendar, checks its position and nods. Gentle paper sound.\n11.0–14.0s. Hard cut. Slightly elevated angle. The bear opens a folder bookmarked with the pale blue card, follows the first blank page from top to bottom with one paw and smiles with understanding. Soft page-opening sound.\n14.0–17.0s. Hard cut. Front view. The bear looks across the three colored cards arranged in a horizontal row. One paw hesitates from side to side. At 16.2s, the paw freezes in midair and the bear tilts its head with a puzzled expression. Silence.\n17.0–24.0s. Hard cut. Front-facing medium shot. The bear perks up its ears and smiles. At 17.5s, 18.6s and 19.7s, it gently taps each card in sequence from left to right. Three soft taps. From 20.5s, it lifts its head, makes eye contact with the camera and slowly waves one paw twice beside its face. End during natural movement.\nAbsolutely no text, numbers, captions, logos, symbols, icons or application interfaces. The laptop screen emits only a uniform pale glow. All paper and cards are completely blank. Keep the bottom third clean, free of patterns, props and strong shadows. No humans, other characters, real-world products or brands. No dialogue, narration or music. Use only subtle sound effects. No fades, cuts to black or end cards."
+}

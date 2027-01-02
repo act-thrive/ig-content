@@ -1,0 +1,123 @@
+{
+ "duration": 24.0,
+ "concept": "渡しかけたお礼のカードを、ハッとして引っ込める子ぐまで視線をつかむ。白いカードを「お礼」、あんず色のカードを「助かったこと」に見立て、最後は2枚そろえて気持ちよく差し出す。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 3,
+   "shot": "正面の胸上アップ。顔を画面上部中央、白い無地のカードと両前足を中央に配置。下1/3はクリーム色の机の前面。",
+   "action": "0.0〜0.4秒、笑顔で白いカードを差し出す動きから始まる。0.4〜1.3秒、急に目を丸くして耳を立て、カードを胸元へ引き戻す。1.3〜3.0秒、首をかしげてカードを机の中央左に置き、隣の空いた場所を見る。",
+   "camera": "最初の0.5秒だけ顔へ約5％寄り、すぐに固定。",
+   "light": "左上から柔らかな暖色光。驚いた瞳に小さなキャッチライトを入れる。",
+   "sound": "冒頭に紙が滑る短い音。引き戻す瞬間に小さくシュッ。"
+  },
+  {
+   "start": 3,
+   "end": 7.5,
+   "shot": "斜め正面からのミディアム。画面左奥に無地のノートPC、中央に子ぐま。白いカードは机の中央左。",
+   "action": "3.0〜4.2秒、カードからPCへ視線を移す。4.2〜5.5秒、少し身を乗り出して前足でタッチパッドを軽く押す。5.5〜6.6秒、首をかしげて待つ。6.6〜7.5秒、耳がぴくっと動き、納得した顔でカードを見る。",
+   "camera": "目線より少し高い位置で固定。画面やキーの細部は見せない。",
+   "light": "左上の暖色光を維持。PCから頬にごく淡い光が当たる。",
+   "sound": "タッチパッドの小さなクリック音を1回。"
+  },
+  {
+   "start": 7.5,
+   "end": 10.5,
+   "shot": "正面のバストショット。子ぐまの顔と白いカードを上下に収める。",
+   "action": "7.5〜8.4秒、白いカードを両前足で胸元まで持ち上げる。8.4〜9.5秒、目を細め、丁寧にぺこりと一礼。9.5〜10.5秒、カードを机の中央左に戻す。",
+   "camera": "固定。お辞儀をしても顔がカードに隠れない高さ。",
+   "light": "左上から均一な柔らかい光。白い紙の輪郭と毛並みを残す。",
+   "sound": "カードを持ち上げる小さな紙の音。"
+  },
+  {
+   "start": 10.5,
+   "end": 14,
+   "shot": "やや俯瞰のミディアム。顔を上部、机上のカードを中央に配置。白いカードの右側に余白を取る。",
+   "action": "10.5〜11.6秒、画面右の机の端からあんず色の無地カードを引き寄せる。11.6〜12.8秒、白いカードの右隣に置き、上下の縁をぴたりとそろえる。12.8〜14.0秒、左から右へ見比べ、うれしそうに一度うなずく。",
+   "camera": "固定。2枚の色と位置関係が一目で分かる角度。",
+   "light": "左上の拡散光。あんず色はマフラーより淡く、机との色差を保つ。",
+   "sound": "紙が滑るサラッという音と、置いた瞬間の軽いトン。"
+  },
+  {
+   "start": 14,
+   "end": 17.5,
+   "shot": "正面寄りの胸上アップ。白いカードを画面中央左に残し、あんず色のカードと表情を大きく見せる。",
+   "action": "14.0〜15.0秒、あんず色のカードだけを持ち上げる。15.0〜16.3秒、胸にそっと当て、目を細めて肩の力を抜く。16.3〜17.5秒、カメラを見て温かくほほ笑む。",
+   "camera": "固定。胸元の仕草と目元を同時に見せる。",
+   "light": "左上からの柔らかな光で頬とマフラーの質感を引き出す。",
+   "sound": "カードと毛が触れるかすかな衣擦れ音。"
+  },
+  {
+   "start": 17.5,
+   "end": 20.5,
+   "shot": "少し高い位置からの正面ミディアム。左右に並ぶカードと両前足を画面中央に収める。",
+   "action": "17.5〜18.3秒、あんず色のカードを白いカードの右へ戻す。18.3〜19.5秒、白、あんず色の順に前足で一度ずつ軽く触れる。19.5〜20.5秒、2枚を見渡して満足げにうなずく。",
+   "camera": "固定。前足がカードを完全に覆わない構図。",
+   "light": "クリーム色の背景と暖色光を維持。机の前面には影を落とさない。",
+   "sound": "前足の動きに合わせて控えめなトン、トン。"
+  },
+  {
+   "start": 20.5,
+   "end": 24.0,
+   "shot": "冒頭と同じ正面の胸上アップ。2枚のカードを横一列に並べ、顔の下に収める。",
+   "action": "20.5〜21.8秒、白とあんず色のカードを並べたまま、両前足でこちらへすっと差し出す。21.8〜22.8秒、今度は引っ込めず、自信のある笑顔で目を合わせる。22.8〜24.0秒、片方の前足を小さく振り、笑顔のまま終了。",
+   "camera": "冒頭の寄り終わりと同じ画角で固定。動きの中で終了する。",
+   "light": "冒頭と同じ左上の柔らかい光。明るさと色温度を最後まで維持。",
+   "sound": "2枚の紙が滑る柔らかな音。手を振る場面は無音。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 3,
+   "kicker": "「ありがとう」だけ…",
+   "title": "お礼は\n**助かったこと**を\n1つ入れる",
+   "body": ""
+  },
+  {
+   "start": 3,
+   "end": 7.5,
+   "kicker": "AIへの頼み方",
+   "title": "お礼を**具体的に**",
+   "body": "このお礼に、何が助かったかを\n1つ入れて2文に"
+  },
+  {
+   "start": 7.5,
+   "end": 10.5,
+   "kicker": "AIの返事",
+   "title": "お礼",
+   "body": "**資料の表**、\nありがとうございました"
+  },
+  {
+   "start": 10.5,
+   "end": 14,
+   "kicker": "AIの返事",
+   "title": "助かった点",
+   "body": "項目の順番が**そのまま**\n会議で使えて助かりました"
+  },
+  {
+   "start": 14,
+   "end": 17.5,
+   "kicker": "コツ",
+   "title": "ほめ言葉より\n**助かった**\n場面",
+   "body": "「〇〇のおかげで △△できました」"
+  },
+  {
+   "start": 17.5,
+   "end": 20.5,
+   "kicker": "保存して使う",
+   "title": "お礼のひと言\n**助かった**こと1つ\n2文まで",
+   "body": ""
+  },
+  {
+   "start": 20.5,
+   "end": 24.0,
+   "kicker": "フォローして次回もチェック",
+   "title": "明日は\nステータスを\n**1行で**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\n主役は参考画像と同じ子ぐま1匹。茶色のふわふわの毛、丸い耳、愛らしい瞳、オレンジのマフラー。顔立ち、毛色、体形、マフラーを全カットで厳密に統一。上質でかわいい3DCG。自然な瞬き、耳の動き、柔らかな毛並み。暖かいクリーム色の静かな仕事部屋。左上からの柔らかい拡散光。机の天板は画面中央付近、下1/3は無地の明るい机の前面。顔・前足・小物は常に上2/3。白と淡いあんず色の同じ大きさの無地の長方形カードを使う。\n0.0–3.0秒。ハードカット。正面胸上アップ。初フレームから笑顔で白いカードを差し出している。0.4秒で目を丸くし耳を立て、1.3秒までに慌てて引き戻す。首をかしげ、机の中央左に置いて右隣の空間を見る。冒頭0.5秒だけ軽く寄る。\n3.0–7.5秒。ハードカット。斜め正面のミディアム。左奥の無印のノートPCを見る。身を乗り出してタッチパッドを前足で一度押す。少し待ち、耳をぴくっと動かして納得した顔でカードを見る。PC画面は均一な淡い光のみ。キーは映さない。\n7.5–10.5秒。ハードカット。正面胸上。白いカードを胸元まで持ち上げ、目を細めて丁寧にお辞儀し、中央左に戻す。\n10.5–14.0秒。ハードカット。やや俯瞰。机の右端からあんず色のカードを引き寄せ、白いカードの右隣に縁をそろえて置く。2枚を見比べてうれしそうにうなずく。\n14.0–17.5秒。ハードカット。正面アップ。あんず色のカードだけを胸にそっと当てる。肩の力を抜き、目を細めてカメラにほほ笑む。\n17.5–20.5秒。ハードカット。少し高い正面。あんず色を右に戻す。左の白、右のあんず色の順に前足で軽く触れ、満足げにうなずく。\n20.5–24.0秒。ハードカット。冒頭と同じ構図。2枚を横一列にそろえたままこちらへ差し出す。笑顔で目を合わせ、片方の前足を小さく振りながら終了。\n冒頭以外は固定カメラ。前置き、フェード、暗転、エンドカードなし。文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切禁止。紙は完全に無地。下1/3は模様も強い影もなくすっきり空ける。人物、他のキャラクター、実在の商品やブランドなし。セリフ、声、ナレーション、音楽なし。紙の擦れる音と小さなクリック音だけを控えめに。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one continuous vertical 9:16 video exactly 24 seconds long.\nThe sole character is the same little bear as in the reference image, with fluffy brown fur, round ears, expressive eyes and an orange scarf. Maintain identical facial features, fur color, body proportions and scarf throughout every shot. Premium, charming 3D animation with natural blinking, subtle ear movements and soft detailed fur. A quiet, warm cream-colored home office with soft diffused light from the upper left. Keep the desktop near the vertical center of the frame. Reserve the bottom third for the plain, light-colored front panel of the desk. Keep the bear's face, paws and all props entirely within the upper two thirds. Use two equally sized blank rectangular cards, one white and one pale apricot.\n0.0–3.0 seconds. Hard cut. Frontal chest-up close-up. Start immediately in motion as the smiling bear offers the white card toward the camera. At 0.4 seconds its eyes widen and ears perk up. By 1.3 seconds it quickly pulls the card back. It tilts its head, places the card slightly left of center on the desk and looks at the empty space beside it. A subtle push-in during the first 0.5 seconds only.\n3.0–7.5 seconds. Hard cut. Three-quarter frontal medium shot. The bear looks toward an unbranded laptop at the rear left, leans forward and presses the touchpad once with a paw. It waits briefly, twitches its ears and looks back at the card with a knowing expression. The laptop screen emits only a uniform pale glow. Keep keyboard details out of view.\n7.5–10.5 seconds. Hard cut. Frontal chest-up shot. The bear lifts the white card to its chest, gently narrows its eyes, bows politely and returns the card to its original position slightly left of center.\n10.5–14.0 seconds. Hard cut. Slightly elevated angle. The bear draws the apricot card in from the right edge of the desk and neatly aligns it immediately to the right of the white card. It looks from one card to the other and nods happily.\n14.0–17.5 seconds. Hard cut. Frontal close-up. The bear gently holds only the apricot card against its chest, relaxes its shoulders, softens its eyes and smiles warmly toward the camera.\n17.5–20.5 seconds. Hard cut. Slightly elevated frontal shot. The bear returns the apricot card to the right. It gently touches the white card on the left and then the apricot card on the right, before nodding with satisfaction.\n20.5–24.0 seconds. Hard cut. Match the opening composition. The bear offers both cards together toward the camera, keeping them side by side in one neat horizontal row. It makes eye contact, smiles confidently and gives a small wave with one paw. End during the wave.\nKeep the camera locked after the opening push-in. No introductory pause, fades, blackout or end card. Absolutely no text, numbers, subtitles, logos, symbols, icons or application interfaces anywhere. All paper must remain completely blank. Keep the bottom third clean and empty, without patterns or strong shadows. No humans, additional characters, real products or brands. No dialogue, vocalizations, narration or music. Use only very subtle paper rustling and a quiet touchpad click."
+}

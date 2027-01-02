@@ -1,0 +1,121 @@
+{
+ "duration": 24.0,
+ "concept": "慌てて書類を抱える子ぐまが、AIに頼み、3色の紙を順に確認して封筒にまとめる。驚きから安心へ変わる表情で、準備の手順を直感的に伝える。\n申告期間は2026年分の所得税を対象に、[国税庁の案内](https://www.nta.go.jp/taxes/shiraberu/shinkoku/tebiki/2026/02/2_02.htm)で確認済み。",
+ "pose": "surprise",
+ "cuts": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "shot": "正面のバストアップ。画面上部中央にくまの顔、胸元に白・水色・薄桃の無地の紙。下1/3は明るい机の前面。",
+   "action": "0.0秒から抱えた紙が扇状にずれ、目をまん丸にして耳を立てる。0.5〜1.2秒で両前足で紙を挟んで止める。1.2〜2.5秒でほっと目を細め、画面右のPCへ視線を移す。",
+   "camera": "最初の0.4秒だけ約6％寄り、その後は固定。耳と前足をフレーム内に保つ。",
+   "light": "左上から柔らかな暖色光。瞳に小さなキャッチライトを入れ、毛の柔らかさを際立たせる。",
+   "sound": "冒頭に紙がずれる小さなササッという音。挟んだ瞬間に軽い紙の音。"
+  },
+  {
+   "start": 2.5,
+   "end": 6.5,
+   "shot": "斜め正面のミディアム。くまを左寄り、無地のノートPCを右寄りに置く。画面は均一な淡い光。",
+   "action": "2.5〜3.2秒でPCに少し身を寄せる。3.2〜5.3秒で刻印のないキーを両前足で交互に打つ。5.3〜6.5秒で最後のキーを押し、耳をぴんと立てて机の紙に目を向ける。",
+   "camera": "固定。顔と前足の両方にピントを合わせる。",
+   "light": "左上の柔らかな光を維持。PCの反射光は頬にごく薄く当てる。",
+   "sound": "控えめな打鍵音を数回。最後の一打だけ少し明瞭に。"
+  },
+  {
+   "start": 6.5,
+   "end": 13.5,
+   "shot": "少し高い位置からの正面ミディアム。上部にくまの顔、その下に白・水色・薄桃の無地の紙を横一列に配置。",
+   "action": "6.5〜8.9秒で左の白い紙を前足で押さえてうなずく。8.9〜11.4秒で中央の水色の紙に視線と前足を移してうなずく。11.4〜13.5秒で右の薄桃の紙に触れ、満足そうに目を細める。各動作をテロップの切り替えに合わせる。",
+   "camera": "固定のまま7秒間維持。カメラを動かさず、視線と前足の移動で3項目を区切る。",
+   "light": "左上からの拡散光。3色の紙の違いが自然に見える明るさに統一。",
+   "sound": "紙に触れる柔らかなトンという音を各項目の冒頭に1回ずつ。"
+  },
+  {
+   "start": 13.5,
+   "end": 17.2,
+   "shot": "正面のバストアップ。顔を中央に戻し、胸元の高さに紙の束を収める。",
+   "action": "13.5〜15.0秒で左右の紙を中央の紙に重ね、束の端を机で一度そろえる。15.0〜16.0秒で少し下に視線を向ける。16.0〜17.2秒でカメラを見て、真剣な表情でゆっくりうなずく。",
+   "camera": "固定。日付を読む時間を確保するため、後半の動作を小さくする。",
+   "light": "クリーム色の背景と左上の柔らかな光を維持。机の前面は均一に明るくする。",
+   "sound": "紙の端をそろえる小さなトンという音。後半は無音。"
+  },
+  {
+   "start": 17.2,
+   "end": 20.8,
+   "shot": "斜め正面のミディアム。机の中央に口を開いた無地の黄土色の封筒を1つ、右側に同じPCを置く。",
+   "action": "17.2〜18.0秒で片方の前足を自分の胸に当てる。18.0〜19.8秒で紙の束を封筒に滑り込ませる。19.8〜20.8秒でPCに視線を移し、確認するように一度うなずく。",
+   "camera": "固定。封筒の開口部と前足がマフラーに重ならない角度にする。",
+   "light": "左上からの暖かな拡散光。封筒の影は机の天板だけに薄く落とす。",
+   "sound": "紙が封筒に収まる短いスッという音。"
+  },
+  {
+   "start": 20.8,
+   "end": 24.0,
+   "shot": "正面のバストアップ。くまの顔を上部中央に大きく配置し、頬の横に前足を振る余白を残す。",
+   "action": "20.8〜22.0秒で両前足をそろえて浅く一礼し、次回の謝り方の話題につなげる。22.0〜23.0秒で顔を上げて優しくほほ笑む。23.0〜24.0秒で視聴者を見ながら片方の前足を小さく振り、動きの途中で終了。",
+   "camera": "目線の高さで固定。最後まで通常の映像を維持し、暗転させない。",
+   "light": "左上の柔らかな光。瞳の輝きとオレンジのマフラーを自然に見せる。",
+   "sound": "お辞儀に合わせてごく小さな布擦れ音。最後は無音。"
+  }
+ ],
+ "telops": [
+  {
+   "start": 0,
+   "end": 2.5,
+   "kicker": "確定申告の準備…",
+   "title": "確定申告は\n**書類リスト**\nから始める",
+   "body": ""
+  },
+  {
+   "start": 2.5,
+   "end": 6.5,
+   "kicker": "AIで**書類リスト**を作る",
+   "title": "「私の状況で\n確定申告に集める\n書類をリストにして」",
+   "body": ""
+  },
+  {
+   "start": 6.5,
+   "end": 8.9,
+   "kicker": "AIの返答例｜会社",
+   "title": "**源泉徴収票**",
+   "body": "会社から（1月ごろ）"
+  },
+  {
+   "start": 8.9,
+   "end": 11.4,
+   "kicker": "AIの返答例｜副業",
+   "title": "売上と経費の\n**メモ・領収書**",
+   "body": ""
+  },
+  {
+   "start": 11.4,
+   "end": 13.5,
+   "kicker": "AIの返答例｜寄付",
+   "title": "ふるさと納税の\n**受領証明書**",
+   "body": ""
+  },
+  {
+   "start": 13.5,
+   "end": 17.2,
+   "kicker": "所得税の申告期間（原則）",
+   "title": "2027年は\n**2/16〜3/15**",
+   "body": "国税庁の案内で\n必ず確かめる"
+  },
+  {
+   "start": 17.2,
+   "end": 20.8,
+   "kicker": "保存して使う",
+   "title": "自分の**状況**を書く\n書類は封筒1つに\n最後は国税庁で確認",
+   "body": ""
+  },
+  {
+   "start": 20.8,
+   "end": 24.0,
+   "kicker": "フォローして次回もチェック",
+   "title": "明日は\n謝るときの\n**3文**",
+   "body": "一覧はプロフィールに固定中"
+  }
+ ],
+ "prompt_ja": "添付の参考画像をキャラクターの基準に使い、24秒ちょうど、縦9:16の動画を1本生成する。\nかわいい3DCGの子ぐま1匹。参考画像と同じ顔立ち、体形、茶色のふわふわの毛、オレンジのマフラーを全6カットで維持。自然な瞬きと柔らかな毛の動き。暖かなクリーム色の静かな仕事部屋。左上から柔らかな光。色温度と露出は一定。机の手前の縁は画面の上から63％の高さ。顔、前足、小物は常にその縁より上。冒頭の短い寄り以外は固定。\n0.0–2.5秒。ハードカット。正面の胸上。初フレームから胸に抱えた白、水色、薄桃の紙が扇状にずれ、くまの目が丸くなる。0.4秒だけ少し寄る。1.2秒までに両前足で紙を挟んで止め、ほっと目を細めて画面右を見る。\n2.5–6.5秒。ハードカット。斜め正面の中景。右の無地のノートPCに身を寄せ、両前足で刻印のないキーを交互に打つ。5.3秒に最後のキーを押し、耳をぴんと立てて机の紙を見る。\n6.5–13.5秒。ハードカット。少し高い正面から顔と机を捉える。横一列に並んだ紙を、6.5秒に左の白、8.9秒に中央の水色、11.4秒に右の薄桃の順で前足で一度ずつ軽く押さえる。目線が先に動き、触れるたびに小さくうなずく。\n13.5–17.2秒。ハードカット。正面の胸上。左右の紙を中央に重ね、15.0秒に束の端を机で一度そろえる。少し下に目を向け、カメラを見て真剣にゆっくりうなずく。\n17.2–20.8秒。ハードカット。斜め正面の中景。片方の前足を胸に当てる。18.0秒から机の上の黄土色の封筒1つに紙の束を滑り込ませ、19.8秒に右のPCを見てうなずく。\n20.8–24.0秒。ハードカット。正面の胸上。両前足をそろえて浅く一礼。22.0秒に顔を上げてほほ笑み、片方の前足を頬の横で小さく振りながら終了。\n前置き、フェード、暗転、エンドカードなし。文字、数字、字幕、ロゴ、記号、アイコン、アプリ画面は一切出さない。PC画面は均一な淡い光だけ。紙、カード、封筒は完全に無地。下1/3は模様も強い影もない明るい机の前面だけですっきり保つ。人物、ほかのキャラクター、実在の商品やブランドなし。セリフ、ナレーション、音楽なし。紙、キー、布擦れの音だけごく小さく。",
+ "prompt_en": "Use the attached reference image as the character reference and generate one vertical 9:16 video exactly 24 seconds long.\nOne adorable 3D CGI bear cub. Preserve the exact facial features, proportions, fluffy brown fur and orange scarf from the reference throughout all six shots. Natural blinking and subtle fur movement. A quiet, warm cream-colored home office with soft light from the upper left. Consistent color temperature and exposure. Keep the front edge of the desk at 63% of the frame height measured from the top. Keep the face, paws and all props above that edge at all times. Lock the camera except for a brief opening push-in.\n0.0–2.5 seconds. Hard cut. Front-facing medium close-up. From the very first frame, three blank sheets in white, pastel blue and pale pink slip into a fan shape against the cub's chest. Its eyes widen in surprise. Push in slightly for the first 0.4 seconds. By 1.2 seconds, the cub catches the sheets between both paws, relaxes its eyes in relief and glances toward screen right.\n2.5–6.5 seconds. Hard cut. Three-quarter frontal medium shot. The cub leans toward a plain unbranded laptop on the right and alternately taps the unmarked keys with both paws. At 5.3 seconds, it presses the final key, perks up its ears and looks at the papers on the desk.\n6.5–13.5 seconds. Hard cut. Slightly elevated frontal view showing the face and desktop. Three blank sheets lie in a horizontal row. The cub gently presses the white sheet on the left at 6.5 seconds, the pastel blue sheet in the middle at 8.9 seconds and the pale pink sheet on the right at 11.4 seconds. Its eyes lead each paw movement. Give a small nod with each touch.\n13.5–17.2 seconds. Hard cut. Front-facing medium close-up. The cub stacks the outer sheets onto the center sheet and taps the edges against the desktop once at 15.0 seconds. It glances slightly downward, then looks into the camera and gives a slow, earnest nod.\n17.2–20.8 seconds. Hard cut. Three-quarter frontal medium shot. The cub places one paw on its chest. At 18.0 seconds, it slides the stack into a single plain ochre envelope on the desk. At 19.8 seconds, it looks toward the laptop on the right and nods.\n20.8–24.0 seconds. Hard cut. Front-facing medium close-up. The cub brings both paws together and gives a small polite bow. At 22.0 seconds, it raises its head, smiles warmly and gently waves one paw beside its cheek. End while the paw is still moving.\nNo introduction, fades, blackout or end card. Absolutely no text, letters, numbers, captions, logos, symbols, icons or application interfaces anywhere. The laptop display emits only a uniform pale glow. All papers, cards and envelopes are completely blank. Keep the lower third clean, showing only the evenly lit, plain front panel of the desk with no patterns or strong shadows. No humans, other characters, recognizable commercial products or brands. No dialogue, narration or music. Only very quiet paper rustling, keystrokes and soft fabric sounds."
+}
